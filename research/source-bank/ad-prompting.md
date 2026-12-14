@@ -1,0 +1,22 @@
+# Source Bank — Ad Prompting — برومبت الإعلان
+
+> Registry for `skills/ad-prompt-engineering/SKILL.md`. Goal: 100 verified sources/topic via hourly accumulation (rules in `../../SOURCE-BANK.md`).
+> Count this run: **14** · Grades: (a) official/peer-reviewed/measured · (b) practitioner/book consensus · (c) heuristic/single-creator — test it.
+> Dedupe key: normalized URL (YouTube = video ID). One URL lives in exactly one topic file.
+
+| # | Source | Type | Essence (الزتونة) | Grade | URL |
+|---|---|---|---|---|---|
+| 1 | Google Cloud — Veo/Gemini Omni video best practices | official doc | One focused scene per short clip; clear specific prompt; dialogue after a colon, no quotation marks (quotes render as on-screen text); character+voice consistency via verbatim description + same seed. | a | https://cloud.google.com/gemini-enterprise-agent-platform/models/video/best-practice |
+| 2 | OpenAI API — Text generation / prompt engineering | official doc | Prompt engineering = writing instructions so output consistently meets requirements; message roles, structured outputs, pin model snapshots, build evals before iterating prompts. | a | https://platform.openai.com/docs/guides/text-generation |
+| 3 | OpenAI API — Image generation guide | official doc | Generate vs edit endpoints; multi-turn editing keeps identity while changing one element — the surgical-edit pattern for ad variants. | a | https://platform.openai.com/docs/guides/image-generation |
+| 4 | OpenAI API — Video generation (Sora, deprecated note) | official doc | Effective prompt = shot type, subject, action, setting, lighting; note Sora API shutdown stated on page — treat as legacy dialect, port structure to Veo/Kling/Runway. | a | https://platform.openai.com/docs/guides/video-generation |
+| 5 | Google Ads Help — Responsive search ads best practices | official doc | Feed the machine diverse assets: 2+ RSAs Good/Excellent per ad group, 15 headlines/4 descriptions, 4+ images; Ad Strength is feedback, not rank. | a | https://support.google.com/google-ads/answer/6167122 |
+| 6 | AbdUlrh Man (@abdullrhmaaan) — surgical edit reel | expert/video | Keep scene identical, change ONLY one element, match light/perspective; mascot continuity + before/after in one cut + impossible-scale hook. Repo: research/creator-analysis.md. | c | https://www.facebook.com/reel/1951891879499930/ |
+| 7 | Champ McCorkle — AI playbook (facts+voice files, one job = one skill) | expert | Facts file kills invented claims; voice file locks tone; competitor-ad study skill drafts, human presses budget buttons. | c | https://www.champmack.ai/playbook |
+| 8 | coreyhaines31/marketingskills | repo | Large MIT marketing-skills library (CRO, ad-creative, analytics, competitor profiling) — ideas adopted in cro-ab-testing/paid-media-ops per SOURCES.md audit. | b | https://github.com/coreyhaines31/marketingskills |
+| 9 | AgriciDaniel/claude-ads | repo | 12-platform paid-ops/audit/attribution skill patterns; adopted as ideas into paid-media-ops (SOURCES.md). | b | https://github.com/AgriciDaniel/claude-ads |
+| 10 | Sirio Berati — prompt formula + camera-by-reference | expert/video | Fixed formula subject→scene→motion→aesthetic control; exact camera move sent as grey 3D reference clip, words define people/place/look. Repo: research/ai-video-top10.md. | c | https://www.youtube.com/watch?v=hqor6qax5ZU |
+| 11 | Dave Clark — personal image style system | expert | Fine-tuned custom text-to-image GPT toward his cinematic references so every prompt inherits taste instead of reinventing it. | c | https://podcasttranscript.ai/library/how-a-hollywood-director-uses-ai-to-make-movies |
+| 12 | Tim Simmons — prompt-length sweet spot (Bridge workflow) | expert | LLM structures actions before generation; Veo-class prompts too short = vague, too long = dropped action; one prompt = one beat. | c | https://www.informediation.com/blog/2025/04/09/tims-ai-workflow-for-the-bridge/ |
+| 13 | Kling character-consistency prompt anchor | tool/guide | Repeat a verbatim textual anchor block + Elements reference images every shot; camera formula subject+action+scene+camera+light+atmosphere. | c | https://videosprompt.org/blogs/kling-3-0-character-consistency |
+| 14 | AI UGC script-first 4 beats (Jordan Hongtai guide) | expert/guide | Hook 0–3s → problem → product in hand → one CTA; 60–110 words for 20–40s UGC; script before any generation. | c | https://www.jordanhongtai.com/guides/ai-ugc-ads-first-client |

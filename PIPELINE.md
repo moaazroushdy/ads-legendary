@@ -5,7 +5,7 @@
 > ethics/QC gate before any money is spent.
 >
 > **Golden rule:** no creative before offer + positioning; no spend before
-> QC 7/7 + pre-written kill/scale thresholds; no claim without proof on file.
+> QC 8/8 + pre-written kill/scale thresholds; no claim without proof on file.
 
 ## How to use this pipeline
 
@@ -34,7 +34,7 @@
 | 6 | Production | ad-directing-production + visual-direction + shortform-clipping | 0.5–3 d |
 | 7 | QC | ad-qc-gates | 1–2 h |
 | 8 | SEO & landing | ads-seo + cro-ab-testing | 0.5–1 d |
-| 9 | Publish | publishing-distribution + paid-media-ops | 2–4 h |
+| 9 | Publish | publishing-distribution + paid-media-ops + platform algorithm skill (below) | 2–4 h |
 | 10 | Measure | paid-media-ops + campaign-analysis | daily, 30 min |
 | 11 | Iterate | cro-ab-testing + outreach-gtm | weekly, 0.5 d |
 
@@ -150,10 +150,10 @@
 
 - **Input:** full creative set, offer terms, claim/proof file, landing URL.
 - **Skill routing:** `ad-qc-gates`.
-- **Output:** scored QC sheet per creative (7/7 required), fix list for
+- **Output:** scored QC sheet per creative (8/8 required), fix list for
   failures, compliance check (platform policy + category rules, e.g.
   supplement/health claim limits and required disclaimers).
-- **Exit gate:** 7/7 pass on every creative that will spend; no fake proof,
+- **Exit gate:** 8/8 pass on every creative that will spend; no fake proof,
   no invented numbers, no before/after or cure claims where prohibited;
   disclaimer present where required. A fail sends the creative back to
   Stage 5/6 — never "launch and see".
@@ -180,7 +180,11 @@
 - **Input:** QC-passed creatives, landing + tracking, budget, test matrix.
 - **Skill routing:** `publishing-distribution` (channel plan, scheduling,
   organic + paid sequencing) + `paid-media-ops` (campaign structure, budgets,
-  audiences).
+  audiences) + **one platform algorithm skill per destination platform**
+  (see "Platform algorithm wiring" at the end of this file):
+  `youtube-algorithm-viral` / `tiktok-algorithm-viral` /
+  `facebook-algorithm-viral`. The same creative is re-packaged per platform;
+  never cross-post a file with another platform's watermark.
 - **Output:** live test matrix (angle × hook × audience cells), daily budget
   per cell, pre-written kill/scale thresholds (spend cap, minimum sample,
   target CAC/CVR range labelled assumption until measured), launch checklist
@@ -287,3 +291,42 @@ what was adapted from where, and `examples/` for a full worked plan.
 - Stage 0/11: signal-vs-noise audit of hooks and inputs — `signal-vs-noise-attention`.
 - Research: `research/ahmed-ibrahim-channel-analysis.md` (claims audited; goldfish myth flagged).
 - Launch: `MARKETING.md` + `TREND-PLAN.md` (legitimate trend plan, scenario estimates labelled).
+
+## Platform algorithm wiring — YouTube / TikTok / Facebook (2026-12-14)
+Distribution is not one stage with three uploads; each platform ranks by a
+different objective, so Stage 4 declares the platform gates, Stage 9
+publishes per platform, Stage 10 reads per platform. Evidence grades inside
+each skill: (a) official · (b) corroborated/leak reporting, labelled ·
+(c) heuristic. No platform publishes weights or test-pool thresholds —
+any gate below is an internal target vs your own format median.
+
+| | YouTube | TikTok | Facebook |
+|---|---|---|---|
+| Skill | `skills/youtube-algorithm-viral` | `skills/tiktok-algorithm-viral` | `skills/facebook-algorithm-viral` |
+| Objective (essence) | Viewer **satisfaction** ("valued watchtime", surveys) — automated word of mouth | **Retention + time spent** per viewer (official predictions; 2021 leak, labelled) | Predicted **value/conversation** per person, connected + recommended inventory |
+| Choice metric | CTR (long-form) / % chose to view vs swiped (Shorts) | Skip-stop in first ~2 s | Stop-scroll (Feed) / skip-stop (Reels) |
+| Satisfaction metric | AVD + average % viewed, likes/shares, surveys | Completion, rewatch/loop, share/save | Comments/back-and-forth, shares, watch/completion |
+| Cold start | Topic/channel affinity match → widening waves | Classification (topic/sound/language) → exploration → widening | Followers/Group test → recommended (unconnected) distribution |
+| Fatal trap | Reused/inauthentic content (channel-level monetisation), borderline demotion | FYF-ineligibility (unoriginal, bait, watermarks) | Unoriginal content (monetisation + all-post distribution cut), engagement bait |
+
+- **Stage 4 (Angle & hook):** declare destination platform(s) and that
+  platform's choice + satisfaction metrics before production. Packaging
+  differs per platform: YouTube title/thumbnail or Shorts frame 0; TikTok
+  frame 0 + spoken/on-screen/caption topic agreement; Facebook first line +
+  conversation/share trigger with a named receiver.
+- **Stage 7 (QC) additions:** originality check per platform (clearly your
+  creation/transformation, no other-platform watermark, synthetic/AI and ad
+  disclosure where required); no engagement-bait wording on any platform.
+- **Stage 9 (Publish):** publish natively per platform with platform-native
+  caption/keywords; log the pre-written kill/scale thresholds in that
+  platform's metrics (choice × satisfaction vs format median), not views.
+- **Stage 10 (Measure):** read in platform order — YouTube: CTR/chose-to-view
+  → AVD/% viewed → shares/comments per 1k; TikTok: completion → rewatch →
+  shares/saves per 1k; Facebook: comments+shares per 1k reach →
+  non-follower reach share → negative feedback. Check eligibility flags
+  (YouTube Studio / TikTok analytics / Meta Professional Dashboard) before
+  theorising about suppression; low reach is usually audience response.
+- **Stage 11 (Iterate):** scale a winner inside the same platform first
+  (same format, new variable, within 48 h–7 days); port to another platform
+  only after re-packaging to its objective and re-testing — a TikTok loop
+  ending is not automatically a YouTube-satisfying ending.

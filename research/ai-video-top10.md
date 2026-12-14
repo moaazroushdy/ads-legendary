@@ -228,3 +228,10 @@ Synthesised from the five above plus HeyGen/ElevenLabs workflow sources found in
 ## Dedupe note + Person 10: Abdullah Khan (AI UGC Ads Creator)
 Dave Clark appears in both parts (counted once). Unique persons: Tim Simmons, Caleb Ward, Dave Clark, Henry Daubrez, Matt Wolfe, Kavan Cardoza, GrowUnit Labs, Greg Preece, Sirio Berati, Abdullah Khan = 10.
 Abdullah Khan method (sandbox.co write-up of his 2026-11-05 post, https://sandbox.co/playbooks/directory/making-ai-ugc-ads-that-look-real): mine reviews/comments for customers' exact words → 5+ hooks + tight 20-30s script (Claude) → consistent AI creator in Higgsfield styled for audience → Kling/Veo/Seedance clips per script beat (movement, settings, product shots) → ElevenLabs voiceover, captions, pacing, clear CTA. Lesson: language first (real customer words), character lock second, model-per-beat third.
+- **Abdullah Khan — essence:** language first, character lock second,
+  model-per-beat third. Formula: verbatim customer words → 5+ hooks →
+  20–30 s script → consistent AI creator → one model per script beat →
+  voice/captions/CTA. Apply: AI UGC where trust language matters more
+  than spectacle. Example: mine stair-pain comments verbatim, script
+  the father's exact words, lock one creator face across all variants.
+

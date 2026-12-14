@@ -1,0 +1,169 @@
+# YouTube Algorithm & Viral Channel — خوارزمية يوتيوب والقناة الفيروسية
+
+## When to use
+Any YouTube decision: topic, packaging, Shorts vs long-form, why a video
+stalled or scaled, channel architecture, kill/scale. Load at PIPELINE
+Stage 4 (angle/hook), Stage 9 (publish/distribution) and Stage 10 (measure).
+Evidence: **(a)** official YouTube statement/help/measured platform data ·
+**(b)** corroborated practitioner/insider reporting · **(c)** heuristic —
+test on your channel. **No weights, thresholds, or test-pool sizes are
+published (a). Anyone quoting exact ones is guessing.**
+
+## Essence (الزتونة)
+YouTube does not promote creators; it matches each viewer to the video most
+likely to **satisfy that viewer next** (a). In Todd Beaupré's phrase relayed
+by Rene Ritchie: **"automated word of mouth"** — find who was satisfied, find
+similar people, recommend to them (a). Viral = a video that keeps satisfying
+*new, colder* audiences as the match widens, not a video the system "pushes".
+There is not one algorithm: Home/Browse, Suggested/Up Next, Search,
+Subscriptions and the Shorts feed rank differently per surface and viewer (a/b).
+
+## How it decides — signal hierarchy (evidence-graded)
+Ranking is per-viewer prediction, built from that viewer's history, the
+video's performance with similar viewers, and context (device, time) (a).
+
+| Rank | Signal | Grade | What it really means |
+|---|---|---|---|
+| 1 | **Satisfaction / valued watchtime** — post-watch 1–5★ surveys, modelled for everyone; only 4–5★ counts as "valued" | (a) | The objective. Watchtime that viewers regret is discounted |
+| 2 | **Watchtime: AVD + average % viewed** (both used) | (a) | Absolute minutes matter more as length grows; % viewed matters more when short (b) |
+| 3 | **Choice rate** — CTR (long-form thumbnail) / % chose to view vs swiped (Shorts) | (a) | The promise test. Worthless alone: clickbait CTR + low AVD self-kills (a) |
+| 4 | **Likes, shares, comments, subscribes-from-video** | (a) | Correlates of satisfaction; predicted, not counted raw. A habitual sharer's share is down-weighted for that viewer (a) |
+| 5 | **Negative signals** — dislike, "Not interested", "Don't recommend channel", fast abandonment | (a) | Personalisation brake; tells the matcher this audience ≠ this video |
+| 6 | **Topic/channel affinity + co-watch patterns** — what similar viewers watched together, how much of a topic/channel this viewer consumes | (a) | Decides *who* gets the first test. This is why niche clarity is a ranking input, not branding |
+| 7 | Metadata (title/description/tags), upload time, cadence | (a/b) | Helps classification/search matching. No official boost for posting time or frequency |
+| — | **Integrity layer overrides all of the above**: borderline/misinformation demotion, authoritative-source boost for news/info, Community Guidelines | (a) | A satisfying-but-borderline video can be deliberately not recommended |
+
+History that proves the hierarchy (a): clicks-only ranking (pre-2012) →
+watchtime added 2012 (views dropped ~20%, kept anyway) → satisfaction
+surveys/"valued watchtime" layered on top. Each step traded raw engagement
+for *reported* value. Optimise for the last step, not the first.
+
+## CTR × AVD — read them as one product (long-form)
+- Funnel YouTube itself teaches: **Appeal (CTR) → Engagement (views) →
+  Satisfaction (AVD)** (a). Diagnose in that order; fix the first broken step.
+- Half of all channels/videos sit at **2–10% impressions CTR** (a) — context,
+  not a target. CTR falls naturally as impressions widen to colder viewers;
+  a falling CTR with rising impressions + stable AVD is scaling, not dying (a/b).
+- High CTR + low AVD = packaging over-promised → fix title/thumbnail honesty
+  or the first 30 s. Low CTR + high AVD = great video, weak shop window →
+  repackage (title/thumbnail test), don't remake the video (b).
+- Compare CTR/AVD only against your own videos of similar length, topic and
+  traffic source (Browse vs Search vs Suggested behave differently) (a/b).
+
+## Shorts — a different choice, same objective
+- No thumbnail choice in-feed: the metric is **% who chose to view vs swiped
+  away** ("How many chose to view"), plus AVD and average % viewed, likes and
+  survey satisfaction (a). Frame 0 + first line *is* the thumbnail.
+- Shorts product lead Todd Sherman (2023, relayed by Ritchie): the system
+  finds a small set of likely viewers; reach widens or tapers by their
+  response — "the audience is the algorithm"; early views are exploratory,
+  closer to impressions than earned views (b). Exact pool sizes unpublished.
+- Therefore a stall at a few hundred/thousand views usually means the seed
+  audience swiped, not a penalty (b). Read chose-to-view % and retention
+  shape before blaming suppression.
+- Shorts performance does not hurt long-form recommendations (a). Use Shorts
+  for discovery, long-form for depth/revenue; bridge with a related-video
+  link and same-topic follow-ons, don't expect automatic transfer (b).
+
+## Cold start / test pools (what is known vs inferred)
+- Known (a): new videos are matched first to viewers whose history fits the
+  topic/channel; performance with them informs wider matching. Topic interest,
+  competition among candidate videos at that moment, and viewer history
+  explain most reach differences (a).
+- Inferred (b/c): widening happens in waves — core/topic audience → adjacent
+  audiences → broad. Each wave is colder, so CTR/chose-to-view and % viewed
+  decay; a video goes viral when decay is slow because the premise is legible
+  to strangers. **No official pool size or pass mark exists — do not build
+  plans around "the 200-view test" folklore.**
+- Cold channel ≠ cold video: a new channel has no affinity data, so topic
+  legibility (title words, spoken/on-screen topic in second 1, consistent
+  niche) carries the whole first match (b/c).
+
+## Build a viral channel (system, not luck)
+1. **One audience promise, one topic lane** until the matcher knows you:
+   every upload should be recommendable to the same viewer. Off-topic videos
+   can still find *an* audience, but they don't compound; same-topic
+   follow-ons create binge sessions, a strong satisfaction signal (a).
+2. **Format fingerprint** (see `character-and-format-fingerprint`): repeatable
+   premise + recognisable frame-0/thumbnail grammar + variable topic inside
+   it. The format earns the click/swipe-stop; the topic earns the watch.
+3. **Series > singles:** numbered/returning premises give Suggested a next
+   video to offer and viewers a reason to return; end each video opening the
+   next loop, never signalling "the end" early (b).
+4. **Packaging before production:** title + thumbnail (or frame 0 + first
+   line for Shorts) written first, promise the video can over-deliver.
+   Curiosity gap: hide the answer, never the question (see
+   `engagement-share-comment-secrets`).
+5. **Cadence = test volume you can sustain at quality** (c): no official
+   frequency boost; cadence matters because each upload is a new match test
+   and a new chance at an outlier. 3–7 Shorts/week or 1–2 long-form/week is a
+   workable test rate for most teams — label it a resourcing choice, not an
+   algorithm rule.
+6. **Analytics loop (weekly):** per video log impressions, CTR (or
+   chose-to-view %), AVD, % viewed, traffic source split, subs/1k views,
+   shares+comments/1k. Judge against your trailing median for that format.
+   Retention dip >5 pts in 1 s = fix that second next time (b).
+7. **Kill/scale:** scale = remake the winning premise with a new variable
+   (topic, stakes, opponent) within 7 days while affinity is warm; kill =
+   after ≥3 honest tests of a format, none beats channel median on
+   choice-rate × % viewed → retire the format, keep the lesson in the log.
+   Never kill on views alone; kill on choice × satisfaction (c).
+
+## Policy & monetisation traps
+- **Reused content:** others' material without significant original
+  commentary/transformation → Partner Program rejection/suspension, channel-
+  level, even with permission; separate from copyright (a).
+- **Inauthentic / mass-produced:** templated, repetitive, low-variation
+  uploads (including generic AI-template output) → same channel-level risk.
+  AI use itself is allowed if the result is clearly original; disclose
+  altered/synthetic content where required (a). *Policy wording changes —
+  re-check the live monetisation policy before relying on this.*
+- **Borderline demotion:** misleading, sensational or low-quality info
+  content is demoted in recommendations even if it doesn't break rules (a).
+  Health/finance claims need real expertise + proof on file (PIPELINE truth
+  gate).
+- Engagement bait, fake giveaways, sub-for-sub and artificial traffic:
+  policy risk + they poison your affinity data with the wrong audience (a/b).
+- One viral off-niche video can flood you with viewers who never watch again;
+  the next on-niche uploads then test against a diluted core (b). Bridge or
+  accept the dip — don't chase the accident off-lane.
+
+## Measurable gates (internal targets, labelled (c) — not YouTube thresholds)
+- [ ] Packaging: title/thumbnail (or frame 0) states topic + tension in ≤1 s,
+      muted, at 168 px; promise ≤ what the video delivers
+- [ ] Choice: CTR / chose-to-view % ≥ your format's trailing median
+- [ ] Satisfaction proxy: % viewed ≥ format median AND no retention cliff
+      >5 pts in the first 30 s (long) / first 3 s (Shorts)
+- [ ] Depth: shares + comments per 1,000 views ≥ median; subs/1k tracked
+- [ ] Lane: a cold viewer can name the channel's topic from this video alone
+- [ ] Originality: clearly your creation/transformation; synthetic content
+      disclosed where required; claims proven
+Fail choice → repackage. Fail satisfaction → fix hook/payoff. Fail both
+twice → kill the premise, log it.
+
+## Sources (official first)
+- YouTube, "On YouTube's recommendation system" (2021) — satisfaction,
+  valued watchtime, signal list, borderline demotion:
+  https://blog.youtube/inside-youtube/on-youtubes-recommendation-system/
+- YouTube Help, Search & discovery tips (video):
+  https://support.google.com/youtube/answer/11914225?hl=en-GB&co=YOUTUBE._YTVideoType=video
+- YouTube Help, Search & discovery tips (Shorts) — chose-to-view, AVD, % viewed:
+  https://support.google.com/youtube/answer/11914225?co=YOUTUBE._YTVideoType=shorts&hl=en-GB
+- YouTube Help, Content tab analytics — Appeal→Engagement→Satisfaction funnel:
+  https://support.google.com/youtube/answer/12942217
+- Rene Ritchie, "Rene's Top Five" 25 Jul 2024 — Beaupré "automated word of
+  mouth", same-topic/binge guidance:
+  https://blog.youtube/creator-and-artist-stories/renes-top-five-july-25-2024/
+- Rene Ritchie, "Rene's Top Five" 29 Feb 2024 — performance vs viewer-match:
+  https://blog.youtube/creator-and-artist-stories/renes-top-five-february-29-2024-edition/
+- YouTube, 2012 watchtime change:
+  https://blog.youtube/news-and-events/changes-to-related-and-recommended/
+- TeamYouTube, Reused Content & Partner Program FAQ:
+  https://support.google.com/youtube/community-guide/271248162
+
+## Source-bank additions (2026-12-14, see ../../SOURCE-BANK.md)
+- Shorts signals (official): % chose to view, avg view duration, avg %
+  viewed, likes, post-watch satisfaction surveys — satisfaction, not raw
+  watch time alone. https://support.google.com/youtube/answer/11914225
+- One weak video does not doom a channel; each video is judged on its own
+  audience response. https://blog.youtube/inside-youtube/on-youtubes-recommendation-system/

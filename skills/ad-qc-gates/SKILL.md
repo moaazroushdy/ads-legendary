@@ -1,6 +1,6 @@
-# Ad QC Gates — 7/7 before spend
+# Ad QC Gates — 8/8 before spend
 Fail any gate → fix that gate only, re-check. Never launch on beauty alone.
-How to run: one reviewer who didn't make the ad, phone in hand, muted first. Mark each gate PASS/FAIL with the evidence line; 7/7 PASS is the only launch state.
+How to run: one reviewer who didn't make the ad, phone in hand, muted first. Mark each gate PASS/FAIL with the evidence line; 8/8 PASS is the only launch state.
 
 ## Gate 1 — Scroll-stop
 - [ ] Frame 0 / line 1 readable in <1s at 168px thumbnail size
@@ -49,7 +49,7 @@ How to run: one reviewer who didn't make the ad, phone in hand, muted first. Mar
 - PASS: test can produce a decision. FAIL: launching to "see what happens" with no thresholds.
 
 ## Verdict template
-`Ad: [name/angle] | G1 ☐ G2 ☐ G3 ☐ G4 ☐ G5 ☐ G6 ☐ G7 ☐ | Verdict: LAUNCH (7/7) / FIX gate [n]: [specific fix] | Reviewer: [ ] Date: [ ]`
+`Ad: [name/angle] | G1 ☐ G2 ☐ G3 ☐ G4 ☐ G5 ☐ G6 ☐ G7 ☐ G8 ☐ | Verdict: LAUNCH (8/8) / FIX gate [n]: [specific fix] | Reviewer: [ ] Date: [ ]`
 Re-check only the failed gate after fixing — but if the fix touches hook/offer, re-run gates 1, 2, 4, 6.
 
 ## Gate 8 — Engagement + Visual (2026-12-14)
@@ -57,4 +57,17 @@ Re-check only the failed gate after fixing — but if the fix touches hook/offer
 - [ ] Frame 0 muted 168px 1s test; centring ±30px of declared grid point (1080×1920)
 - [ ] Safe zones clear; hook contrast ≥7:1 target / ≥4.5:1 floor; grayscale pass
 - [ ] Pacing log: state change every 2–5s; angle log respects 30°/180° rules
-Launch state is now 8/8.
+Launch state is 8/8 (Gate 8 added 2026-12-14; all docs aligned in audit pass).
+
+
+## Validation note (2026-12-14, research/validation-20-viral-videos.md)
+20 winners >1M views split the rubric into hard gates vs declared
+levers. Hard gates (fail = fix before launch): frame-0 hook
+(short-form), share trigger + named receiver, ownable fingerprint,
+one focal point. Declared levers (choose per niche at brief stage,
+absence is not a QC failure): curiosity gap ~50% (12/20), comment
+trigger (15/20), save trigger (7/20, utility niches only), loop
+ending (short-form only; ads may end on CTA/tagline), But/Therefore
+(13/20; escalation chain substitutes in procedural/gag formats).
+Tag paid/promoted distribution separately — paid views never
+validate organic rules.

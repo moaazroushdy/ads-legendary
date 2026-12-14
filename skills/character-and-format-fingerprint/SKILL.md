@@ -53,3 +53,20 @@ Template: Name ___ | Silhouette ___ | Colours (hex) ___ | Outfit ___ |
 Catchphrase ___ | Voice ___ | Master sheet link ___ | Banned variations ___
 Pipeline wiring: Stage 3 character sheet signed; Stage 5 prompt carries
 reference; Stage 7 QC character-consistency gate.
+
+
+## Validation note (2026-12-14, research/validation-20-viral-videos.md)
+Fingerprint scored 18/20 among >1M-view winners (17/17 native
+short-form) — with share trigger, the closest to universal. Two
+clarifications: (1) borrowed celebrity fame is NOT a fingerprint
+(Hilton/Deepika 1.9B paid Reel scored 0 here and 1/10 overall);
+fingerprint must be ownable and repeatable. (2) AI-novelty
+characters (Ballerina Cappuccina, 55M+) prove fingerprint+chant can
+carry a video with no curiosity gap and no story — character first,
+plot optional, in kids/AI-novelty niches.
+
+## Source-bank additions (2026-12-14, see ../../SOURCE-BANK.md)
+- Disney silhouette test: character must read from black silhouette alone;
+  appeal + exaggeration carry memorability. https://www.lafilm.edu/blog/history-and-use-12-principles-of-animation/
+- Distinctive-asset test (Romaniuk/Sharp): Fame × Uniqueness — an asset only
+  counts if people recognize it AND attribute it to you, not the category.

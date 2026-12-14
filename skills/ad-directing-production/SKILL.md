@@ -22,3 +22,30 @@ Angle list (6) → prompt formula (ad-prompt-engineering) → generate variants 
 - [ ] 168px/grayscale passes
 - [ ] No AI tells, no fake proof
 - [ ] Captions accurate, hook text ≤4 words overlay
+
+## الزتونة (Essence)
+Directing an ad = controlling what the brain sees first, feels second,
+and remembers last. Frame 0 carries the tension, the middle carries the
+mechanism/proof, the end frame carries peak-end memory (asset + promise
++ CTA). Production value is lighting + sound + centring, not budget;
+a week of care on 3 minutes (Ahmed Ibrahim) beats a day of volume with
+dead shots. See `brain-first-content-kitchen` + `visual-neuroscience-framing`.
+
+## Core formula
+`Hook frame 0 (tension/end-state) → mechanism in hands → proof →
+payoff last → CTA + identity end frame`, cut/reset every 2–3 s, zero
+dead frames (24 chances to lose them per second).
+
+## Worked example (15 s UGC/AI hybrid)
+0 s: father stops mid-stairs, hook text ≤4 words. 2 s: hands open box,
+mechanism line. 5 s: doctor/real user one proof sentence. 9 s: same
+stairs climbed, counter/day stamp. 13 s: offer + COD + WhatsApp CTA.
+15 s: end frame held 1 s — asset, promise, CTA. Muted test: story reads
+with sound off or it is re-cut, not boosted.
+
+## Measurable rules
+- Hook readable muted in <1 s; captions ≤6 words/line, burned in (b).
+- One camera move per shot, named in the brief; lighting source/
+  direction/temperature named or the shot is not approved.
+- Formats 9:16 + 4:5 + 1:1 with safe zones checked per placement (a).
+- Typography added in editor, never baked AI text; prompt+result logged.

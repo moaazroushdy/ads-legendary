@@ -165,7 +165,7 @@ plan — adjust the "required" column per cycle, never silently.
 | 5 | Angles × hooks (4 Angle & hook) | 6 × 3 = 18 | | |
 | 6 | Production prompts with negatives + safe space (5 Prompt) | = shortlisted cells | | |
 | 7 | Creatives per cell × formats planned (6 Production) | cells × formats | | |
-| 8 | QC sheets scored 7/7 (7 QC) | = live creatives | | |
+| 8 | QC sheets scored 8/8 (8 QC) | = live creatives | | |
 | 9 | Landing pages with message match + tracking test record (8) | per destination | | |
 | 10 | Live test cells = planned cells, naming convention on (9 Publish) | = plan | | |
 | 11 | Pre-registered thresholds + sample + decision date (9/PDCA Plan) | 1 set per cycle | | |
@@ -254,3 +254,8 @@ measured values or retired.
 - `../../templates/experiment-log.md` — the log this skill audits against.
 - `../paid-media-ops`, `../campaign-analysis`, `../cro-ab-testing`,
   `../ad-qc-gates` — decisions, teardowns, test design, pre-spend gates.
+
+## Source-bank additions (2026-12-14, see ../../SOURCE-BANK.md)
+- Deming preferred PDSA over PDCA: STUDY (compare actual vs PREDICTED,
+  revise the theory), not just Check. Write the prediction BEFORE the test.
+  https://deming.org/explore/pdsa/ · https://asq.org/quality-resources/pdca-cycle

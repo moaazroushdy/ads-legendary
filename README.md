@@ -6,7 +6,7 @@
 ### نظام تشغيل الإعلانات اللي توقف السكرول، وتمسك المخ، وتبيع.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/skills-27-blue.svg)](skills/)
+[![Skills](https://img.shields.io/badge/skills-30-blue.svg)](skills/)
 [![Pipeline](https://img.shields.io/badge/pipeline-12_stages-red.svg)](PIPELINE.md)
 [![QC](https://img.shields.io/badge/QC_gates-8%2F8-green.svg)](skills/ad-qc-gates/SKILL.md)
 [![Evidence](https://img.shields.io/badge/claims-evidence--labelled-purple.svg)](SOURCES.md)
@@ -15,9 +15,9 @@
 
 ![Ads Legendary](assets/social-preview.png)
 
-**27 skills · 12-stage pipeline · 8/8 QC gates · Top-20 experts × their best videos · 40 books distilled to essence · 10 legendary ads dissected · Egypt/dialect aware · zero fake proof**
+**30 skills · 12-stage pipeline · 8/8 QC gates · Top-20 experts × their best videos · 40 books distilled to essence · 10 legendary ads dissected · Egypt/dialect aware · zero fake proof**
 
-[⚡ Quickstart](#-quickstart-60-seconds) · [🧠 Skills](#-the-27-skills) · [🔁 Pipeline](#-the-12-stage-pipeline) · [📈 Proof of strength](#-proof-of-strength) · [🚀 Launch](#-launch--trend-plan)
+[⚡ Quickstart](#-quickstart-60-seconds) · [🧠 Skills](#-the-30-skills) · [🔁 Pipeline](#-the-12-stage-pipeline) · [📈 Proof of strength](#-proof-of-strength) · [🚀 Launch](#-launch--trend-plan)
 
 </div>
 
@@ -52,7 +52,7 @@ cat examples/end-to-end-mepapple-brief.md
 **Use with your AI agent:** point it at this repo and say:
 `"Use ads-legendary PIPELINE.md. Product: [X]. Price: [Y]. Audience: [Z]. Run stages 0-7 and show me exit gates."`
 
-## 🧠 The 27 skills
+## 🧠 The 30 skills
 
 | Cluster | Skills |
 |---|---|
@@ -60,6 +60,7 @@ cat examples/end-to-end-mepapple-brief.md
 | **Engagement science** | engagement-share-comment-secrets · signal-vs-noise-attention 🆕 · media-and-attention · shortform-clipping |
 | **Psychology & offer** | customer-psychology-desire · offer-architecture · sales-closing-legends · character-and-format-fingerprint 🆕 |
 | **Growth engine** | marketing-plan · competitor-ad-analysis · social-listening · lead-research · outreach-gtm · ads-seo · publishing-distribution · paid-media-ops |
+| **Platform algorithms** | youtube-algorithm-viral 🆕 · tiktok-algorithm-viral 🆕 · facebook-algorithm-viral 🆕 |
 | **Proof & control** | ad-qc-gates · quality-monitoring · campaign-analysis · cro-ab-testing |
 
 Each skill: essence (الزتونة), formula, measurable rules, QC checklist,
@@ -79,10 +80,13 @@ thresholds; no claim without proof on file; ethical hook buttons only
 
 | Asset | Count | Where |
 |---|---|---|
-| Skills with QC checklists | **27** | `skills/` |
+| Skills with QC checklists | **30** | `skills/` |
 | Experts studied (best videos each) | **Top 20** | `research/experts-top20-videos.md` |
 | Books distilled to essence | **40** (10 ads + 10 marketing + 10 sales + 10 visual/engagement) | `research/books-*.md` |
 | Legendary ads dissected | **10** (mechanism + formula + prompt) | `research/best-ads-top10-analysis.md` |
+| Viral validation test | **20 videos >1M views scored** | `research/validation-20-viral-videos.md` |
+| Source bank (goal 100/topic) | **220 verified, 0 duplicates** | `SOURCE-BANK.md` |
+| Full request audit | **26 items** | `AUDIT.md` |
 | AI-video creators | **Top 10** | `research/ai-video-top10.md` |
 | Engagement creators | **Top 10** (MrBeast → Ryan Trahan) | `skills/engagement-share-comment-secrets` |
 | Source repos audited | **12** (stars/licenses/verdicts) | `SOURCES.md` |

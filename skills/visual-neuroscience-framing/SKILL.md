@@ -125,3 +125,21 @@ in the master file, not the viewer's hand.
 - [ ] Pacing check: state change every 2–5 s logged with timestamps
 - [ ] Angle log: every cut has angle/size/direction reason; 180° respected
 - [ ] Colour: 60/30/10 areas, one saturated accent, brand anchor exact
+
+
+## Validation note (2026-12-14, research/validation-20-viral-videos.md)
+20 winners >1M views: visual contrast/centering/negative space
+17/20; pacing state-change 2-5s 15/20 (15/17 native short-form).
+Updates: (1) Contrast may be verbal/identity when the visual is
+deliberately low-fi (Dollar Shave warehouse, Hormozi talking head) —
+gate is "one focal point + one contrast channel", not polish.
+(2) Pacing 2-5s is scoped to short-form retention; it is explicitly
+off for toddler content (Ms Rachel slow pace wins), long-form
+education and authority talking heads.
+
+## Source-bank additions (2026-12-14, see ../../SOURCE-BANK.md)
+- NN/g squint test: blur/squint — if hierarchy dies, fix size/weight/space
+  before color. Proximity overpowers similarity: grouping by distance first.
+  https://www.nngroup.com/articles/visual-hierarchy-ux-definition/
+- WCAG contrast is never rounded: 4.499:1 FAILS 4.5:1. Text over video gets a
+  scrim/pill, measured on the brightest frame. https://www.w3.org/TR/WCAG22/

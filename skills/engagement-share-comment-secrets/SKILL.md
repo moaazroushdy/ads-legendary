@@ -107,3 +107,22 @@ breakdown — anything a viewer needs later. Say the save reason on screen:
 Measure: shares, comments, saves per 1,000 views; comment quality
 (debate vs spam); rewatch rate. Compare against channel baseline, not
 universal numbers.
+
+
+## Validation note (2026-12-14, research/validation-20-viral-videos.md)
+20 winners >1M views (descriptive hit rates, no controls): share
+trigger 19/20 and fingerprint 18/20 are near-universal; comment
+trigger 15/20; payoff+loop 12/20; save trigger only 7/20. Updates:
+(1) Save is a utility-niche lever (education/kids-replay/business) —
+do not demand it from entertainment/motivation/comedy. (2) Split
+payoff+loop: payoff-last applies to scripted winners generally;
+loop is short-form only (ads end on CTA/tagline, long-form on
+completion). (3) Exclude paid/promoted views from validation —
+Hilton/Deepika Reel: 1.9B views, rubric score 1/10.
+
+## Source-bank additions (2026-12-14, see ../../SOURCE-BANK.md)
+- Berger & Milkman (2012, peer-reviewed): sharing is driven by high-arousal
+  emotion (awe/anger/anxiety), not valence — sad/content pieces don't spread.
+  Design the arousal spike, then give it a STEPPS receiver. https://psycnet.apa.org/record/2012-07681-005
+- Jenny Hoyos: visual 1s hook + foreshadowed payoff + visible progress
+  (timer/list/counter) + loop ending. Progress you can SEE holds retention.

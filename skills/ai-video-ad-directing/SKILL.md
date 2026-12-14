@@ -83,3 +83,9 @@ description: Direct AI video ads (UGC + cinematic) — prompting, camera languag
 - [ ] Claims true, testimonial real or clearly fictional, AI label on
 - [ ] Audio: VO clear on phone speaker, music ducked, loudness ~−14 LUFS
 - [ ] Correction ledger updated: every failed take → one written DO/DON'T rule
+
+## Source-bank additions (2026-12-14, see ../../SOURCE-BANK.md)
+- One scene/beat per generated clip; chain clips by last frame. Dialogue:
+  colon, no quotes (Veo official). https://cloud.google.com/gemini-enterprise-agent-platform/models/video/best-practice
+- Sora API is deprecated/shutting down (reported) — treat Sora prompt dialect
+  as legacy; port structures to Veo/Kling/Runway. https://platform.openai.com/docs/guides/video-generation

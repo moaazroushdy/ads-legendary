@@ -68,3 +68,12 @@ Iteration: one element per generation; chain edits; never regenerate whole scene
 - [ ] Negative space + safe zones for hook text
 - [ ] Negatives listed; no AI tells
 - [ ] Output contract: angles differ, formats listed
+
+## Source-bank additions (2026-12-14, see ../../SOURCE-BANK.md)
+- Veo dialogue syntax (official): `Character says: line` — colon, NO quotation
+  marks; quotes can render as on-screen text. One focused scene/beat per clip.
+  https://cloud.google.com/gemini-enterprise-agent-platform/models/video/best-practice
+- Character consistency = verbatim character block pasted unchanged into every
+  shot prompt + same seed where supported (Google best-practice doc above).
+- Image-to-video: prompt the MOTION only, never redescribe the image
+  (Runway guidance, secondary-reported — grade c).

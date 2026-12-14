@@ -19,3 +19,33 @@ Keyword map (intent clusters) → ad groups by intent → copy variants → land
 - [ ] Search term report reviewed, negatives added
 - [ ] Message match headline→H1
 - [ ] Mobile speed + Core Web Vitals checked
+
+## الزتونة (Essence)
+Ads SEO = being the answer at the exact intent moment, in the customer's
+own words. Search captures declared demand; social/video search captures
+discovery demand. The mechanism is message match end-to-end: query →
+ad headline → landing H1 → first 100 words all say the same promise, so
+relevance (Quality Score / ranking) and trust compound instead of leaking.
+GEO/AEO addendum: AI answers cite clear, structured, sourced pages — FAQ
+schema, named author, dated proof make you citable (b).
+
+## Core formula
+`Intent cluster × customer language × message match × proof (E-E-A-T)
+× speed = qualified click`. A keyword without a matching landing is
+rented traffic; a landing without intent is a brochure.
+
+## Worked example
+Query cluster "ألم الركبة عند طلوع السلم" (dialect, problem intent):
+ad headline 1 = that phrase, headline 2 = mechanism/benefit, headline 3 =
+price/COD proof; landing H1 repeats headline 1, first 100 words answer
+the stair moment, FAQ handles safety/price/delivery, WhatsApp CTA.
+Video twin: spoken phrase in first 10 s, title = phrase + curiosity,
+captions on. Negatives mined weekly from search-terms report.
+
+## Measurable rules
+- One intent cluster = one ad group = one landing section; no mixing
+  informational with transactional (a/b).
+- Search-terms report reviewed weekly; negatives added, winners promoted
+  to organic content (b).
+- Mobile LCP/Core Web Vitals checked before scaling spend (a).
+- Hashtags 3–5 specific; generic tags are noise (c).

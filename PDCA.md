@@ -6,7 +6,7 @@
 > hypothesis carried from a written prediction to a written decision.
 >
 > **Golden rule (inherited from PIPELINE):** no creative before offer +
-> positioning; no spend before QC 7/7 + pre-written kill/scale thresholds;
+> positioning; no spend before QC 8/8 + pre-written kill/scale thresholds;
 > no claim without proof on file. PDCA adds: **no decision without a
 > pre-registered threshold, and no cycle without a logged learning.**
 
@@ -24,7 +24,7 @@
         ▼                                                        │
    PLAN (0–4) ──► DO (5–9) ──► CHECK (10) ──► ACT (11) ──► learning log
    hypothesis     ship test     funnel read    scale/kill/      │
-   + thresholds   QC 7/7        vs prediction  standardise ─────┘
+   + thresholds   QC 8/8        vs prediction  standardise ─────┘
 ```
 
 - A cycle is **not** a calendar week by definition; it is one hypothesis
@@ -100,7 +100,7 @@ missing — with measurement verified before the first pound is spent.
    space, verbatim on-screen text.
 2. Stage 6 Production: creative set per cell (9:16 / 4:5 / 1:1 as
    planned), captioned, muted-first, frame 0 = hook moment.
-3. Stage 7 QC: `ad-qc-gates` 7/7 per creative; compliance/claims check.
+3. Stage 7 QC: `ad-qc-gates` 8/8 per creative; compliance/claims check.
 4. Stage 8 SEO & landing: message match ad → landing → offer; tracking
    (pixel/events/UTM) verified with a real test conversion, seen end-to-end.
 5. Stage 9 Publish: launch the test matrix as planned — one variable
@@ -114,7 +114,7 @@ missing — with measurement verified before the first pound is spent.
 - Tracking verification record (test event ID/time, where it was seen).
 
 ### Exit gate (all must pass)
-- [ ] Every live creative passed QC 7/7; failures went back to Stage 5/6,
+- [ ] Every live creative passed QC 8/8; failures went back to Stage 5/6,
       never launched "to see".
 - [ ] Tracking test conversion recorded on the live ads, not just preview.
 - [ ] Live cells match the plan cell-for-cell (count verified — see

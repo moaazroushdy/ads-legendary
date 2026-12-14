@@ -22,3 +22,32 @@ LinkedIn: B2B proof/authority. X/Threads: conversation/testing hooks.
 - [ ] Native format per placement
 - [ ] Landing message match + tracking (UTM/pixel/CAPI) verified
 - [ ] Kill/scale rules written before spend
+
+## الزتونة (Essence)
+Publishing is a funnel, not a post button: cold creative earns attention,
+warm creative earns belief, hot creative earns the click/order, customer
+creative earns repeat/referral. Each stage gets different creative —
+showing the cold ad louder to warm people wastes the belief already built.
+Organic-first posting is free testing; paid spend amplifies proven
+winners, it does not discover them expensively.
+
+## Core formula
+`Native format × funnel-stage creative × pre-written kill/scale ×
+verified tracking = distribution you can measure to cash`.
+
+## Worked example (launch week)
+Day 0: post 6 angle natives organically (Reels/TikTok/Shorts), pin the
+objection-answering comment. Day 2: top-2 by hold rate enter paid test
+matrix, equal budgets, thresholds pre-written. Warm pool (video viewers/
+profile visitors) sees proof+FAQ+guarantee creative. Hot pool (landing/
+WhatsApp starters) sees offer/deadline/COD creative. Customers get
+ritual/referral creative. Comments mined daily into objection log →
+next angle batch.
+
+## Measurable rules
+- Tracking (UTM/pixel/CAPI) test event verified BEFORE spend (a).
+- Kill/scale thresholds + minimum sample written before launch; no
+  mid-test threshold edits without logging why (b).
+- Compliance pass per platform: claims substantiated, AI/endorsement
+  disclosure where required, WhatsApp broadcast opt-in only (a).
+- Diagnostic order thumbstop → hold → CTR → CVR → CAC → payback.

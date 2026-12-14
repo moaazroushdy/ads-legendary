@@ -3,7 +3,7 @@
 > Fill every bracket. Delete guidance lines (marked `>`) as you complete each
 > section. Label every number **measured / assumption / target** until it is
 > measured. No creative before §3–§4 are done; no spend before §7 thresholds
-> and the QC 7/7 gate (`skills/ad-qc-gates`) pass.
+> and the QC 8/8 gate (`skills/ad-qc-gates`) pass.
 >
 > Owner: [name] · Approver: [name] · Budget ceiling: [amount/period] ·
 > Single success metric: [metric + number + date]
@@ -111,7 +111,7 @@
 - Voice/casting: [UGC / founder / actor / voiceover — dialect: ___]
 - Claims allowed / banned for this category: allowed [___] · banned [___] ·
   required disclaimer: "[___]"
-- QC: every creative passes `ad-qc-gates` 7/7 before spend. ☐
+- QC: every creative passes `ad-qc-gates` 8/8 before spend. ☐
 
 ## 7. Distribution, funnel & budget
 
@@ -197,7 +197,7 @@
 
 | Horizon | Goal | Key actions | Exit evidence |
 |---|---|---|---|
-| 7 days | [research + offer + creative ready] | [teardown, angles, QC, tracking] | [QC 7/7, thresholds written] |
+| 7 days | [research + offer + creative ready] | [teardown, angles, QC, tracking] | [QC 8/8, thresholds written] |
 | 30 days | [test read + first winners] | [test matrix, follow-up live, SEO live] | [scale/kill decisions logged] |
 | 60 days | [scale winners, widen] | [budget steps, objection ads, new segment/channel test] | [CAC/payback held at scale] |
 | 90 days | [system + retention] | [referral/UGC engine, partnerships, next offer] | [repeat/referral share measured] |

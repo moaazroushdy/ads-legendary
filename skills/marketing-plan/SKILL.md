@@ -71,7 +71,7 @@ what was meant.
 ## Rules
 
 - **No creative before offer + positioning** (§2–§3 of the template done).
-- **No spend before QC 7/7** (`ad-qc-gates`) **+ pre-written thresholds.**
+- **No spend before QC 8/8** (`ad-qc-gates`) **+ pre-written thresholds.**
 - **Label every number** measured / assumption / target until measured.
   Assumptions are fine; unlabelled assumptions and invented sales, efficacy,
   or market claims are not. In regulated categories (health, finance),
@@ -122,3 +122,11 @@ what was meant.
 `examples/worked-example-supplement-brand.md` — a full plan for an Egyptian
 supplement brand (doctor/pharmacy + direct), with assumptions labelled and
 no invented sales claims. Mirror its honesty labelling in every plan.
+
+## Source-bank additions (2026-12-14, see ../../SOURCE-BANK.md)
+- Sharp: growth = mental availability (easy to think of) × physical
+  availability (easy to buy); distinctive assets beat claimed differentiation.
+  https://www.nirzar.in/learn/brand-marketing-guide
+- Positioning lives in the customer's mind against what's already there —
+  own one word, and let it veto off-position ideas.
+  https://en.wikipedia.org/wiki/Positioning_(marketing)

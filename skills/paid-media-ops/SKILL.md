@@ -5,7 +5,7 @@ Adapted in own words; reference: AgriciDaniel/claude-ads (MIT, 11,763★ at audi
 - Launching, auditing, scaling, or killing paid campaigns on any platform (PIPELINE stages 9–10).
 - Budget decisions: where the next pound goes, test vs scale split, when to stop.
 - Diagnosing decay: rising CPA, creative fatigue, tracking breaks, attribution arguments.
-- NOT before ad-qc-gates 7/7 and tracking verification — spend never substitutes for either.
+- NOT before ad-qc-gates 8/8 and tracking verification — spend never substitutes for either.
 
 ## Audit before spend
 - Tracking: pixel/CAPI/UTM/server events verified with a real test conversion, deduplication checked.

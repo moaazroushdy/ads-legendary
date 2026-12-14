@@ -1,0 +1,178 @@
+# TikTok Algorithm & Viral Channel — خوارزمية تيك توك والقناة الفيروسية
+
+## When to use
+Any TikTok decision: hook/completion design, why a video stalled or scaled,
+search vs For You, series/cadence, eligibility or monetisation risk. Load at
+PIPELINE Stage 4 (angle/hook), Stage 9 (publish/distribution), Stage 10
+(measure). Evidence: **(a)** official TikTok statement/help · **(b)**
+corroborated reporting, incl. the labelled 2021 leak · **(c)** heuristic —
+test it. **TikTok publishes no weights, pool sizes, or pass thresholds (a).**
+
+## Essence (الزتونة)
+TikTok ranks **per viewer, not per video**: for each person it predicts the
+probability they will finish, skip, like, comment, share, favourite, follow —
+combines those predictions into one score, and serves the highest (a).
+Follower count and past hits are **not direct ranking factors** (a) — a
+zero-follower video can outrank a celebrity's *for that viewer*. Viral =
+completion + rewatch + share behaviour that survives as the audience widens
+from people who already like this topic to people who merely might.
+
+## How it decides — the official pipeline (a)
+1. **Select** eligible videos (passed moderation; not FYF-ineligible).
+2. **Predict** interaction probabilities per viewer (like/share/comment/skip/
+   finish/favourite/follow/time spent/sound tap are named predictions).
+3. **Rank** by combined score.
+4. **Similarity check** — replace near-duplicates in a row (same sound/creator/
+   theme) to force variety.
+5. **Recommendation rules** — e.g. regional creators included; under-16
+   accounts never recommended; duplicates/spam/already-seen excluded.
+
+### Signal hierarchy (evidence-graded)
+| Rank | Signal | Grade | Note |
+|---|---|---|---|
+| 1 | **Watch behaviour: finish vs skip, time spent, rewatch/replay** | (a) | TikTok's own strong-vs-weak example: finishing a longer video ≫ same-country. Interactions incl. watch time are generally weighted heaviest |
+| 2 | **Share, favourite/save, comment, follow-from-video** | (a) | Named predictions; rarer + costlier than a like, so more informative (b) |
+| 3 | **Like** | (a) | Real but cheap; easily gamed, hence "like bait" suppression (b, leak) |
+| 4 | **Negative: skip speed, Not Interested, hide creator/sound** | (a) | Fast skip is the Shorts-swipe equivalent — the first-seconds verdict |
+| 5 | **Video information: caption, hashtags, sound, on-screen/spoken topic, length, posting time/region/language** | (a) | Classification: tells the system *who to test it on*. Search ranking leans on query match far more than FYF does (a/b) |
+| 6 | Device/account settings (language, country, device) | (a) | Explicitly lower weight — not expressed preferences |
+| — | **Eligibility gate before ranking:** Community Guidelines removal, or FYF-ineligibility for broad-audience unsuitability | (a) | Allowed-on-profile ≠ recommendable. See traps |
+
+## The 2021 leak — labelled, historical, use with care (b)
+*The New York Times* (Ben Smith, 5 Dec 2021) reported an internal "TikTok
+Algo 101" document; TikTok confirmed its authenticity as an explainer for
+non-technical staff. It is **not** current code and publishes no usable
+weights. What it credibly reveals about the objective:
+- Ultimate goal: daily active users, via **retention (coming back)** and
+  **time spent** — notably *not* a satisfaction survey like YouTube's.
+- Illustrative scoring shape: `Plike×Vlike + Pcomment×Vcomment +
+  Eplaytime×Vplaytime + Pplay×Vplay` (predicted probability × value weight).
+  Treat as a diagram of the idea, never as the formula.
+- Counterweights were already being designed: boost same-author value
+  (watching more of a creator compounds), penalise same-tag repetition
+  (boredom), suppress like-bait.
+Independent bot experiments reported by the WSJ found watch time, rewatches
+and pauses drove personalisation fastest (b). Essence: TikTok optimises
+*staying + returning*; design for completion/rewatch first, applause second.
+
+## Satisfaction vs watch time — the platform difference
+YouTube explicitly discounts regretted watchtime via surveys (a, see
+`youtube-algorithm-viral`). TikTok's public docs name no equivalent survey
+objective; its stated criteria are safety, local context, neutrality,
+originality and exploration (a), while the leak shows retention/time-spent
+as the operational target (b). Practical consequence (b/c): on TikTok a
+tense, loopable, slightly-unresolved video can travel on pure watch
+behaviour; on YouTube the same trick must also leave viewers glad they
+watched. Don't port tactics across without re-testing the ending.
+
+## Cold start / test pools
+- Known (a): new *viewers* start from chosen interests or a generalised
+  popular feed; diversity/exploration slots intentionally show some videos
+  outside expressed interests — that exploration is a new creator's door.
+  Similarity + rules steps cap how much of one creator/sound a viewer sees.
+- Inferred (b/c): a new video is tested on viewers whose history matches its
+  classification (topic/sound/language/region), then widened in waves while
+  completion/rewatch/share rates hold against comparable videos. Exact pool
+  sizes ("200 / 1,000 / 10,000-view tests") are folklore — **unpublished**.
+- Cold-start levers you control (b/c): say/show the topic in second 1
+  (spoken + on-screen + caption agree), pick sound/hashtags that classify
+  correctly rather than trend-jack wrongly, post when *your* audience is
+  active so the first test sample is representative. A misclassified video
+  fails its test with the wrong jury.
+
+## Completion / rewatch / share / save / comment hierarchy (design order)
+1. **Stop the skip (0–2 s):** visual hook + spoken tension, muted-legible.
+   The skip prediction is made here.
+2. **Completion:** open loop early, payoff last, no dead air; length is a
+   promise — a tight 18 s at 90% completion beats a padded 45 s at 40% (c,
+   test per niche). For 1 min+ (Creator Rewards territory) completion is
+   harder; earn every 5 s with a state change.
+3. **Rewatch/loop:** ending that recontextualises frame 0, seamless loop,
+   detail viewers missed. Rewatch is the quiet multiplier (b).
+4. **Share:** named receiver ("send to your brother who…"), identity/social
+   currency — see `engagement-share-comment-secrets` STEPPS.
+5. **Save/favourite:** reference value (list, numbers, steps) stated on screen.
+6. **Comment:** ~50/50 contest or prediction lock-in, answerable ≤5 words.
+   Comments that start back-and-forth > comment count alone (b/c).
+7. **Like:** ask last, if at all; like-bait is explicitly suppressed (b).
+
+## Build a viral channel (system)
+1. **Niche = classification clarity:** one audience, one problem/desire,
+   spoken in their words. The system must know whose feed you belong in
+   before it can widen you.
+2. **Format fingerprint:** same premise grammar, set, character, caption
+   style, sound signature — recognisable in 0.5 s, variable topic inside.
+   Similarity check limits back-to-back sameness per viewer, so series
+   instalments should differ in topic/stakes, not just part number (a/b).
+3. **Series with open loops:** "Day 3 of…", recurring contest, escalating
+   stakes; pin the entry instalment; each video stands alone for cold
+   viewers *and* rewards followers (b).
+4. **Cadence = experiments/week you can sustain** (c): commonly 1–3/day for
+   short native formats while testing, then concentrate on winners. No
+   official frequency boost; volume buys test data, quality buys widening.
+   Never let cadence force unoriginal filler (eligibility risk).
+5. **Search as second engine:** caption + spoken + on-screen keywords for
+   the query your buyer types; TikTok search rewards match + engagement (b).
+   FYF finds strangers; search finds intent.
+6. **Analytics loop (per video, 24 h + 7 d):** completion %, avg watch time
+   vs length, rewatch proxy (views vs unique viewers where shown), shares/
+   saves/comments per 1,000 views, follower conversion, traffic source
+   (FYF vs Following vs Search vs Profile). Judge vs your format median.
+7. **Kill/scale:** scale = same format, new topic/stakes within 48 h of a
+   winner; also re-shoot the winner's hook with a stronger first frame.
+   Kill = 3+ tests below median on completion *and* share rate → retire
+   format. A video stalled with high completion but low shares is a
+   packaging/audience-fit problem; low completion is a video problem (c).
+
+## Policy & monetisation traps
+- **FYF-ineligible ≠ removed:** unoriginal/reused without creative edits
+  (incl. others' watermarks/logos), low-effort/minimally-edited clips,
+  engagement bait (like-for-like, false gift/follow incentives), shocking/
+  sexualised/dangerous content, unverified harmful claims, undisclosed ads
+  can stay on profile but exit recommendation — and repeated offences can
+  make the *account* temporarily ineligible (a/b; check live guidelines).
+- **Low views ≠ penalty:** TikTok states low views don't necessarily mean a
+  rule was broken (a). Check analytics/account status before assuming
+  suppression; usually it's skip/completion data.
+- **Creator Rewards** (where available): original, ≥1 min, qualified FYF
+  views and program eligibility rules apply; FYF-ineligible = not rewardable
+  (b — verify current terms/region before planning revenue).
+- Artificial engagement, automation, buying views: prohibited + poisons
+  classification with fake audiences (a/b).
+- Realistic AI content must be labelled per current policy (a/b — verify).
+- Trend/sound rights: commercial use of sounds is restricted; a viral video
+  you can't legally run as an ad or monetise is a rented asset (b).
+
+## Measurable gates (internal (c) targets — not TikTok thresholds)
+- [ ] Frame 0 + first line: topic + tension legible muted in ≤1 s
+- [ ] Completion % and avg-watch/length ≥ format trailing median
+- [ ] Shares + saves per 1,000 views ≥ median; comment trigger declared
+- [ ] Loop/rewatch device present or consciously absent
+- [ ] Classification: spoken, on-screen, caption, hashtags all name same topic
+- [ ] Originality/eligibility: no others' watermark, no bait, AI/ads disclosed
+Diagnose in order: skip problem → completion problem → share problem →
+classification problem. Fix one variable per retest.
+
+## Sources (official first; leak labelled)
+- TikTok Newsroom, "How TikTok recommends videos #ForYou" (2020) — factor
+  groups, strong/weak signal example, follower count not a direct factor,
+  diversity/similarity, eligibility:
+  https://newsroom.tiktok.com/how-tiktok-recommends-videos-for-you?lang=en
+- TikTok Transparency, "Introduction to the TikTok recommendation system" —
+  5-step pipeline, named predictions, moderation/eligibility gate:
+  https://www.tiktok.com/safety/en/transparency/recommendation-system
+- **Leak reporting (b):** Ben Smith, "How TikTok Reads Your Mind", NYT,
+  5 Dec 2021 — internal "TikTok Algo 101", retention + time spent objective,
+  illustrative scoring shape, like-bait suppression:
+  https://www.nytimes.com/2021/12/05/business/media/tiktok-algorithm.html
+- Secondary summary of the leak (DeepLearning.AI, The Batch):
+  https://www.deeplearning.ai/the-batch/what-makes-tiktok-tick
+- Secondary reporting incl. WSJ watch-time/rewatch bot experiments:
+  https://www.popsci.com/technology/tiktok-algorithm/
+
+## Source-bank additions (2026-12-14, see ../../SOURCE-BANK.md)
+- Official creative bar: proposition in first 3s, hook inside 6s, captions
+  5–10 words/sec, 9:16, sound on, safe zones, 3–5 creatives per ad group.
+  https://ads.tiktok.com/resources/help/article/creative-best-practices
+- Follower count and past virality are NOT direct recommendation factors;
+  every video re-earns distribution. https://newsroom.tiktok.com/how-tiktok-recommends-videos-for-you?lang=en

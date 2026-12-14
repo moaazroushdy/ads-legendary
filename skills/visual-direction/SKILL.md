@@ -26,3 +26,31 @@ AI image/video ads, thumbnails, static creative, brand look.
 - [ ] Safe zones respected
 - [ ] Brand recognizable without logo
 - [ ] No AI tells (hands, text, reflections)
+
+## الزتونة (Essence)
+The eye votes before the mind reads: one focal point, one emotion, one
+brand colour anchor, readable at thumbnail size in grayscale. Visual
+direction is memory engineering (Sharp): the same distinctive assets —
+colour, character, type, layout, sound — repeated until the brand is
+recognised without the logo. Frame 0 is the ad; everything after is
+confirmation. Precision specs live in `visual-neuroscience-framing`
+(1080×1920 grid, safe stage, centring ±30 px).
+
+## Core formula
+`One focal point × contrast (≥7:1 hook text target) × negative space
+≥35% × fixed distinctive assets = scroll-stop + memory`.
+
+## Worked example
+Static 4:5: dark ground, product hero centre (30–45% of frame height),
+single saturated accent on product only, hook ≤4 words top-third,
+hands demonstrating mechanism, brand colour strip identical across the
+set. Squint test: one shape survives. Grayscale test: promise still
+reads. 168 px test: contest/promise legible or re-layout, not re-colour.
+
+## Measurable rules
+- 168 px + grayscale + 120 px stamp tests pass before QC (b).
+- Safe zones: nothing critical top 220 / bottom 420 / right rail (9:16).
+- Lighting named (source/direction/temperature) in every prompt (c→test).
+- No baked AI text; condensed bold type in editor, hook overlay ≤4 words.
+- Style system picked once per campaign (UGC raw / premium minimal /
+  bold graphic / cinematic) — mixing systems dilutes memory.

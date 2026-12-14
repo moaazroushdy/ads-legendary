@@ -47,7 +47,7 @@
   guardrails [CPA / frequency / refund rate limits]
 - Minimum sample: [impressions/conversions per cell] · Spend cap: [___]
   · Decision date: [___] · Owner: [name] · Approver sign-off: [date]
-- QC 7/7 passed per creative: [count __/__] · Tracking test event seen:
+- QC 8/8 passed per creative: [count __/__] · Tracking test event seen:
   [event, time, where] · UTM campaign = [EXP ID/cell]
 
 **Do (Stages 5–9)**

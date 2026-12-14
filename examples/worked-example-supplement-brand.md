@@ -169,7 +169,7 @@ a medicine — consult your doctor"), final wording per local compliance review.
 
 - Formats: 9:16 primary (Reels/TikTok), 4:5 and 1:1 cutdowns; muted-first;
   captions ≤6 words/line; Arabic split by words only.
-- QC: `ad-qc-gates` 7/7 per creative; compliance check on every claim word.
+- QC: `ad-qc-gates` 8/8 per creative; compliance check on every claim word.
 
 ## 7. Distribution, funnel & budget
 
@@ -260,7 +260,7 @@ orders and pharmacy feedback; discrepancies flagged, not averaged.
 
 | Horizon | Goal | Key actions | Exit evidence |
 |---|---|---|---|
-| 7 days | Research + offer ready | Stage 1 interviews/phrase bank, Stage 2 teardown with captures, doctor list + script approved, creative shortlist QC 7/7 | Brief signed, thresholds written |
+| 7 days | Research + offer ready | Stage 1 interviews/phrase bank, Stage 2 teardown with captures, doctor list + script approved, creative shortlist QC 8/8 | Brief signed, thresholds written |
 | 30 days | Test + first partners | Launch test matrix in first centre clusters, doctor outreach waves, SEO/landing live, follow-up sequences running | Scale/kill decisions logged; first activated doctors `[count = measured, not promised]` |
 | 60 days | Scale winners | Budget steps on winning angles, objection ads from real replies, pharmacy bridge widened centre by centre | Costs held inside thresholds at higher spend |
 | 90 days | Centre partners + system | Premium centre-partner slots filled where capacity allows, referral engine on, learning log reviewed, next geography/offer decision | Repeat/referral share measured; go/no-go on expansion |
