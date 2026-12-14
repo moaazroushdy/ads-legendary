@@ -92,3 +92,14 @@ Gate 11 already cover the workflow; revisit if mascot channel launches.
 Essence taken, no code copied. Scavio/AnshumanAtrey/pomlabs Ad Library
 APIs seen in search (paid credits/Apify) — not adopted: free Library +
 longevity census covers Stage 1; revisit if volume census needed.
+
+## Competitor census tools (Stage 1, checked 2026-12-14 19:11)
+| Tool | What | Cost | Evidence | Step + settings | Alternatives | License/terms |
+|---|---|---|---|---|---|---|
+| the-baweja/competitor-ad-spy — https://github.com/the-baweja/competitor-ad-spy | Claude skill: Meta Library teardown doctrine (variant clustering, longevity signal, demand pairing, gap+test plan) | Free | MIT, 7 stars, updated 2026-12-08 (c, young) | Stage 1: essence adopted into competitor skill; review code before any install | Manual census + campaign-analysis template | MIT code; Meta ToS governs data use |
+| proxy-intell/facebook-ads-library-mcp — https://github.com/proxy-intell/facebook-ads-library-mcp | MCP server: brand/keyword Meta ads, min_duration_days filter, new/stopped tracking; hosted version covers Meta/Google/LinkedIn/TikTok-EU | Self-host ~$1.88/1k calls via ScrapeCreators (reported); hosted 20 free credits/day reported | Read 2026-12-14 (c) | Stage 1 only if census volume justifies; verify license in repo before use | Free web Ad Library census (default) | Check repo license; scraping ToS risk labelled |
+| Superpixel — https://superpixel.run/ | Chrome extension: domain → marketing tags/pixels + ads pointing to domain across 6 ad libraries | Free | MIT, updated 2026-11-27 (c) | Stage 1: reverse-lookup rival landing domains to find unnamed competitors + their stack | Manual library searches per brand | MIT; library terms govern |
+| TikTok Commercial Content Library/API — https://developers.tiktok.com/products/commercial-content-api | Official EU/EEA/UK/CH ad archive + gated API (reach/targeting, 1y) | Free, application | Official (a) | NOT Egypt: use only for EU rival benchmarking; Egypt = Creative Center Top Ads | Creative Center (Egypt) | TikTok research terms, non-commercial API eligibility |
+Essence taken, no code copied. Paid spy suites (Minea/PiPiAds/BigSpy)
+remain unadopted: free libraries + clustering cover Stage 1; revisit
+only with verified Egypt coverage + data-source legality.
