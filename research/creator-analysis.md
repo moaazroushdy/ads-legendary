@@ -14,3 +14,6 @@ Then: analyze all accessible videos — prompt structure shown on screen, hook t
 
 ## Interim
 Core prompt formulas in this repo are synthesized from practitioner consensus + platform guidance and labelled as such. Nothing is falsely attributed to this creator.
+
+## Second creator link (2026-12-14)
+https://www.facebook.com/share/r/1DjCGspFGG/ — same blocker: Facebook connector not connected, decode failed, identity/repo unknown, videos analyzed 0. Do not attribute method/repo until connected or name/direct links supplied. If his repo is public, link it with license attribution once identified; never copy code violating license.
