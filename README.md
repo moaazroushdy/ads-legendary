@@ -42,3 +42,21 @@ New skills: sales-closing-legends, paid-media-ops, cro-ab-testing, outreach-gtm,
 - research/creator-analysis.md — AbdUlrh Man (@abdullrhmaaan) + Champ McCorkle identified; surgical-edit method into ad-prompt-engineering. YouTube channels not located in public search — send links for full analysis.
 - PDCA.md + skills/quality-monitoring + templates/experiment-log.md — Plan-Do-Check-Act, thresholds, kill/scale, dashboard spec.
 - Stub skills expanded: cro-ab-testing, lead-research, outreach-gtm, shortform-clipping, social-listening, ad-qc-gates, paid-media-ops, sales-closing-legends, marketing-plan. PIPELINE.md full 12 stages.
+
+## Expansion 4 — Engagement secrets + Visual neuroscience + Essence rule (2026-12-14)
+- skills/engagement-share-comment-secrets — top 10 creators (MrBeast,
+  Jenny Hoyos, Kallaway, Hormozi, Gary Vee, Casey Neistat, Ali Abdaal,
+  Mark Rober, Veritasium, Ryan Trahan), STEPPS share triggers, comment
+  triggers, brain-won't-swipe science evidence-graded (information gap,
+  prediction error, Zeigarnik 2025 meta-analysis warning).
+- skills/visual-neuroscience-framing — 1080×1920 grid coordinates, safe
+  zones, centring ±30px, colour 60/30/10 + WCAG contrast, negative
+  space/Gestalt, pacing cuts, camera-angle grammar, measurable QC gates.
+- research/books-visual-engagement-top10.md — Contagious, Made to Stick,
+  Hooked, Influence, Thinking Fast and Slow, Design of Everyday Things,
+  Interaction of Color, Story, Save the Cat, The Visual Story — each with
+  essence (الزتونة), formula, application, example, measurable rule.
+- research/ESSENCE-INDEX.md — audit: no name-only entries in any list;
+  creator-analysis + marketing-diploma-site upgraded to essence format.
+- PIPELINE wired: triggers declared Stage 4, grid spec Stage 5, pacing/
+  angle logs Stage 6, measurable visual+engagement gates Stage 7.
