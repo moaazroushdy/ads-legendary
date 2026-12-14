@@ -123,3 +123,16 @@ validate organic rules.
       fame×uniqueness checked before calling anything "owned"
 - [ ] Enemy/comparative angle legal + sentiment checked (loved-incumbent
       mockery = fail); no copied creative/assets/trademarks
+
+## Gate 14 — Visual science: gaze, complexity, safe zone (2026-12-14 20:11)
+- [ ] Gaze target declared: direct gaze only as hook beat; selling
+      frames gaze/point at product, counter or CTA (eye-tracking a)
+- [ ] Complexity budget: one idea/shot, ≤3 competing elements, short
+      simple scenes; richness across cuts not inside frame (a)
+- [ ] Brand asset readable ≤2s, upper-half preferred; asset speed +
+      misattribution spot-tested, not opinion (System1 a/c transfer)
+- [ ] Meta placements: nothing critical in top 14% / bottom 35%
+      (40% disclaimer) / sides 6%; captions end y≤1248 on 1080×1920;
+      Safe Zone guardrail overlay checked in Ads Manager
+- [ ] Saliency heatmap (or squint/168px proxy) hotspot = message;
+      CTA/product not in predicted fog
