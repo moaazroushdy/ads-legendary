@@ -47,3 +47,10 @@ References: gosom/google-maps-scraper (MIT — ToS caution, see Ethics), eracle/
 - gosom/google-maps-scraper (MIT, 8,778★): adopted WITH ToS caution — Places API/public listings preferred over scraping.
 - eracle/OpenOutreach (Apache-2.0, 4,033★): B2B lead-gen ideas → this skill + outreach-gtm.
 - Egypt governorates/villages method: Moaaz doctor-leads system (own work). Full audit: ../../SOURCES.md.
+
+## Champ Mack channel upgrade (2026-12-14, 39/40 transcripts)
+Source: research/champ-mack-channel-analysis.md (grade c claims, method adopted with ethics filter).
+- **Exact-words fields:** every lead row gains `pain_exact | dream_exact | objection_exact` quoted from their public post/review — outreach quotes their words, never paraphrase-invented pain.
+- **Three extra public lead sources:** (1) competitor unhappy reviewers (1–3★ public reviews = already shopping for better; record review URL + exact complaint); (2) competitor post engagers (public likes/comments, score buyer-fit before contact); (3) lookalike-language (mine what current customers publicly say, find others saying the same — language matching, NOT any platform's private algorithm; never claim otherwise).
+- **Old-lead reactivation queue:** dormant leads re-checked weekly against new public signals (post, review, hiring, expansion); follow-up only on a fresh trigger, capped, opt-out honoured.
+- Guardrail unchanged: public business data + source link per record; scraping profiles/emails at scale can breach ToS — prefer official APIs/public listings, human approves contact.

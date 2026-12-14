@@ -58,3 +58,8 @@ justified by verbatim comment language, none copying rival creative.
 - Ad libraries (Meta/Google/TikTok) show creative + longevity, NOT spend or
   results for normal commercial ads. Longevity = inference, never proof.
   https://www.facebook.com/ads/library · https://adstransparency.google.com
+
+## Champ Mack channel upgrade (2026-12-14)
+- **Steal-first ranked list:** teardown output ends with a ranked "adopt first" list (format/copy/CTA/landing element × evidence of longevity × fit), not a data dump.
+- **Scraper → writer → creative loop:** Meta Ad Library / Google Ads Transparency (official, grade a) → patterns → draft variants in brand voice → human approves budget moves; account connection never auto-spends.
+- Cross-channel winner recycling: winning ad angle becomes post → email → blog (his /ultramarketing assembly line), each re-measured per channel.

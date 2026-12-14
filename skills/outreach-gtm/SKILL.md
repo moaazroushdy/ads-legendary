@@ -49,3 +49,9 @@ References: sachacoldiq/ColdIQ-s-GTM-Skills (no license found — ideas only, no
 - eracle/OpenOutreach (Apache-2.0, 4,033★): B2B lead-gen/outreach ideas.
 - sachacoldiq/ColdIQ-s-GTM-Skills (340★, no licence): trigger/template concepts only.
 - ethanplusai/sellbird (AGPL-3.0, 11,084★): reference only. Full audit: ../../SOURCES.md.
+
+## Champ Mack channel upgrade (2026-12-14)
+- **Comment-gate lead magnet:** one keyword in comments ("offer", "customer") delivers one free skill/file — 34/40 of his Shorts; mechanic = comment volume + DM list + zero landing page. Use where platform rules allow; deliver what was promised, no bait.
+- **Assembly-line roles:** finder → profiler (pain/dream/objection exact words) → writer (voice file) → sender — but the human keeps the send button; automation drafts and queues, owner approves list + message + volume.
+- **Exact-words opener upgrade:** line 1 quotes the prospect's own public words about the problem; proof/offer follows. No quote available = trigger opener, never fabricated quote.
+- **Weekly follow-up cadence:** new public signal = new touch with new value; silence + no signal = cap reached, stop (see lead-research reactivation queue).

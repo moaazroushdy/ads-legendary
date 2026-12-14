@@ -330,3 +330,9 @@ any gate below is an internal target vs your own format median.
   (same format, new variable, within 48 h–7 days); port to another platform
   only after re-packaging to its objective and re-testing — a TikTok loop
   ending is not automatically a YouTube-satisfying ending.
+
+## Champ Mack wiring (2026-12-14, full channel 39/40 transcripts)
+- Stage 0: facts file + voice file + reverse-prompt interview (AI interviews owner on gaps after ingesting last 30 days) before any creative — kills invented claims.
+- Stage 1: exact-words mining (pain/dream/objection quotes) + competitor offer census + unhappy-reviewer/engager sources (public only).
+- Stage 2: steal-first ranked list as exit artifact.
+- Stage 9/11: comment-gate lead magnet where allowed; monthly kill/double review of skills/channels; human keeps send/spend buttons at every stage.

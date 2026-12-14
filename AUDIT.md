@@ -11,7 +11,7 @@ No GitHub upload in this pass (parent handles it).
 | # | Request | Status | Evidence (path · lines) | Gap / note |
 |---|---|---|---|---|
 | 1 | FB creator AbdUlrh Man | Partial (honest) | `research/creator-analysis.md` · 55; method also in `skills/ad-prompt-engineering/SKILL.md` · 70 | 1 reel analyzed in detail; YouTube channel not found in public search — needs link from Moaaz. Essence+formula+example present. |
-| 2 | FB creator Champ McCorkle | Partial (honest) | `research/creator-analysis.md` · 55 | 1 reel + full playbook page; no YouTube/GitHub repo found; claims labelled unverified. Essence+formula+example present. |
+| 2 | FB creator Champ McCorkle / Champ Mack | Done (2026-12-14) | `research/champ-mack-channel-analysis.md` · 177; `research/creator-analysis.md` | YouTube @champmack supplied by Moaaz: 40/40 Shorts inventoried, 39/40 transcripts analysed (1 no captions), claims audited unverified, GitHub = empty profile repo, integrated into lead-research/outreach-gtm/offer-architecture/competitor-ad-analysis/PIPELINE. |
 | 3 | Ahmed Ibrahim YT 13/13 | Done | `research/ahmed-ibrahim-channel-analysis.md` · 90 | 13/13 videos inventoried (2 long + 11 Shorts), 11 essence lessons, claims audit (goldfish myth, unverified billions), best-sources table. |
 | 4 | Top-20 experts × 10 videos | Partial (honest) | `research/experts-top20-videos.md` · 839 (+ parts 134/184/178/339); `research/experts-top10.md` · 359 | 20/20 persons with core method + per-video lessons, but **153/200 videos**: Ogilvy 8, Bernbach 10, Hopkins 7, Reeves 8, Sugarman 8, Halbert 6, Kennedy 7, Hormozi 10, Gary Vee 10, Sutherland 10, Caples 5, Schwartz 9, Cialdini 10, Godin 10, Trott 8, Arden 2, Burnett 5, Wells Lawrence 10, Gossage 0, Sharp 10. Shortfalls are historical/pre-YouTube figures, explicitly not padded. |
 | 5 | Books essence: advertising 10 | Done | `research/books-advertising-top10.md` · 357 | 10/10, principles + actionable rules + example + skill mapping per book. |
@@ -61,7 +61,7 @@ quality videos), not skipped work.
 
 ## Open items for parent / Moaaz (not fixable from disk)
 
-- AbdUlrh Man + Champ McCorkle YouTube links → then full video analysis.
+- AbdUlrh Man YouTube link → then full video analysis. (Champ Mack resolved 2026-12-14.)
 - YAML frontmatter (`name`/`description`) on 26/27 skills if agent-loader
   compatibility is wanted (only `ai-video-ad-directing` has it).
 - "40 books" wording: 40 entries with cross-list repeats; rename to

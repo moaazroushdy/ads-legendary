@@ -1,7 +1,7 @@
 # Source Bank — Marketing Plan & Strategy — خطة واستراتيجية التسويق
 
 > Registry for `skills/marketing-plan/SKILL.md`. Goal: 100 verified sources/topic via hourly accumulation (rules in `../../SOURCE-BANK.md`).
-> Count this run: **37** · Grades: (a) official/peer-reviewed/measured · (b) practitioner/book consensus · (c) heuristic/single-creator — test it.
+> Count this run: **39** · Grades: (a) official/peer-reviewed/measured · (b) practitioner/book consensus · (c) heuristic/single-creator — test it.
 > Dedupe key: normalized URL (YouTube = video ID). One URL lives in exactly one topic file.
 
 | # | Source | Type | Essence (الزتونة) | Grade | URL |
@@ -43,3 +43,5 @@
 | 35 | Dave Trott — Dave Trott at BrightonSEO 2019, "Simple is Smart. Complicated is Stupid" (embedded clip) | video | Primary/about talk in repo experts-top20 set; core method distilled in research/experts-top20-videos.md under Dave Trott. | b | https://www.youtube.com/watch?v=4erCls-NshI |
 | 36 | Dave Trott — COURAGE: Gertcha (Classic Advertising) (Dave Trott) | video | Primary/about talk in repo experts-top20 set; core method distilled in research/experts-top20-videos.md under Dave Trott. | b | https://www.youtube.com/watch?v=S0OL8smfrvg |
 | 37 | Dave Trott — Trott on attention/entertainment/simplicity (Bite-Sized Marcomms embed) | video | Primary/about talk in repo experts-top20 set; core method distilled in research/experts-top20-videos.md under Dave Trott. | b | https://www.youtube.com/watch?v=dmFdTDAgRQw |
+| 38 | Champ Mack — YouTube channel @champmack (40 Shorts, 39 transcripts analysed) | expert/channel | Skills-as-assets OS: escape chat, facts+voice files, one job=one skill, comment-gate lead magnet; claims unverified (grade c). Full analysis: research/champ-mack-channel-analysis.md | c | https://youtube.com/@champmack |
+| 39 | msitarzewski/agency-agents (MIT, 170k+★) | repo | 230+ specialist agent files by division; install sales/marketing divisions only (context bloat if all). Champ "200 agents" video source. | b | https://github.com/msitarzewski/agency-agents |

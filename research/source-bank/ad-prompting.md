@@ -1,7 +1,7 @@
 # Source Bank — Ad Prompting — برومبت الإعلان
 
 > Registry for `skills/ad-prompt-engineering/SKILL.md`. Goal: 100 verified sources/topic via hourly accumulation (rules in `../../SOURCE-BANK.md`).
-> Count this run: **14** · Grades: (a) official/peer-reviewed/measured · (b) practitioner/book consensus · (c) heuristic/single-creator — test it.
+> Count this run: **15** · Grades: (a) official/peer-reviewed/measured · (b) practitioner/book consensus · (c) heuristic/single-creator — test it.
 > Dedupe key: normalized URL (YouTube = video ID). One URL lives in exactly one topic file.
 
 | # | Source | Type | Essence (الزتونة) | Grade | URL |
@@ -20,3 +20,4 @@
 | 12 | Tim Simmons — prompt-length sweet spot (Bridge workflow) | expert | LLM structures actions before generation; Veo-class prompts too short = vague, too long = dropped action; one prompt = one beat. | c | https://www.informediation.com/blog/2025/04/09/tims-ai-workflow-for-the-bridge/ |
 | 13 | Kling character-consistency prompt anchor | tool/guide | Repeat a verbatim textual anchor block + Elements reference images every shot; camera formula subject+action+scene+camera+light+atmosphere. | c | https://videosprompt.org/blogs/kling-3-0-character-consistency |
 | 14 | AI UGC script-first 4 beats (Jordan Hongtai guide) | expert/guide | Hook 0–3s → problem → product in hand → one CTA; 60–110 words for 20–40s UGC; script before any generation. | c | https://www.jordanhongtai.com/guides/ai-ugc-ads-first-client |
+| 15 | Champ Mack — Build 100 Agents with 1 Prompt (ultracode) | expert/video | Dynamic-workflow subagent teams; real feature, ~16 concurrent default, token cost rises — 100 is a request not guarantee. | c | https://www.youtube.com/shorts/qi5BvGvC2eo |

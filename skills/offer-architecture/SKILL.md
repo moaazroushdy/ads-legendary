@@ -56,3 +56,7 @@ terms writable in one sentence or they do not ship.
 - Hormozi official: list every problem, map each to a solution, stack the
   solutions — the offer is the problem-map made visible.
   https://www.acquisition.com/training/offers4
+
+## Champ Mack channel upgrade (2026-12-14)
+- **Competitor offer census before rebuilding:** table every nearby competitor's service / price / guarantee / bonuses from public pages+ads, rank your offer against the field, then rebuild with value equation — price position is data, not vibes. His /offer video is the worked pattern; his "$1,000/hour still under market" is an unverified claim, the census method is the transferable part.
+- **Price-anchor honesty:** former-price anchors ("was $15,000/month, now free") only if literally true and provable; otherwise anchor on cost-of-problem math.

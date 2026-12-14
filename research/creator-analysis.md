@@ -53,3 +53,11 @@ AbdUlrh Man YouTube not located; 1 video. Champ no YouTube/repo located; 1 reel 
   Apply: lead-gen/ads ops; quote prospect's exact words; human approves
   every send/spend. Example: competitor-ad study skill → draft ads →
   AI audit → human launches.
+
+## Update 2026-12-14 — Champ Mack YouTube resolved
+Moaaz supplied https://youtube.com/@champmack. Full analysis:
+`research/champ-mack-channel-analysis.md` — 40/40 Shorts inventoried,
+39/40 transcripts analysed, 1,250 subs, 153,341 total views.
+System essence, content formula, claims audit (all money/hours claims
+unverified), ethics corrections, and skill integration recorded there.
+AbdUlrh Man YouTube still not located.

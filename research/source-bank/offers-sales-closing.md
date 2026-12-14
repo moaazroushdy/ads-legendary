@@ -1,7 +1,7 @@
 # Source Bank — Offers & Sales Closing — العروض والإغلاق
 
 > Registry for `skills/offer-architecture/SKILL.md + skills/sales-closing-legends/SKILL.md`. Goal: 100 verified sources/topic via hourly accumulation (rules in `../../SOURCE-BANK.md`).
-> Count this run: **27** · Grades: (a) official/peer-reviewed/measured · (b) practitioner/book consensus · (c) heuristic/single-creator — test it.
+> Count this run: **28** · Grades: (a) official/peer-reviewed/measured · (b) practitioner/book consensus · (c) heuristic/single-creator — test it.
 > Dedupe key: normalized URL (YouTube = video ID). One URL lives in exactly one topic file.
 
 | # | Source | Type | Essence (الزتونة) | Grade | URL |
@@ -33,3 +33,4 @@
 | 25 | Alex Hormozi — $100M Offers Summary: Stop Competing on Price (3 Skills + 4 AI Prompts) (Summary) | video | Value equation, obstacle removal and Grand Slam construction translated into copy-ready AI prompts. | b | https://www.youtube.com/watch?v=vqBPfT8ra4c |
 | 26 | Alex Hormozi — "$100M Offers" by Alex Hormozi: Key Points & Full Book Summary (Summary) | video | Chapter-by-chapter map: starving crowd, value pricing, scarcity/urgency, bonuses, guarantees, naming. | b | https://www.youtube.com/watch?v=WIZQCNmx7lo |
 | 27 | Alex Hormozi — Alex Hormozi: 4 Rules to Scale Paid Ads Fast (Simple Guide) (Breakdown) | video | Lead with pain, proof over promises, remix winners into many variations, fix lead quality with offer design. | b | https://www.youtube.com/watch?v=R7fqM_jIqDk |
+| 28 | Champ Mack — Claude Just Changed Sales Forever (/offer census) | expert/video | Competitor offer census service/price/guarantee → rank yours → Hormozi rebuild; price claims unverified. | c | https://www.youtube.com/shorts/Vtap2qyrnwU |

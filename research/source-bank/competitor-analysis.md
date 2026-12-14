@@ -1,7 +1,7 @@
 # Source Bank — Competitor Analysis — تحليل المنافسين
 
 > Registry for `skills/competitor-ad-analysis/SKILL.md`. Goal: 100 verified sources/topic via hourly accumulation (rules in `../../SOURCE-BANK.md`).
-> Count this run: **10** · Grades: (a) official/peer-reviewed/measured · (b) practitioner/book consensus · (c) heuristic/single-creator — test it.
+> Count this run: **11** · Grades: (a) official/peer-reviewed/measured · (b) practitioner/book consensus · (c) heuristic/single-creator — test it.
 > Dedupe key: normalized URL (YouTube = video ID). One URL lives in exactly one topic file.
 
 | # | Source | Type | Essence (الزتونة) | Grade | URL |
@@ -16,3 +16,4 @@
 | 8 | Apple 1984 — enemy positioning case | case/video | Name the enemy, cast customer as hero, cinematic contrast; one airing as event. Sales figures conflict — cite range/unknown. | b | https://vartise.com/apple-1984-super-bowl-ad/ |
 | 9 | Nike Just Do It — identity command case | case/video | 3-word imperative + ordinary hero + consistent assets for decades; identity over features. | b | https://en.wikipedia.org/wiki/Just_Do_It |
 | 10 | Apple Think Different — tribe manifesto case | case/video | Celebrate audience identity tribe, product almost absent; belonging as positioning. | b | https://www.brandingmag.com/john-james/brand-campaigns-part-5-3-did-apples-brand-advertising-lead-to-brand-growth/ |
+| 11 | Champ Mack — Claude Just Changed Meta Ads Forever | expert/video | Ad Library scraper → writer → creative → budget-move proposals, human approves spend. | c | https://www.youtube.com/shorts/tt4r6QkDYtA |
