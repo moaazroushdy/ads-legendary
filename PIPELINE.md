@@ -373,3 +373,14 @@ any gate below is an internal target vs your own format median.
   celebrity; backlash sentiment gate).
 - Next in rotation: competitor-ad-analysis / visual-science-framing
   (11/100 each).
+
+## Hourly evolve wiring 2026-12-14 19:11 EET (Competitor)
+- Stage 1: census coverage truth (Meta API/TikTok library = no Egypt
+  commercial data; web libraries + OOH log), variant clustering,
+  demand-side pairing, ESOV estimate, asset-ledger audit.
+- Stage 7: Gate 13 competitor census honesty. Stage 2 output: ranked
+  steal-first + 6 gap angles + test plan, enemy-angle legal/sentiment.
+- Measure: research/hourly-2026-12-14-1911-20-ads.md (competitor lens:
+  Egypt rented-fame stack vs owned format; enemy play works global,
+  backfires vs loved local incumbent).
+- Next in rotation: visual-science-framing (11/100, thinnest).
