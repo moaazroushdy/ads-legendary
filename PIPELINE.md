@@ -336,3 +336,13 @@ any gate below is an internal target vs your own format median.
 - Stage 1: exact-words mining (pain/dream/objection quotes) + competitor offer census + unhappy-reviewer/engager sources (public only).
 - Stage 2: steal-first ranked list as exit artifact.
 - Stage 9/11: comment-gate lead magnet where allowed; monthly kill/double review of skills/channels; human keeps send/spend buttons at every stage.
+
+## Hourly evolve wiring 2026-12-14 15:11 EET
+- Stage 3: character = fluent device + sonic sting + lore engine
+  (character-and-format-fingerprint, measured: Effie×System1, Ipsos,
+  Aldi Kevin, Duolingo Duo); 3-year commitment, Fame×Uniqueness ≥50/50.
+- Stage 6/7: upscale via TOOLS.md registry (Real-ESRGAN/Video2X/
+  SeedVR2/ComfyUI, licenses noted); Gate 9 character+sonic+upscale QC.
+- Measure: research/hourly-2026-12-14-1511-20-ads.md (Egypt Ramadan vs
+  global Christmas; SHR 20/20, Egypt FPR 2/10 = owned-character gap).
+- Next in rotation: tiktok-algorithm-viral (6/100, thinnest topic).

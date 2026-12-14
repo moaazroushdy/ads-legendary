@@ -70,3 +70,31 @@ plot optional, in kids/AI-novelty niches.
   appeal + exaggeration carry memorability. https://www.lafilm.edu/blog/history-and-use-12-principles-of-animation/
 - Distinctive-asset test (Romaniuk/Sharp): Fame × Uniqueness — an asset only
   counts if people recognize it AND attribute it to you, not the category.
+
+## Hourly evolve 2026-12-14 15:11 EET — fluent device + sonic + lore (measured)
+- **Character is a fluent device, not decoration.** Effie×System1
+  *Creative Dividend* (1,265 campaigns): fluent character 2.2× chance of
+  high distinctiveness vs logo 1.0 and celebrity 1.2. Ipsos *Power of
+  You* (2,015 US ads): top-third branded-attention ads 6.01× more likely
+  to use a character, 8.53× a sonic cue — association in pre-tests,
+  quote precisely, never as "6× recall".
+- **Always pair character + sonic sting + catchphrase.** Sound is the
+  only asset class that beats character; together they survive muted,
+  cropped, and audio-only placements.
+- **Consistency compounds, novelty resets.** DBA brands: 2.4★ at year 1
+  → 3.5★ at 4–5 years (System1). Aldi Kevin the Carrot: 3.0★ (2016) →
+  5.9★ (2026), 7 straight 5★ Christmases. Rule: minimum 3-year /
+  90-post commitment before judging a character; change the story,
+  never the silhouette/voice/colour.
+- **Lore engine (Duolingo Duo):** love interest + enemy + struggle +
+  running gag tied to the product habit; comment section is the brief;
+  mascot account = character's channel, not brand channel; no hard CTA
+  in lore posts. Egypt translation: dialect catchphrase + family/
+  neighbourhood cast, not a rented singer.
+- **Egypt gap (Ramadan data):** top Ramadan films are song + borrowed
+  celebrity with paid-inflated counts (Orange/Amr Diab 334.4M, 2026).
+  Borrowed fame scores FPR=0 in our rubric — an owned character is the
+  unclaimed distinctive asset in Egyptian telecom/banking/fintech.
+- **QC add:** Fame × Uniqueness pre-test (≥50% link asset to you,
+  ≥50% link it to you only — Romaniuk thresholds) before scaling spend;
+  character+sonic present in frame 0–3s; silhouette readable at 168px.

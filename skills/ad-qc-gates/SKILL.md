@@ -71,3 +71,11 @@ ending (short-form only; ads may end on CTA/tagline), But/Therefore
 (13/20; escalation chain substitutes in procedural/gag formats).
 Tag paid/promoted distribution separately — paid views never
 validate organic rules.
+
+## Gate 9 — Character + sonic + upscale integrity (2026-12-14 hourly)
+- [ ] Ownable character/format present frame 0–3s; borrowed celebrity ≠ pass
+- [ ] Sonic sting/catchphrase present and logged as an asset file
+- [ ] Fame × Uniqueness pre-test ≥50/50 before scaling spend (Romaniuk)
+- [ ] Upscale tool/model/settings logged (TOOLS.md); before/after 100%
+      compare: no invented text/face/label detail; Arabic ligatures intact
+- [ ] No diffusion upscale on proof/claim/product-label frames
