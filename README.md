@@ -30,3 +30,6 @@ MIT License. Built 2026-12-14.
 
 ## Expansion 2026-12-14 — Legendary marketing for ANY business
 New skills: customer-psychology-desire (attention→desire→buy→love), ad-directing-production (إخراج إعلانات), publishing-distribution, competitor-ad-analysis (+tools), ads-seo, marketing-plan. Plus templates/marketing-plan-template.md, examples/worked-example-supplement-brand.md, research/sales-books-and-tools.md (best 10 sales books + tools). Second Facebook creator link documented in research/creator-analysis.md — access blocked until Facebook connected.
+
+## Expansion 2 — Legends + Diploma + GitHub audit
+New skills: sales-closing-legends, paid-media-ops, cro-ab-testing, outreach-gtm, lead-research, social-listening, shortform-clipping. See PIPELINE.md (end-to-end workflow), SOURCES.md (12-repo audit with stars/licenses/verdicts), research/marketing-diploma-site.md (moaazeng.github.io/market_deploma studied from public repo).
