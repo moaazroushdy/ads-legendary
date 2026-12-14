@@ -110,3 +110,16 @@ validate organic rules.
       changes preview-approved, health claims re-verified after AI edit
 - [ ] Metrics: comments+shares/1k, non-follower share, hides/reports —
       cross-platform brand-reported views never the verdict
+
+## Gate 13 — Competitor census honesty (2026-12-14 19:11 hourly)
+- [ ] Census source coverage stated (Meta web=active-only Egypt, API=
+      political/EU only, TikTok library=EU only); no "API data" claim
+      for Egypt commercial ads; scraper use ToS/pricing labelled
+- [ ] Variants clustered by hook×offer×format; longevity = inference
+      labelled, never profit/spend proof; first-seen dates recorded
+- [ ] Demand side paired: gap angle quoted in customer language
+      (comment/search/review), not invented from rival creative alone
+- [ ] ESOV/SOV figures labelled estimates with method; asset ledger
+      fame×uniqueness checked before calling anything "owned"
+- [ ] Enemy/comparative angle legal + sentiment checked (loved-incumbent
+      mockery = fail); no copied creative/assets/trademarks
