@@ -77,3 +77,39 @@ Iteration: one element per generation; chain edits; never regenerate whole scene
   shot prompt + same seed where supported (Google best-practice doc above).
 - Image-to-video: prompt the MOTION only, never redescribe the image
   (Runway guidance, secondary-reported — grade c).
+
+## Source-bank additions (2026-12-14 22:11, ad-prompting rotation, see ../../SOURCE-BANK.md)
+- **Negatives are architecture-dependent (a):** Runway Gen-4 / FLUX.2 /
+  Ideogram reject negative prompts (describe what SHOULD appear: "locked
+  camera", not "no movement"); Midjourney `--no`, Leonardo, SD use them as
+  weights. Mechanism: classifier-free guidance (Ho & Salimans) — negatives
+  do nothing at CFG=1 / distilled Turbo. Check model first, never copy a
+  negative list across tools.
+- **Prompt by input type (a):** still = full scene; image-to-video =
+  MOTION only, never redescribe the image (Runway/Kling); reference mode =
+  assign each asset a job ("@Image1 = character, preserve face/clothing")
+  + timestamped beats/dialogue/audio fields (MiniMax H3). Hero frame →
+  motion prompt → asset-role sheet.
+- **Copy: examples + position beat adjectives (a):** few-shot >> zero-shot
+  (Brown 2020); 3–5 diverse tagged exemplars + explicit format + the why
+  (Anthropic); primacy/recency U-curve (Liu 2024) — winning exemplars and
+  hard constraints (claims/price/CTA) at prompt TOP and BOTTOM, brief in
+  middle. Reasoning exemplars audience→angle→hook→proof (Wei 2022).
+- **Word order = priority (a):** FLUX.2/Leonardo weight earliest words
+  most; 30–80 words (FLUX), <150 (Ideogram), short+simple (Midjourney).
+  In-image text ≤25 chars optimal (Imagen) — long copy in post.
+- **Asset-lock before generation (20-ad measure 22:11):** locked reference
+  for character/pack/logo/font/colour; prompt MOVES the asset, never
+  redesigns it. Product from real photo/scan, AI generates surroundings
+  only (Maestro Burger/Sprite Egypt) — generated label = auto-reject.
+- **Arabic typography layer separate:** generate image text-free, composite
+  designed Arabic, proofread. Egypt winners (بكيفي / هي هي / سيب مهامك)
+  use designed type as hook; model-rendered Arabic = letter-risk.
+- **Disclosure by design + human-proof pairing:** AI label in caption/
+  end-card from v1; planned making-of/BTS as publishable asset (Prada/
+  Levi's earned more from proof than film). Realistic AI faces with no
+  reason = backlash/withdrawal risk (McDonald's NL, Dec 2026).
+- **Variant matrix before production:** hero × 30/15/6s × 9:16/1:1/16:9 ×
+  task/audience, one fixed line (Gemini Egypt / MG / Sainsbury's).
+- **Prompt eval gate:** prompts are versioned assets — test cases assert
+  CTA present, no cure claim, length, price exact (Promptfoo, TOOLS.md).
