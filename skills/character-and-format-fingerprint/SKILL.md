@@ -98,3 +98,37 @@ plot optional, in kids/AI-novelty niches.
 - **QC add:** Fame × Uniqueness pre-test (≥50% link asset to you,
   ≥50% link it to you only — Romaniuk thresholds) before scaling spend;
   character+sonic present in frame 0–3s; silhouette readable at 168px.
+
+## Hourly evolve 2026-12-15 01:11 EET — owned vs borrowed, role, IP (measured)
+- **20-ad character lens:** Egypt/Arab avg 4.6/10 vs global 7.5/10.
+  Owned character Egypt 3/10 vs global 9/10; credible metric
+  (recall/linkage/sales, not views) Egypt 1/10. Egypt buys borrowed
+  celebrity+song+family; global serialises an owned character
+  (death/resurrection, edible ritual, horror lore, comment-to-product).
+  Measure: research/hourly-2026-12-15-0111-20-ads.md.
+- **Role before design (Aggarwal & McGill 2012, a):** partner/coach
+  character -> assimilation (audience acts like it); servant/helper ->
+  contrast/dependence. Write role in character bible; supplement
+  character = partner in habit, never servant promising cure.
+- **Positioning clash (Zhang 2020, a):** anthropomorphism helps
+  popular positioning via warmth, can hurt distinctive/premium.
+  Premium pack = restrained personification of product (Delbaere
+  2011) before cute mascot.
+- **Self-congruence + flaws (Reddy 2023; Stein 2024, a):** 'like me'
+  drives intention; virtual persona needs flaws/routines/direct
+  address, perfect CGI suppresses parasocial response.
+- **Asset portfolio, not solo character (IpsosxJKR/Kantar, a):**
+  characters only 16% Gold, product 31%; stack character+colour+
+  product+sonic; test Fame x Uniqueness unprompted, no logo attached,
+  plus recognition speed (Intuitiveness).
+- **IP/attack surface (WIPO; Vodafone El Mared case):** trademark+
+  copyright+design+licence before scaling; a famous character left
+  out of flagship can be recruited by a rival. AI likeness of dead/
+  living celebrity = consent/rights gate, never assumed.
+- **Childhood/health ethics (Connell 2014):** pre-13 mascot exposure
+  biases adult judgement for decades — no health claim carried by a
+  character aimed at/seen by kids; pharma mascot memorability (Ipsos
+  index 112) never substitutes evidence.
+- **QC Gate 18 character:** owned? role named? silhouette+sonic in
+  0-3s? Fame/Uniqueness/speed pre-test planned? IP+voice/face consent
+  documented? master asset (SVG/3D/rig/LoRA on commercial base) exists?
