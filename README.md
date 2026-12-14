@@ -1,62 +1,128 @@
-# Ads Legendary — إعلانات أسطورية
+<div align="center">
 
-Skills system for creating ads that stop the scroll and sell: AI prompt engineering, hooks, visual direction, offer architecture, media/attention, campaign analysis, QC gates.
+# 🏆 Ads Legendary — إعلانات أسطورية
 
-نظام مهارات لصناعة إعلانات توقف السكرول وتبيع: هندسة برومت الإعلانات بالذكاء الاصطناعي، الهوكات، الإخراج البصري، بناء العرض، الميديا والانتباه، تحليل الحملات، وبوابات الجودة.
+### The operating system for ads that stop the scroll, hold the brain, and sell.
+### نظام تشغيل الإعلانات اللي توقف السكرول، وتمسك المخ، وتبيع.
 
-## Skills
-| Skill | Use |
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Skills](https://img.shields.io/badge/skills-27-blue.svg)](skills/)
+[![Pipeline](https://img.shields.io/badge/pipeline-12_stages-red.svg)](PIPELINE.md)
+[![QC](https://img.shields.io/badge/QC_gates-8%2F8-green.svg)](skills/ad-qc-gates/SKILL.md)
+[![Evidence](https://img.shields.io/badge/claims-evidence--labelled-purple.svg)](SOURCES.md)
+[![Stars](https://img.shields.io/github/stars/moaazroushdy/ads-legendary?style=social)](https://github.com/moaazroushdy/ads-legendary/stargazers)
+[![Visitors](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fmoaazroushdy%2Fads-legendary&count_bg=%23FF3B30&title_bg=%230B0B10&title=visitors&edge_flat=false)](https://github.com/moaazroushdy/ads-legendary)
+
+![Ads Legendary](assets/social-preview.png)
+
+**27 skills · 12-stage pipeline · 8/8 QC gates · Top-20 experts × their best videos · 40 books distilled to essence · 10 legendary ads dissected · Egypt/dialect aware · zero fake proof**
+
+[⚡ Quickstart](#-quickstart-60-seconds) · [🧠 Skills](#-the-27-skills) · [🔁 Pipeline](#-the-12-stage-pipeline) · [📈 Proof of strength](#-proof-of-strength) · [🚀 Launch](#-launch--trend-plan)
+
+</div>
+
+---
+
+## The outcome
+
+You bring a product. This system returns an ad with: a declared hook button,
+a centred-by-the-centimetre frame, an offer built on the value equation, a
+share/comment trigger designed before production, QC gates passed **before**
+spend, and kill/scale thresholds written before launch. That is the difference
+between boosting a post and running a campaign.
+
+> **Before:** "Make me an ad" → random creative → boost → pray.
+> **After:** Brief → research → competitor teardown → psychology → offer →
+> hook → prompt → brain-first production → 8/8 QC → publish → measure to cash
+> → scale the winner. Every stage has an exit gate. No stage skipped.
+
+## ⚡ Quickstart (60 seconds)
+
+```bash
+git clone https://github.com/moaazroushdy/ads-legendary.git
+cd ads-legendary
+# 1) Read the pipeline (12 stages, skill routed per stage)
+cat PIPELINE.md
+# 2) Start any campaign from the brief template
+cat templates/marketing-plan-template.md
+# 3) See a full worked example end-to-end
+cat examples/end-to-end-mepapple-brief.md
+```
+
+**Use with your AI agent:** point it at this repo and say:
+`"Use ads-legendary PIPELINE.md. Product: [X]. Price: [Y]. Audience: [Z]. Run stages 0-7 and show me exit gates."`
+
+## 🧠 The 27 skills
+
+| Cluster | Skills |
 |---|---|
-| `skills/ad-prompt-engineering` | Core: master prompt formulas for AI image/video/copy, iteration loop |
-| `skills/hook-and-copywriting` | First line / first 3 seconds, awareness levels |
-| `skills/visual-direction` | Frame 0, lighting, style systems, safe zones |
-| `skills/offer-architecture` | Hormozi value equation, Grand Slam offer |
-| `skills/media-and-attention` | Gary Vee native content, creative testing matrix |
-| `skills/campaign-analysis` | Teardown template for any campaign |
-| `skills/ad-qc-gates` | 7/7 gates before spend |
+| **Creative brain** | ad-prompt-engineering · hook-and-copywriting · visual-direction · visual-neuroscience-framing · brain-first-content-kitchen 🆕 · ai-video-ad-directing · ad-directing-production |
+| **Engagement science** | engagement-share-comment-secrets · signal-vs-noise-attention 🆕 · media-and-attention · shortform-clipping |
+| **Psychology & offer** | customer-psychology-desire · offer-architecture · sales-closing-legends · character-and-format-fingerprint 🆕 |
+| **Growth engine** | marketing-plan · competitor-ad-analysis · social-listening · lead-research · outreach-gtm · ads-seo · publishing-distribution · paid-media-ops |
+| **Proof & control** | ad-qc-gates · quality-monitoring · campaign-analysis · cro-ab-testing |
 
-## Research base
-- `research/experts-and-ad-books.md` — top 10 advertising experts + top 10 advertising books, actionable rules with sources.
-- `research/marketing-books-and-campaigns.md` — top 10 marketing books + best 10 ads analyzed (mechanism + transferable formula).
-- `research/creator-analysis.md` — Facebook creator link status and honest access limits.
+Each skill: essence (الزتونة), formula, measurable rules, QC checklist,
+evidence labels — **(a)** measured/platform · **(b)** practitioner consensus ·
+**(c)** heuristic, test it. No name without essence. No number without a label.
 
-## Workflow
-Offer → Audience moment → Angle (6) → Hook → Visual prompt → QC 7/7 → Test matrix → Kill/scale → Log prompt+result.
+## 🔁 The 12-stage pipeline
 
-## Evidence labels
-(a) measured/platform · (b) practitioner consensus · (c) heuristic — test it. No fake proof, no invented numbers, ever.
+`Brief → Research → Competitors → Psychology+Offer → Angle+Hook → Prompt →
+Production → QC 8/8 → SEO+Landing → Publish → Measure-to-cash → Iterate`
 
-MIT License. Built 2026-12-14.
+Golden rules: no creative before offer; no spend before QC + kill/scale
+thresholds; no claim without proof on file; ethical hook buttons only
+(curiosity/laughter — never sexual/pity/religion bait).
 
-## Expansion 2026-12-14 — Legendary marketing for ANY business
-New skills: customer-psychology-desire (attention→desire→buy→love), ad-directing-production (إخراج إعلانات), publishing-distribution, competitor-ad-analysis (+tools), ads-seo, marketing-plan. Plus templates/marketing-plan-template.md, examples/worked-example-supplement-brand.md, research/sales-books-and-tools.md (best 10 sales books + tools). Second Facebook creator link documented in research/creator-analysis.md — access blocked until Facebook connected.
+## 📈 Proof of strength
 
-## Expansion 2 — Legends + Diploma + GitHub audit
-New skills: sales-closing-legends, paid-media-ops, cro-ab-testing, outreach-gtm, lead-research, social-listening, shortform-clipping. See PIPELINE.md (end-to-end workflow), SOURCES.md (12-repo audit with stars/licenses/verdicts), research/marketing-diploma-site.md (moaazeng.github.io/market_deploma studied from public repo).
+| Asset | Count | Where |
+|---|---|---|
+| Skills with QC checklists | **27** | `skills/` |
+| Experts studied (best videos each) | **Top 20** | `research/experts-top20-videos.md` |
+| Books distilled to essence | **40** (10 ads + 10 marketing + 10 sales + 10 visual/engagement) | `research/books-*.md` |
+| Legendary ads dissected | **10** (mechanism + formula + prompt) | `research/best-ads-top10-analysis.md` |
+| AI-video creators | **Top 10** | `research/ai-video-top10.md` |
+| Engagement creators | **Top 10** (MrBeast → Ryan Trahan) | `skills/engagement-share-comment-secrets` |
+| Source repos audited | **12** (stars/licenses/verdicts) | `SOURCES.md` |
+| Channels fully analyzed | Ahmed Ibrahim 13/13 videos · AbdUlrh Man · Champ McCorkle | `research/creator-analysis.md` |
+| Worked examples | Supplement brand + Mepapple end-to-end | `examples/` |
 
-## Expansion 3 — Counts filled + Top20xVideos + AI Video + PDCA (2026-12-14)
-- research/experts-top10.md (10 experts substantive) · research/experts-top20-videos.md (20 persons, best videos each, honest counts — historical figures fewer, no spam padding)
-- research/books-advertising-top10.md · books-marketing-top10.md · books-sales-top10.md (10 each, principles+rules+example+skill mapping)
-- research/best-ads-top10-analysis.md (10 campaigns, mechanism+formula+AI prompt skeleton, reported≠proven)
-- research/ai-video-top10.md + skills/ai-video-ad-directing (prompting/directing/voice/emotion/editing)
-- research/creator-analysis.md — AbdUlrh Man (@abdullrhmaaan) + Champ McCorkle identified; surgical-edit method into ad-prompt-engineering. YouTube channels not located in public search — send links for full analysis.
-- PDCA.md + skills/quality-monitoring + templates/experiment-log.md — Plan-Do-Check-Act, thresholds, kill/scale, dashboard spec.
-- Stub skills expanded: cro-ab-testing, lead-research, outreach-gtm, shortform-clipping, social-listening, ad-qc-gates, paid-media-ops, sales-closing-legends, marketing-plan. PIPELINE.md full 12 stages.
+### Why not just use one source repo?
+| | marketingskills | claude-ads | claude-seo | **Ads Legendary** |
+|---|---|---|---|---|
+|Copy/offer|✅|—|—|✅|
+|Ad audit/media|—|✅|—|✅|
+|SEO|—|—|✅|✅|
+|Visual neuroscience + framing cm|—|—|—|✅|
+|Engagement/share/comment science|—|—|—|✅|
+|Character/format fingerprint|—|—|—|✅|
+|Egypt dialect + ethics gates|—|—|—|✅|
+|End-to-end pipeline + PDCA|partial|partial|partial|✅ 12 stages|
 
-## Expansion 4 — Engagement secrets + Visual neuroscience + Essence rule (2026-12-14)
-- skills/engagement-share-comment-secrets — top 10 creators (MrBeast,
-  Jenny Hoyos, Kallaway, Hormozi, Gary Vee, Casey Neistat, Ali Abdaal,
-  Mark Rober, Veritasium, Ryan Trahan), STEPPS share triggers, comment
-  triggers, brain-won't-swipe science evidence-graded (information gap,
-  prediction error, Zeigarnik 2025 meta-analysis warning).
-- skills/visual-neuroscience-framing — 1080×1920 grid coordinates, safe
-  zones, centring ±30px, colour 60/30/10 + WCAG contrast, negative
-  space/Gestalt, pacing cuts, camera-angle grammar, measurable QC gates.
-- research/books-visual-engagement-top10.md — Contagious, Made to Stick,
-  Hooked, Influence, Thinking Fast and Slow, Design of Everyday Things,
-  Interaction of Color, Story, Save the Cat, The Visual Story — each with
-  essence (الزتونة), formula, application, example, measurable rule.
-- research/ESSENCE-INDEX.md — audit: no name-only entries in any list;
-  creator-analysis + marketing-diploma-site upgraded to essence format.
-- PIPELINE wired: triggers declared Stage 4, grid spec Stage 5, pacing/
-  angle logs Stage 6, measurable visual+engagement gates Stage 7.
+## 🎯 Who it's for
+Founders, media buyers, content creators, agencies, and AI agents building ads
+in Arabic or English — especially Egypt/MENA, where dialect, trust, and cash
+on delivery decide.
+
+## ⭐ Star it if it saves you one wasted campaign
+Stars help other builders find the system. Fork it, run the pipeline on your
+product, open an issue with your results — real results get featured (with
+permission). Example scenarios in `examples/` are labelled examples, never
+fake testimonials.
+
+## 🚀 Launch & trend plan
+See [TREND-PLAN.md](TREND-PLAN.md) + [MARKETING.md](MARKETING.md): launch
+calendar, ready posts (AR/EN), awesome-list targets, Product Hunt / Show HN
+drafts, and honest traffic scenarios (estimates, not guarantees).
+
+## Star history
+[![Star History Chart](https://api.star-history.com/svg?repos=moaazroushdy/ads-legendary&type=Date)](https://star-history.com/#moaazroushdy/ads-legendary&Date)
+
+## Contributing
+[CONTRIBUTING.md](CONTRIBUTING.md) · [Code of Conduct](CODE_OF_CONDUCT.md) ·
+Issues and PRs welcome — essence + evidence required, name-dropping rejected.
+
+MIT License. Built 2026-12-14. Visitor badge counts page loads via a
+third-party counter (hits.seeyoufarm.com); remove it if you fork privately.
