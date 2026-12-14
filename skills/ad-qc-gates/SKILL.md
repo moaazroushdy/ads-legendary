@@ -51,3 +51,10 @@ How to run: one reviewer who didn't make the ad, phone in hand, muted first. Mar
 ## Verdict template
 `Ad: [name/angle] | G1 ☐ G2 ☐ G3 ☐ G4 ☐ G5 ☐ G6 ☐ G7 ☐ | Verdict: LAUNCH (7/7) / FIX gate [n]: [specific fix] | Reviewer: [ ] Date: [ ]`
 Re-check only the failed gate after fixing — but if the fix touches hook/offer, re-run gates 1, 2, 4, 6.
+
+## Gate 8 — Engagement + Visual (2026-12-14)
+- [ ] Share triggers ≥2 (STEPPS) + named receiver; comment trigger ~50/50, ≤5-word answer
+- [ ] Frame 0 muted 168px 1s test; centring ±30px of declared grid point (1080×1920)
+- [ ] Safe zones clear; hook contrast ≥7:1 target / ≥4.5:1 floor; grayscale pass
+- [ ] Pacing log: state change every 2–5s; angle log respects 30°/180° rules
+Launch state is now 8/8.
