@@ -44,6 +44,26 @@ Rule: never pitch-shift one voice into fake speakers; distinct natural
 voices per character; disclose AI voice; sample-test same Egyptian line
 before locking a model.
 
+### Arabic TTS text-prep — essence (Gamal Farag Abdelnaser reel, 2026-12-10)
+Source: https://www.facebook.com/reel/1476882233958660/ (@gamalfaragabdelnaser,
+236 likes / 173 comments at read 2026-12-14; evidence grade c — creator
+tutorial, test on our own line before locking). Core claim: robotic Arabic
+in ElevenLabs/Gemini TTS is usually a TEXT problem, not a voice problem.
+Three fixes, applied in order:
+1. **Write as spoken, not as written.** Script the exact daily dialect
+   spelling the ear expects (Egyptian hamza forms, Gulf articulation words),
+   keep intended qaf pronunciation explicit where the dialect needs it.
+   Formula: if a native would not say it that way, the model will not either.
+2. **Short breaths.** Split long sentences into 6–10 word lines so pacing
+   breathes instead of rushing. Measurable: no VO line >10 words.
+3. **Smart light diacritics.** Never full tashkeel (sounds robotic); add
+   minimal diacritics only on ambiguous/key words before important terms.
+Apply: every Egyptian ad VO/dialogue script passes these 3 checks before
+generation; A/B the same line raw vs prepped and keep the winner.
+Viral mechanic in the same reel: one-word comment gate ("صوت") for the
+full guide — comments were dominated by the keyword loop (see
+engagement-share-comment-secrets skill).
+
 ## TikTok research + production (Stage 1/4/6/9, checked 2026-12-14)
 | Tool | What | Cost | Evidence | Step + settings | Alternatives | License/terms |
 |---|---|---|---|---|---|---|
