@@ -1,0 +1,109 @@
+# Engagement, Share & Comment Secrets — أسرار التفاعل والمشاركة والتعليق
+
+## When to use
+Any ad/video that must earn comments, shares, saves, rewatches — not just views.
+Declare the triggers BEFORE production (Stage 4), verify at QC (Stage 7),
+measure share/comment/save rate per 1,000 views at Stage 10.
+Evidence labels: (a) measured/peer-reviewed · (b) practitioner consensus ·
+(c) heuristic — test it. No engagement bait that breaks platform policy
+(no fake giveaways, no "comment YES" spam mechanics, no misleading loops).
+
+## The 10 creators studied (method in one line each)
+1. **MrBeast** — retention engineered minute-by-minute: first minute is the
+   most important, hype→execution by minute 3, planned re-engagements,
+   never signal the ending, end abruptly (b, internal production doc).
+2. **Jenny Hoyos** — short starts near the climax; visual hook first;
+   foreshadow the payoff; visible progress (timer/checklist); last word =
+   the answer; CTA right before it; loop ending (b).
+3. **Kallaway** — curiosity loop = context lean → contrast interjection
+   ("but…") → contrarian snapback; topic clarity + on-target curiosity in
+   1–2 s; question chain: each line answers one question, opens the next (b).
+4. **Alex Hormozi** — hook → retain → reward; give away the secrets, sell
+   implementation; complete solution to a narrow problem reveals the next
+   problem; name/headline drives engagement (b).
+5. **Gary Vee** — jab, jab, jab, right hook: value repeatedly before the
+   ask; document, don't create; platform-native grammar (b).
+6. **Casey Neistat** — story/conflict first: want vs obstacle; movement in
+   frame 0; edit to music; emotion over gear (b).
+7. **Ali Abdaal** — packaging before filming: title/thumbnail/hook qualified
+   first; hook scripted line-by-line (value, credibility, curiosity loops);
+   AVD is the metric (b).
+8. **Mark Rober** — hide the vegetables: remarkable spectacle first, lesson
+   attached to it; failure as game (Super Mario Effect) (b).
+9. **Veritasium (Derek Muller)** — confront the misconception: state what
+   viewers wrongly believe, make them predict, then reveal; honest
+   "legitbait" packaging is half the job (a/b, his PhD research).
+10. **Ryan Trahan** — one-sentence constraint premise; serialised arc;
+    counter/clock on screen; audience can change the story; cliffhanger
+    ending pre-sells the next click (b).
+
+## Brain-won't-swipe science (evidence-graded, no pseudoscience)
+- **Information gap (a):** curiosity peaks when the viewer half-knows —
+  roughly 50% confidence (Loewenstein 1994; Kang et al. 2009). Hide the
+  answer, never hide the question. A contest readable in <1 s with two
+  plausible winners sits exactly at the peak.
+- **Prediction error (a/b):** the brain flags mismatch between expected and
+  actual. Surprise earns the glance; relevance keeps it. Pattern interrupt
+  must be ON-topic or it reads as bait and kills trust.
+- **Reward prediction (a):** dopamine signals better-than-predicted reward,
+  not reward itself. Payoff must beat the promise slightly, every loop.
+- **Zeigarnik warning (a):** 2025 meta-analysis found no reliable memory
+  advantage for unfinished tasks (ratio 0.99); what held up is resumption
+  tendency (Ovsiankina, ~67%). Open loops work via information gap +
+  resumption, not magic memory. Never leave a loop unpaid in an ad.
+- **Processing fluency (a):** easy-to-parse = liked and believed. One idea,
+  plain words, visual+spoken+text hook aligned. Confusion = swipe.
+- **High-arousal emotion (a):** awe, amusement, anger, anxiety drive
+  sharing; sadness/contentment suppress it (Berger & Milkman 2012).
+
+## Share triggers — declare ≥2 per creative (STEPPS, Berger)
+- **Social currency:** sharing makes the sharer look smart/funny/ahead.
+  Test: "forwarding this says ___ about me."
+- **Trigger:** tie to a daily cue (morning, payday, match day, Monday).
+- **Emotion:** one high-arousal emotion named in the brief.
+- **Public:** visible behaviour others can imitate (challenge, counter).
+- **Practical value:** a tip worth sending to one specific person.
+  Test: name the receiver ("send to your brother who…").
+- **Story:** fact wrapped in narrative; brand is load-bearing in the story
+  (Trojan horse test: remove brand → story collapses, or it won't carry).
+
+## Comment triggers — declare ≥1, make it effortless
+1. **Binary contest:** "A or B?" with both sides defensible (~50/50 split
+   is the goal; 90/10 kills debate).
+2. **Prediction lock-in:** ask viewers to commit before the reveal
+   ("guess the number before 0:10") — wrong guesses comment most.
+3. **Identity tag:** "which one are you?" — self-labelling, zero effort.
+4. **Fill-in:** "the worst ___ is ___" with your example first.
+5. **Correction bait (honest):** state the common misconception, invite
+   the fix — never plant a fake error.
+6. **Tag-a-person:** content that is literally about a relationship
+   (brother, boss, mother) — tagging is the share.
+Rules: question readable muted; answerable in ≤5 words; pin your own
+first comment with the question + reply to early comments fast (b);
+never beg ("please comment") — engineer the reason instead.
+
+## Save triggers
+Checklist, numbers table, step sequence, before/after reference, price
+breakdown — anything a viewer needs later. Say the save reason on screen:
+"save this before you buy" only when genuinely reference-worthy (c).
+
+## Retention architecture (short-form, measurable)
+- 0.0–1.0 s: visual hook + tension readable muted, frame 0 = contest/result.
+- 1–3 s: foreshadow payoff + open loop #1; spoken/text/visual aligned.
+- Every 2–5 s: re-hook — state change, counter tick, new question, cut.
+- Visible mechanism: counter/timer/checklist/progress from frame 1.
+- Payoff last, then ONE new gap (question) or abrupt loop to frame 0.
+- No outro, no end-signalling words ("finally", "in conclusion") before
+  the payoff. CTA inside the last 2 s, before the final answer word.
+- Retention graph review: any dip >5 pts in 1 s = fix that second (b).
+
+## QC gate additions (Stage 7)
+- [ ] Share trigger declared (≥2 STEPPS) + named receiver
+- [ ] Comment trigger declared, answerable ≤5 words, ~50/50 contest
+- [ ] Save reason present or consciously absent
+- [ ] Loop map written: open/close time of every curiosity loop
+- [ ] First 3 s pass muted + eyes-closed tests separately
+- [ ] Ending abrupt/looping, payoff is the last beat
+Measure: shares, comments, saves per 1,000 views; comment quality
+(debate vs spam); rewatch rate. Compare against channel baseline, not
+universal numbers.
