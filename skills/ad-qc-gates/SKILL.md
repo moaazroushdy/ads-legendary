@@ -1,11 +1,53 @@
 # Ad QC Gates — 7/7 before spend
-
-1. **Scroll-stop:** frame 0 / line 1 readable <1s at 168px.
-2. **One idea:** stranger can repeat promise in 5 words.
-3. **Proof honesty:** every claim sourced, flagged, or removed. No fake testimonials/numbers.
-4. **Offer clarity:** price/entry step/guarantee visible or one click away.
-5. **Visual integrity:** safe zones, no AI tells, brand recognizable without logo, grayscale pass.
-6. **Message match:** ad headline = landing headline; CTA single.
-7. **Test readiness:** angle named, variable isolated, kill/scale threshold written, prompt logged.
-
 Fail any gate → fix that gate only, re-check. Never launch on beauty alone.
+How to run: one reviewer who didn't make the ad, phone in hand, muted first. Mark each gate PASS/FAIL with the evidence line; 7/7 PASS is the only launch state.
+
+## Gate 1 — Scroll-stop
+- [ ] Frame 0 / line 1 readable in <1s at 168px thumbnail size
+- [ ] Hook text ≤7 words, high contrast, no critical content in bottom-third/right-rail UI zones
+- [ ] Face/tension/contrast present — a stranger knows who it's for instantly
+- PASS: readable + intriguing at 168px muted. FAIL: needs zoom, sound, or context to understand.
+
+## Gate 2 — One idea
+- [ ] A stranger can repeat the promise in 5 words after one viewing
+- [ ] One audience, one problem, one mechanism — no second idea competing
+- [ ] Headline, visual, and CTA all point at the same idea
+- PASS: 5-word repeat matches intent. FAIL: "it's about several things" or repeat ≠ promise.
+
+## Gate 3 — Proof honesty
+- [ ] Every claim sourced, flagged as assumption, or removed — no exceptions
+- [ ] No fake testimonials, invented numbers, borrowed results, or AI people posing as customers
+- [ ] Before/after, stats, and credentials are real, current, and attributable
+- [ ] Health/finance claims carry required disclaimers and stay inside platform policy
+- PASS: claim-by-claim source list exists. FAIL: any claim nobody can document.
+
+## Gate 4 — Offer clarity
+- [ ] Price or entry step visible, or honestly one click away — no bait pricing
+- [ ] Guarantee/terms stated plainly where claimed; scarcity only if real
+- [ ] Buyer knows exactly what happens after the click (call, checkout, WhatsApp, form)
+- PASS: stranger can state cost + next step. FAIL: "DM for price" hiding a known price, vague offer.
+
+## Gate 5 — Visual integrity
+- [ ] Safe zones respected on 9:16 / 4:5 / 1:1 crops; captions burned and accurate
+- [ ] No AI tells: warped hands/text, uncanny faces, gibberish labels; AI media labelled where required
+- [ ] Brand recognisable without the logo (colour, type, character, layout)
+- [ ] Grayscale pass: hierarchy and hook survive with colour removed
+- [ ] Arabic/RTL checked: ligatures intact, word order correct, dialect intentional
+- PASS: clean at phone size, muted, grayscale. FAIL: any artifact a viewer would screenshot to mock.
+
+## Gate 6 — Message match
+- [ ] Ad headline = landing headline (same promise, near-same words)
+- [ ] Single CTA, one verb + one destination, identical in ad and page
+- [ ] Landing proof answers the exact claim the ad made (cro-ab-testing)
+- PASS: click feels like turning a page. FAIL: new headline, new offer, or CTA maze after click.
+
+## Gate 7 — Test readiness
+- [ ] Angle named, single variable isolated, hypothesis written (cro-ab-testing format)
+- [ ] Kill/scale thresholds written BEFORE spend (paid-media-ops budget rules)
+- [ ] Tracking verified end-to-end (pixel/CAPI/UTM test event received)
+- [ ] Prompt + asset + settings logged so the winner is reproducible
+- PASS: test can produce a decision. FAIL: launching to "see what happens" with no thresholds.
+
+## Verdict template
+`Ad: [name/angle] | G1 ☐ G2 ☐ G3 ☐ G4 ☐ G5 ☐ G6 ☐ G7 ☐ | Verdict: LAUNCH (7/7) / FIX gate [n]: [specific fix] | Reviewer: [ ] Date: [ ]`
+Re-check only the failed gate after fixing — but if the fix touches hook/offer, re-run gates 1, 2, 4, 6.
