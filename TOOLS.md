@@ -115,3 +115,20 @@ Essence taken, no code copied. DeepGaze repo studied via search
 directly: no licence file; MediaAttention wraps the idea with
 documented terms. Commercial heatmap suites unadopted until a
 validated Egypt/Arabic benchmark exists.
+
+## Experimentation / MMM / fatigue (Stage 10/11, checked 2026-12-14 21:11)
+| Tool | What | Cost | Evidence | Step + settings | Alternatives | License/terms |
+|---|---|---|---|---|---|---|
+| Google Meridian — https://github.com/google/meridian | Bayesian geo/national MMM, adstock/saturation, reach-frequency, experiment-calibrated priors, budget optimizer | Free; analyst/GPU time | Official Google, ~1.6k★ reported (a) | Stage 11: quarterly budget scenarios; feed GeoX/lift results as ROI priors, never MMM alone | Robyn, PyMC-Marketing | Apache-2.0 |
+| Meta Robyn — https://github.com/facebookexperimental/Robyn | Semi-automated MMM: ridge, Nevergrad search, Pareto models, diminishing-returns, allocator | Free | Meta Marketing Science, ~1.5k★ (a); maintenance-mode signal, last main commit Jun 2025 reported | Stage 11: channel reallocation after creative tests; calibrate with lift/geo ground truth | Meridian (actively developed), PyMC-Marketing | MIT |
+| PyMC-Marketing — https://github.com/pymc-labs/pymc-marketing | Configurable Bayesian MMM (adstock/saturation/priors, geo, lift-test calibration, CLV) | Free | 1.2k+★ reported (b) | Stage 11 when Meridian/Robyn assumptions too rigid | Meridian, Robyn | Apache-2.0 |
+| GrowthBook — https://github.com/growthbook/growthbook | Warehouse-native flags + experimentation: CUPED, sequential, Bayesian, SRM checks | Free self-hosted core; Cloud/Enterprise paid | ~8.5k★ reported (b); some stats features Enterprise-gated — verify before relying | Stage 10: assignment, SRM guardrail, readout, PDCA registry | Experiment log template (default, free) | MIT open-core; enterprise dirs commercial license |
+| Meta GeoLift / Google GeoX | Geo holdout design + synthetic-control/TBR readout; GeoX feeds Meridian priors | Free | Official Meta/Google (a); GeoLift legacy (last tag May 2023 reported), GeoX v1.0.1 Sep 2026 reported | Stage 9/10: Egypt OOH/radio/TV where user randomization impossible; power/MDE before spend | CausalImpact (post-hoc counterfactual) | MIT (GeoLift) / Apache-2.0 (GeoX) |
+| Google CausalImpact — https://github.com/google/causalimpact | Bayesian structural time-series counterfactual from unaffected controls | Free | Official Google (a) | Stage 10 post-launch/interruption readout; controls must be unaffected, pre-period stable | GeoLift/GeoX (designed, stronger) | Apache-2.0 |
+| abwise — https://github.com/ioyard/abwise | CLI A/B stats: mSPRT sequential, group-sequential, Bayesian, SRM, CUPED, power, geo DiD; JSON in/out | Free | 5★ young repo (c) — validate vs references before production decisions | Stage 10: peeking-safe readout automation | GrowthBook stats, manual fixed-horizon | MIT |
+| Meta Creative Fatigue status (Ads Manager) | `Creative limited` (<2x cost/result vs past) / `Creative fatigue` (≥2x), counts same creative across Page/campaigns | Free in Ads Manager | Meta feature via guide Dec 2026 (c); single-creative ad sets only, excludes Advantage+ catalog/dynamic/app | Stage 10/11: fatigue trigger → materially different creative, wider audience, or Advantage+ variations; frequency alone has no Meta threshold | Frequency+CTR+CPM trend rule (PDCA.md) | Meta terms |
+Essence taken, no code copied. LightweightMMM/matched_markets archived —
+do not start new work. msprt (GPL) and experiment-toolkit (license
+unverified) = ideas only. Statsig/Eppo proprietary = workflow benchmark
+only. Pretest suites (Behavio/Alison/Neurons/System1/Kantar) remain
+paid/demo; vendor "best overall" claims labelled vendor-sourced.
