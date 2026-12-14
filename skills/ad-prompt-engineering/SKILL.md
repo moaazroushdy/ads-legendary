@@ -32,8 +32,20 @@ visual prompt (formula above) / CTA. Angles must differ: problem, story,
 curiosity, proof, enemy, identity. Flag any claim needing a real figure.
 ```
 
-## Creator-method note (Facebook link, 2026-12-14)
-The shared reel could not be resolved: Facebook connector not connected, share token not searchable. Creator identity and his exact prompts are UNKNOWN — do not attribute formulas to him until account is connected or name/direct link supplied. The formulas above are synthesized from practitioner consensus + platform guidance, labelled as such. Update this section after analyzing his actual videos: prompt structure, hook timing, visual signature, iteration method.
+## Creator method: AbdUlrh Man (@abdullrhmaaan) — surgical edit system
+Identified 2026-12-14 (Dubai, 357k FB followers; reel 1951891879499930 analyzed; YouTube channel not yet located — see research/creator-analysis.md). Observed method, why his AI ads look clean:
+1. **Edit one thing only:** `[keep this scene identical: lighting, perspective, all other elements] change ONLY [X] to [Y], match shadows/reflections`. Tiny scope = model consistency holds (b/c).
+2. **Mascot continuity:** same character (his chicken) in every scene = distinctive asset; fixed subject, infinite contexts (Absolut formula, research/best-ads-top10-analysis.md).
+3. **Before/after one cut:** show transformation, never describe it. Frame 0 = curiosity object; payoff = product retrieved/revealed.
+4. **Impossible scale hook:** giant hand / miniature world / surreal swap in first second.
+5. **Localization swap:** same scene, sign/text English↔Arabic — one master visual, per-market variants.
+6. **Layer isolation:** extract element as sticker/layer, recompose — build asset library per product.
+Prompt skeleton (inference labelled c until his channel/prompts seen):
+```
+Edit this image: keep everything identical. Replace only [element] with [new element],
+same position/scale, match [light direction, color temperature, shadows]. Photorealistic.
+```
+Iteration: one element per generation; chain edits; never regenerate whole scene to fix one detail.
 
 ## Iteration loop (how beautiful ads actually happen)
 1. Generate 6 angles, not 6 versions of one angle (a/b: creative diversity beats volume of sameness).
