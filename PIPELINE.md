@@ -384,3 +384,14 @@ any gate below is an internal target vs your own format median.
   Egypt rented-fame stack vs owned format; enemy play works global,
   backfires vs loved local incumbent).
 - Next in rotation: visual-science-framing (11/100, thinnest).
+
+## Hourly evolve wiring 2026-12-14 20:11 EET (Visual science)
+- Stage 5/6: gaze-as-pointer (direct=hook only, then gaze at product),
+  complexity budget (one idea/shot, richness across cuts), 2s brand
+  asset rule, Meta 14/35/6 safe zone overriding caption zone
+  (captions end y≤1248), saliency heatmap pretest.
+- Stage 7: Gate 14 visual science. Measure:
+  research/hourly-2026-12-14-2011-20-ads.md (visual lens; Egypt OOH
+  Dec 2026 Gemini/Nescafe = simple scene + top branding; anthem films
+  = feature complexity, brand late).
+- Next in rotation: pdca-quality (15/100) / ad-prompting (15/100).
