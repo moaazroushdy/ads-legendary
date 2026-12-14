@@ -224,3 +224,7 @@ Synthesised from the five above plus HeyGen/ElevenLabs workflow sources found in
 6. Keep a correction ledger; every failed take becomes a written rule.
 7. Label AI ads, never fake testimonials (FTC rule since Oct 2024, per HeyGen guide:
    https://www.heygen.com/en-ca/blog/ai-ugc-video-generator).
+
+## Dedupe note + Person 10: Abdullah Khan (AI UGC Ads Creator)
+Dave Clark appears in both parts (counted once). Unique persons: Tim Simmons, Caleb Ward, Dave Clark, Henry Daubrez, Matt Wolfe, Kavan Cardoza, GrowUnit Labs, Greg Preece, Sirio Berati, Abdullah Khan = 10.
+Abdullah Khan method (sandbox.co write-up of his 2026-11-05 post, https://sandbox.co/playbooks/directory/making-ai-ugc-ads-that-look-real): mine reviews/comments for customers' exact words → 5+ hooks + tight 20-30s script (Claude) → consistent AI creator in Higgsfield styled for audience → Kling/Veo/Seedance clips per script beat (movement, settings, product shots) → ElevenLabs voiceover, captions, pacing, clear CTA. Lesson: language first (real customer words), character lock second, model-per-beat third.
