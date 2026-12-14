@@ -86,3 +86,14 @@ validate organic rules.
 - [ ] Search phrase said + shown + written; 2–3 hashtags, no stuffing
 - [ ] Originality: no foreign watermark, creative edits on any reuse (FYF)
 - [ ] AI/AIGC label or clear disclaimer; participation job declared/absent
+
+## Gate 11 — YouTube native + packaging (2026-12-14 17:11 hourly)
+- [ ] ABCD: face + brand shown/spoken ≤5s, tight framing, single CTA (a)
+- [ ] Packaging before production: ≥10 titles, ≥3 distinct thumbnails;
+      A/B test (watch-time share winner) for long-form, frame-0 test Shorts
+- [ ] Metrics plan uses engaged views/chose-to-view/AVD vs own median —
+      raw public views (start-counted, paid-inclusive) never the verdict
+- [ ] Creator cut paired beside brand ad + Shopping/product-tag path when
+      commerce is the goal; save trigger declared only with utility
+- [ ] Not interchangeable/mass-produced vs last 10; synthetic disclosed;
+      credibility check: emotion amplifies prior brand belief (Walmart)
