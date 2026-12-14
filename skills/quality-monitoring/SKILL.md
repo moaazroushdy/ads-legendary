@@ -259,3 +259,53 @@ measured values or retired.
 - Deming preferred PDSA over PDCA: STUDY (compare actual vs PREDICTED,
   revise the theory), not just Check. Write the prediction BEFORE the test.
   https://deming.org/explore/pdsa/ · https://asq.org/quality-resources/pdca-cycle
+
+## Source-bank additions (2026-12-14, see ../../SOURCE-BANK.md)
+
+PDCA hour, from 14 new grade-a sources (Kohavi, CUPED, always-valid
+inference, Booking/Netflix/Airbnb, Google/TikTok/Meta official,
+Meridian/Robyn/GeoLift, OSF preregistration) + 20-ad measurement
+(`research/hourly-2026-12-14-2111-20-ads.md`):
+
+1. **OEC + guardrails, pre-registered.** One Overall Evaluation
+   Criterion and its guardrails are written before launch (Kohavi);
+   timestamp the hypothesis/design/stopping rule (OSF) so the winning
+   metric cannot be chosen after results. Trigger case: John Lewis
+   2026 — 1.3M views (low) vs System1 5.6★ (best since 2019); without a
+   pre-registered OEC both sides can claim victory.
+2. **Twyman check before celebrating.** A surprisingly large lift is an
+   instrumentation/SRM/tracking error until audited (Kohavi). First
+   response to a miracle cell = audit assignment + tracking, then scale.
+3. **CUPED with a ρ-check.** Pre-period adjustment cut variance ~50% on
+   clicks but <5% on revenue/user at Bing. Before promising a shorter
+   test, measure pre/post correlation for THAT metric; revenue tests
+   gain far less than engagement tests. Covariate = pre-assignment only.
+4. **Peeking rule.** Daily checks observe and guard; they do not declare
+   winners on standard p-values (invalid under optional stopping).
+   Either fixed-horizon readout on the pre-registered date, or
+   always-valid (mSPRT) inference if early stopping is truly needed.
+5. **Randomization-unit audit.** Cookie/device-level assignment
+   attenuates true ad lift ~3x (Meta Research). Before killing a
+   creative on a null lift test, audit identity overlap/unit; prefer
+   person-level (Conversion Lift) or geo designs.
+6. **Portfolio threshold, not p=0.05 worship.** For many cheap creative
+   tests, profit-maximizing programs test more ideas, smaller, with
+   relaxed thresholds (Netflix 2024) — calibrated by guardrails and
+   kill cost, pre-registered per cycle. One perfect test is the enemy
+   of a learning rate.
+7. **Failure repository.** Log failures with the same care as wins
+   (Booking.com); before briefing a "new" angle, search the log —
+   re-testing a dead idea under a new name is a defect.
+8. **Fatigue trigger = platform status + trend, not calendar.**
+   Meta Ads Manager `Creative limited` (cost/result above past ads,
+   <2x) / `Creative fatigue` (≥2x) plus frequency↑ CTR↓ CPM↑ together
+   = refresh with materially different creative (TikTok official:
+   refresh on signal, 3–5 creatives × 3–5 diversified ad groups).
+9. **Egypt OOH no-metric rule.** December 2026 Egypt OOH census: 10/10
+   campaigns with no published per-campaign metric (INSITE/AdMazad).
+   A board without a pre-agreed readout (geo holdout, QR/short-code,
+   branded-search lift, store-visit proxy) is logged as spend, never
+   as evidence. Next cycle's Plan must name the readout before Do.
+10. **MMM is calibrated, never standalone.** Robyn/Meridian/PyMC-Marketing
+    allocate budget only after lift/geo ground-truth calibration;
+    uncalibrated MMM output is a hypothesis, labelled as such.
