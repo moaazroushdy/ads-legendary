@@ -446,3 +446,19 @@ any gate below is an internal target vs your own format median.
   Egypt avg 5.5/10 = global 5.5/10; face 19/20, participation 13/20,
   sound 11/20, search only 2/20, disclosure mentioned 5/20).
 - Next in rotation: character-persona (20/100) / youtube-algorithm (20/100).
+
+## Hourly evolve wiring 2026-12-15 01:11 EET (Character/persona)
+- Stage 3: character bible must name role (partner vs servant),
+  positioning fit (popular=warm mascot OK; premium=restrained product
+  personification), self-congruence trait + flaw/routine, sonic sting.
+- Stage 5/6: master asset first (SVG/3D/rig or LoRA on commercial
+  base); Face-ID tools (PuLID/InstantID/FaceID) = prototype only,
+  InsightFace weights research-only; voice/face written consent filed.
+- Stage 7: Gate 18 character QC — owned not borrowed, silhouette+sonic
+  0-3s, Fame x Uniqueness unprompted + recognition speed, IP layers
+  (trademark/copyright/design) before scaling, no health claim on
+  character, flagship never omits hero character (rival-recruit risk).
+- Measure: research/hourly-2026-12-15-0111-20-ads.md (character lens:
+  Egypt/Arab 4.6/10 vs global 7.5/10; owned 3/10 vs 9/10; credible
+  metric 1/10 Egypt — views are not effectiveness).
+- Next in rotation: youtube-algorithm (20/100) / facebook-algorithm (20/100).
