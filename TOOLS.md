@@ -163,3 +163,21 @@ FLUX klein Apache-2.0, dev non-commercial (reported) — check before use.
 Already registered earlier (not duplicated): ComfyUI, Real-ESRGAN, Video2X,
 SeedVR2 (upscale section above). Repos studied this hour: LatentSync +
 Practical-RIFE adopted; ComfyUI/Real-ESRGAN already in registry.
+
+## TikTok scouting / captions / creative analytics (Stage 1/6/7/10, checked 2026-12-15 00:11)
+| Tool | What | Cost | Evidence | Step + settings | Alternatives | License/terms |
+|---|---|---|---|---|---|---|
+| TikTok Creative Center + Commercial Music Library — https://ads.tiktok.com/business/en-US/blog/audio-library-royalty-free-music | Official Top Ads/Trends (hashtag/song/creator by region) + pre-cleared commercial music | Free (Business account fuller) | Official TikTok (a) | Stage 1/4: filter business-approved sounds only; general library NOT cleared for ads | Manual radar, Endless Egypt (registered) | TikTok terms; CML pre-cleared |
+| Virlo openshortform — https://github.com/Virlo-AI/openshortform | Agent skills: account audit vs own median (outlier N×), trend/sound scout, hook bank | Skills free; data pay-per-call reported ~$0.01-0.90 | MIT, 10★, weeks old (c) — trial only | Stage 1: free audit first; pay only for breakout/sound runs | Manual CSV outlier audit | MIT |
+| ScrapeCreators research skills — https://github.com/ScrapeCreators/social-media-research-skills | 13 skills: outlier finder, trend/comment mining, competitor/ad teardown | Skills free; paid API key (price not on repo) | MIT, 9,480★ reported (c) | Stage 1 research; public data only | Creative Center (official) | MIT skills; ⚠️ third-party scraping API — ToS risk with vendor+user |
+| TikTok Research API — https://developers.tiktok.com/products/research-api | Official public-data API | Free, approval ~4wk reported | Official (a) | NOT usable: academic/non-profit US/EEA/UK/CH only, non-commercial — recorded so no Egypt ad plan assumes it | Creative Center + own account data | TikTok Research ToS |
+| davidteather/TikTok-Api — https://github.com/davidteather/TikTok-Api | Unofficial Python wrapper: trending/users/sounds/comments | Free + own browser/proxies | MIT, 6,789★ reported (c) | Only with accepted risk; breaks on signing changes | Official routes above | MIT; ⚠️ unofficial scraping, ToS/account/IP risk |
+| Foreplay — https://ghost.mostly.so/foreplay-review/ | Ad swipe/discovery Meta+TikTok, competitor tracking, creative analytics | Reported $59-459/mo tiers (verify) | Dated pricing reads Dec 2026 (c) | Stage 1/7 swipe + hooks; TikTok tracking weaker than Meta | Manual swipe file | SaaS |
+| Motion — https://aivideovault.com/reviews/motion-app/ | Creative analytics Meta+TikTok: hook/format tagging, thumbstop/hold/ROAS leaderboards | Reported from $999/mo (verify) | Nov 2026 pricing reads (c) | Stage 10 only at serious spend (>~$33K/mo) | Ads Manager + spreadsheet | SaaS |
+| faster-whisper — https://github.com/SYSTRAN/faster-whisper | Whisper engine, word timestamps, VAD, int8 | Free self-host | MIT, 27,508★ reported; up to 4× faster claimed (b) | Stage 6 captions/transcript mining; TEST Egyptian Arabic VO first | OpenAI Whisper | MIT |
+| opencaptions — https://github.com/leogaudin/opencaptions | Word-by-word animated captions, safe-zone guides, SRT/VTT export | Free OSS; Pro one-time reported | AGPL-3.0, 27★, new (c) | Stage 6 TikTok captions trial; Arabic claimed, unproven | CapCut (registered) | AGPL-3.0 — hosted use must publish changes |
+| MarioRodrigues10/shorts — https://github.com/MarioRodrigues10/shorts | Local editor: karaoke captions, silence removal, hook suggestion, -14 LUFS export | Free local | MIT, 11★, new (c) | Stage 6 trial; English-first, Arabic unevidenced | CapCut/DaVinci | MIT |
+Essence taken, no code copied. Defensible stack = Creative Center +
+own ad-account data + manual/CSV outlier audits; scraping routes
+flagged, never default. Arabic caption accuracy unevidenced for all
+new caption tools — real VO test is the gate.
