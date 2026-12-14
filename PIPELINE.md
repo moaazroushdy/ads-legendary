@@ -31,7 +31,7 @@
 | 3 | Psychology & offer | customer-psychology-desire + offer-architecture + sales-closing-legends | 0.5–1 d |
 | 4 | Angle & hook | hook-and-copywriting | 2–4 h |
 | 5 | Prompt | ad-prompt-engineering | 1–3 h |
-| 6 | Production | ad-directing-production + visual-direction + shortform-clipping | 0.5–3 d |
+| 6 | Production | ad-directing-production + visual-direction + film-style-library-99 (pick 1 of 99 code film styles before prompts) + shortform-clipping | 0.5–3 d |
 | 7 | QC | ad-qc-gates | 1–2 h |
 | 8 | SEO & landing | ads-seo + cro-ab-testing | 0.5–1 d |
 | 9 | Publish | publishing-distribution + paid-media-ops + platform algorithm skill (below) | 2–4 h |
