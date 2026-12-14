@@ -147,3 +147,19 @@ paid/demo; vendor "best overall" claims labelled vendor-sourced.
 Essence taken, no code copied. ComfyUI core already registered above
 (GPL-3.0). PromptPilot not adopted (overlaps Promptfoo, license unclear).
 FLUX klein Apache-2.0, dev non-commercial (reported) — check before use.
+
+## AI video directing / finishing (Stage 6/7, checked 2026-12-14 23:11)
+
+| Tool | Job | Cost/free | Evidence | Workflow step / settings | Alternatives | License/notes |
+|---|---|---|---|---|---|---|
+| LatentSync — https://github.com/bytedance/LatentSync | Lip-sync repaint to locked dialogue | Free, local | ~6.4k★ reported | After VO lock; mouth-region repaint, no motion intermediate | HeyGen lip-sync, Wav2Lip | Apache-2.0 code; weights reported OpenRAIL++ — verify commercial terms |
+| Practical-RIFE — https://github.com/hzwer/Practical-RIFE | Frame interpolation / fps raise | Free, local | MIT repo | Smooth diffusion clips; reported v4.22 for diffusion video, v4.25 default; ghosting QC after | Video2X (already registered) | MIT |
+| Topaz Video — https://www.revoyant.com/product/topaz-video-ai | Upscale/denoise/stabilize/interpolate | Reported Personal $299/yr, Pro $699/yr | Vendor pricing via source (reported) | Finishing generated footage before captions; Telekom used Topaz Astra 2 4K (reported) | Real-ESRGAN/SeedVR2 (registered) | Paid; verify current pricing |
+| Magnific — http://magnific.com/pricing?darkMode=true&opt=monthly&origin_cta=user_menu_upgrade&product=FR-MAGNIFIC&seats=1 | Image/video upscale + relight | Reported Premium $20/mo monthly | Vendor pricing page (reported) | One credit pool upscale+relight for hero shots | Topaz, DaVinci Relight | Paid credits |
+| DaVinci Resolve Studio Magic Mask/Relight — https://editboost.eu/en/blog/davinci-neural-engine-ai-features-en | Rotoscope + post relight/depth | Reported $295 one-time Studio | Secondary source (reported) | Fix generated shots: brush-stroke mask + tracking; relight after grade | Runway rotoscope, After Effects | Studio features only |
+| HeyGen AI Lip Sync — https://www.heygen.com/en-ca/tool/create-ai-lip-sync-videos | Lip-sync video/photo to new audio | Free tool page reported; plan costs not stated | Official tool page | Speed = front-facing single speaker; Precision = side profile/group | LatentSync (local) | Disclose AI actor |
+| ElevenLabs Dubbing — https://artlist.io/blog/new-eleven-labs-dubbing/ | Voice-preserving dub | Paid (not stated in source) | Secondary guide (reported) | Preserves voice/performance but does NOT resync mouth — pair with lip-sync pass | HeyGen video dubbing | Limitation is the lesson |
+
+Already registered earlier (not duplicated): ComfyUI, Real-ESRGAN, Video2X,
+SeedVR2 (upscale section above). Repos studied this hour: LatentSync +
+Practical-RIFE adopted; ComfyUI/Real-ESRGAN already in registry.
