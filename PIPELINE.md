@@ -349,3 +349,14 @@ any gate below is an internal target vs your own format median.
 - Measure: research/hourly-2026-12-14-1511-20-ads.md (Egypt Ramadan vs
   global Christmas; SHR 20/20, Egypt FPR 2/10 = owned-character gap).
 - Next in rotation: tiktok-algorithm-viral (6/100, thinnest topic).
+
+## Hourly evolve wiring 2026-12-14 17:11 EET (YouTube)
+- Stage 4: packaging workflow (100→10→1 ideas, ≥10 titles, ≥3 thumbnails
+  pre-shoot); unpackageable = scrap. Stage 7: Gate 11 YouTube ABCD +
+  engaged-views metric plan. Stage 9: A/B test long-form (watch-time
+  share), creator cut + Shopping pairing for commerce, sale variants
+  launched 2–4 weeks pre-peak. Stage 10: retention key moments
+  (intro-30s/spikes/dips) after 1–2 days vs typical retention.
+- Measure: research/hourly-2026-12-14-1711-20-ads.md (FPR Egypt 1/5 vs
+  Christmas 6/10; SAV = commerce lever on 2nd platform; seen ≠ loved).
+- Next in rotation: facebook-algorithm-viral (7/100, tied thinnest).
