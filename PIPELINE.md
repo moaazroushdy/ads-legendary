@@ -395,3 +395,18 @@ any gate below is an internal target vs your own format median.
   Dec 2026 Gemini/Nescafe = simple scene + top branding; anthem films
   = feature complexity, brand late).
 - Next in rotation: pdca-quality (15/100) / ad-prompting (15/100).
+
+## Hourly evolve wiring 2026-12-14 22:11 EET (Ad prompting)
+- Stage 6: prompt by input type (still=scene, i2v=motion only,
+  reference=asset roles+timed beats); negatives only where architecture
+  supports them; word order = priority; asset-lock + real product photo,
+  AI surroundings only; Arabic type as separate designed layer.
+- Stage 4/6 copy: few-shot exemplars + constraints at prompt top/bottom
+  (primacy/recency); reasoning exemplars before copy.
+- Stage 7: Gate 15 prompt eval (Promptfoo assertions: CTA, no cure
+  claim, exact price/length) + label/letter frame audit + disclosure
+  by design + human-proof/making-of pairing.
+- Measure: research/hourly-2026-12-14-2211-20-ads.md (prompting lens:
+  asset-lock wins, realistic AI faces backlash, Egypt Arabic type 8/10
+  vs global 0/10, AI declared 6/20).
+- Next in rotation: ai-video-directing (18/100) / tiktok-algorithm (18/100).
