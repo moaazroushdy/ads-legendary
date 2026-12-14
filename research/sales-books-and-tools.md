@@ -16,3 +16,9 @@
 Free: Meta Ad Library, Google Ads Transparency Center, TikTok Creative Center/Top Ads, LinkedIn Ad Library, Google Keyword Planner, AnswerThePublic (limited free), AlsoAsked (limited), Google Trends, Similarweb free tier.
 Paid/estimates: SEMrush, Ahrefs, SpyFu, Similarweb Pro, Minea, PiPiAds, BigSpy — pricing changes, check official sites; data is estimated/sampled, never present as exact competitor spend.
 Workflow in skills/competitor-ad-analysis + skills/ads-seo.
+
+## Deep research addendum (2026-12-14)
+Ranking by ad usefulness: Influence > SPIN > Challenger > Never Split Difference > To Sell Is Human > Carnegie > Gitomer > Tracy > Ziglar > Cardone (critical use only: follow-up discipline, never pressure/harassment, cap cadence, honour opt-outs).
+Ad system: Hook=Challenger reframe/Pink question · Body=SPIN problem→implication→need-payoff · Proof=Cialdini+third-party · Offer=risk reversal+choice close · Objections=Voss label/accusation audit · Follow-up=capped value-per-touch.
+Tools verified: free Meta/Google/TikTok/LinkedIn libraries show creative not spend/results; longevity 30-60d weak signal. Paid reported entry (Nov-Dec 2026, re-verify): SpyFu $39/mo, Ahrefs Starter $29/Lite $129, SEMrush $139.95, Similarweb $199, PiPiAds Basic $69, Minea Starter $49 (TikTok Premium $99), BigSpy Starter $69 (TikTok Growth $159), AnswerThePublic Starter $20, AlsoAsked Basic $15. Egypt/Arabic spy coverage unknown—trial first. Buying rule: free libraries 2 weeks, buy one tool for named gap only.
+Weekly teardown 90min: Mon Meta, Tue TikTok hooks, Wed Google/SpyFu, Thu keywords/questions, Fri test brief 3 hooks×2 angles.
