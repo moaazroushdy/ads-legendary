@@ -33,3 +33,12 @@ New skills: customer-psychology-desire (attention→desire→buy→love), ad-dir
 
 ## Expansion 2 — Legends + Diploma + GitHub audit
 New skills: sales-closing-legends, paid-media-ops, cro-ab-testing, outreach-gtm, lead-research, social-listening, shortform-clipping. See PIPELINE.md (end-to-end workflow), SOURCES.md (12-repo audit with stars/licenses/verdicts), research/marketing-diploma-site.md (moaazeng.github.io/market_deploma studied from public repo).
+
+## Expansion 3 — Counts filled + Top20xVideos + AI Video + PDCA (2026-12-14)
+- research/experts-top10.md (10 experts substantive) · research/experts-top20-videos.md (20 persons, best videos each, honest counts — historical figures fewer, no spam padding)
+- research/books-advertising-top10.md · books-marketing-top10.md · books-sales-top10.md (10 each, principles+rules+example+skill mapping)
+- research/best-ads-top10-analysis.md (10 campaigns, mechanism+formula+AI prompt skeleton, reported≠proven)
+- research/ai-video-top10.md + skills/ai-video-ad-directing (prompting/directing/voice/emotion/editing)
+- research/creator-analysis.md — AbdUlrh Man (@abdullrhmaaan) + Champ McCorkle identified; surgical-edit method into ad-prompt-engineering. YouTube channels not located in public search — send links for full analysis.
+- PDCA.md + skills/quality-monitoring + templates/experiment-log.md — Plan-Do-Check-Act, thresholds, kill/scale, dashboard spec.
+- Stub skills expanded: cro-ab-testing, lead-research, outreach-gtm, shortform-clipping, social-listening, ad-qc-gates, paid-media-ops, sales-closing-legends, marketing-plan. PIPELINE.md full 12 stages.
