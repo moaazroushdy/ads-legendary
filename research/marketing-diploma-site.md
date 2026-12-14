@@ -7,3 +7,19 @@ Curriculum (Straight Line architecture, inner game, first 4 seconds, intelligenc
 sales-closing-legends (Straight Line + Three 10s + tonality + looping, ethical filter), offer-architecture (Hormozi), customer-psychology-desire (inner game/certainty), marketing-plan (global+cultural dual engine: global principle, Egyptian execution), ad-directing-production (live pitch breakdown method).
 ## Lesson
 Diploma = training system, not just content: drill → simulate → exam → revise. Ads repo adopts same: skill → template → example → QC gate → test log.
+
+## الزتونة (Essence upgrade 2026-12-14)
+- **What it teaches:** a complete sales-training system, not articles:
+  Straight Line persuasion (control the conversation line from open to
+  close), first-4-seconds impression, Three 10s certainty (product,
+  salesperson, company — each must reach 10/10 in buyer's mind),
+  objection looping (deflect, build certainty, re-ask), tonalities,
+  Hormozi offer/leads playbooks, Egyptian cultural execution layer.
+- **Core formula:** certainty(product)×certainty(you)×certainty(company)
+  + loop objections until threshold → close. Ethical filter in this repo:
+  certainty must be earned with true proof, never manufactured.
+- **Apply when/how:** sales calls/WhatsApp closing after ad click;
+  ad itself pre-builds product certainty (proof) so call only closes.
+- **Example:** ad shows mechanism+real result (product 10) → founder
+  face/voice (you 10) → guarantee/company proof (company 10) → price
+  objection looped with value stack, not discount.
