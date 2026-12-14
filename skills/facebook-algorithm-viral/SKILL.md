@@ -189,3 +189,55 @@ eligibility flag → audience-fit. Check Dashboard insights before theorising.
 - Originality is a ranking input: reposted/unoriginal content is demoted
   (reported 2025 crackdown, grade c until Meta doc cited). Engagement bait
   and clickbait are demotion triggers — never use them.
+
+## Hourly additions 2026-12-14 18:11 EET (system cards + Widely Viewed + Advantage+)
+- **Reels card predictions (a via quoted card, Jun 2026):** watch time,
+  completion, watch-vs-skip, like, **share to WhatsApp / share via
+  Messenger / how many people**, keep-watching-session, start-session,
+  move-to-next, see-more/see-less, hide. Signals include others'
+  completions/skips, length, author, topic match, **whether original**.
+  Design order: finishable + privately sendable to a named person >
+  publicly likable. Muted-in-chat legibility (captions) is a share
+  feature, not accessibility garnish.
+- **Feed mix measured (a data, US Q2 2026 Widely Viewed):** recommended
+  unconnected 36.6% (peak 41.0% Q4 2025, now easing 2 quarters),
+  friends 20.2%, followed Pages 14.8%, joined Groups 14.6%, link posts
+  1.1% of views. Implications: (1) strangers are the biggest slot —
+  every post standalone; (2) Groups ≈ followed Pages — community is a
+  channel, not a comment section; (3) link posts are near-invisible —
+  native value first, link only as reader service. US organic Feed
+  only; Egypt direction, not Egypt numbers.
+- **Your Algorithm (a, Oct/Nov 2026):** users edit Interested/Not-
+  Interested topic lists in plain language; interests drive 4 retrieval
+  sources, exclusions filter every funnel stage; quality requests
+  (less AI/suggestive) map to demotion signals. You cannot see/buy
+  settings — your only lever is unambiguous topic + format consistency
+  so classification lands in the right interest bucket. Topic drift =
+  retrieval mismatch.
+- **Originality definition tightened (a, Mar 2026):** original =
+  filmed/produced by owner, or third-party material with genuinely new
+  information/analysis/storyline enhancement. Unoriginal = watch-along,
+  facial reaction, stitching clips, narrating what's on screen, borders/
+  captions/speed-change edits. Meta-reported: original Reels views +
+  time ~doubled H2 2025 YoY; Oct 2025 recommendations surfaced 50% more
+  same-day Reels (freshness matters, reported b). Since Jun 2025 every
+  video (except Stories/Live) is a Reel, no length cap.
+- **Advantage+ creative audit (paid; b/c):** Meta lists ~30
+  enhancements (16 gen-AI: animation, music, overlays, background
+  generation, text generation/improvements, visual/video touch-ups,
+  translation...), some default-on, Business Suite default-on; pharma/
+  special categories may get fewer. Keep placement-fitting when you
+  lack native cuts; turn OFF anything rewriting offer text, product
+  image, voice/face, or destination unless preview-approved. Check 3
+  places: ad Enhancements, Advanced preview Advantage+ tab, account
+  Advertising settings test-features. No Meta lift data post-2022 for
+  enhancements alone — test on/off, don't trust defaults. Health
+  claims: AI-rewritten text is still your legal claim.
+- **Creator Fast Track (b, Mar 2026):** US/Canada only, $1-3k/mo x3mo,
+  15 Reels/30d — not an Egypt plan; signal is Meta paying for original
+  supply, reinforcing originality economics.
+- **Measured 18:11 (20 ads):** SHR/COM/F0/VIS 20/20, SAV 1/20 (utility
+  only, 3rd platform), FPR 11/20 but Egypt rented except B.Laban owned
+  apology format (returned year 2) — format > celebrity. Backlash
+  lesson: attacking a loved incumbent flipped conversation negative,
+  ad removed; sentiment gates conversation value.
