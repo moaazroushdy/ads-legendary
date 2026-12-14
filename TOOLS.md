@@ -24,3 +24,32 @@ never copy repo code without its license. Checked 2026-12-14 via GitHub API.
   character-and-format-fingerprint); surgical one-element edits only.
 - Pair character with a sonic sting (Ipsos 8.53× association) — record
   sting file in the asset log like a logo file.
+
+## Voice / Egyptian Arabic TTS (Stage 6 production, checked 2026-12-14)
+**DEFAULT (approved by Moaaz 2026-12-14 after listening): ElevenLabs-class expressive
+Arabic TTS as target quality; locally accessible now = system TTS Arabic
+variant, natural voices, NO pitch-shifting** (pitch-shifted 4-voice render
+was the quality failure). Male: Wise Lighthouse / Storyteller class;
+Female: Aria class; speed 95; Egyptian colloquial script + tashkeel only
+where ambiguous; loudnorm -14 LUFS.
+| Tool | Egyptian? | Cost | Evidence / status here |
+|---|---|---|---|
+| ElevenLabs v3/Multilingual | Arabic listed, Egyptian-accent library voices (e.g. Egyptian podcaster), emotion tags | Free 10k credits/mo no commercial; paid from ~$6/mo | Most natural/expressive class; connector present but NOT connected — connect to unlock |
+| Azure AI Speech ar-EG Salma/Shakir | Yes, named Egyptian locale | 0.5M chars/mo free F0, then ~$15/1M | Direct dialect; Edge endpoint blocked from this VM (SSL/proxy), needs Azure key |
+| Gemini API TTS ar-EG | Yes listed | Free tier reported | Needs API key/setup |
+| Google Cloud Chirp3-HD ar-XA | MSA, not Egyptian | 1M chars/mo free, then $30/1M | Natural but formal; gTTS sample generated = flat |
+| Fish Audio / PlayHT / Hume | Arabic varies, dialect unproven | Paid | Test on Egyptian script before adopting |
+| Open: NAMAA-Egyptian-TTS (MIT, Chatterbox-based), Habibi, NileTTS | Egyptian-targeted research | Free, GPU | Promising, quality unproven vs ElevenLabs |
+Rule: never pitch-shift one voice into fake speakers; distinct natural
+voices per character; disclose AI voice; sample-test same Egyptian line
+before locking a model.
+
+## TikTok research + production (Stage 1/4/6/9, checked 2026-12-14)
+| Tool | What | Cost | Evidence | Step + settings | Alternatives | License/terms |
+|---|---|---|---|---|---|---|
+| TikTok Creative Center Top Ads — https://www.adrio.ai/blog/tiktok-creative-center | Curated high-performing ads, filter region/industry/objective, sort CTR/2s/6s view rate, second-by-second analytics | Free; login for full list (5 ads logged out, reported) | TikTok help via Adrio/Nolyn guides Dec 2026 (c) | Stage 1/2: region+industry first, sort 6s view rate for hook study, CTR for offer study; save 5–10 with product/result in first 3s | Commercial Content Library (EU/EEA/UK only, no performance), Endless Egypt radar | TikTok terms; inspiration only, never copy creative |
+| Creator Search Insights (in-app) | Searched topics, content-gap filter, follower searches (≥1,000 followers) | Free in app | Creator Academy via Captson (c); country list must be checked for Egypt | Stage 4: pick one content-gap phrase, put it spoken+on-screen+caption | TikTok search autocomplete, Creative Center Trends hashtags | TikTok terms |
+| TikTok Symphony + Smart+ — https://newsroom.tiktok.com/tiktok-announces-new-automation-updates-for-advertisers-ca?lang=en-CA#new_tab | Symphony generates/dubs/enhances creative; Smart+ automates buying module-by-module | Free tools with ad spend (reported) | Official newsroom (a); INKEY dub 20M+ impressions (case) | Stage 6/9: dub proven winners to new dialect/market before reshoot; keep manual control on targeting/creative modules; reject bad AI outputs | CapCut, local TTS/dub pipeline (TOOLS voice section) | AIGC label required; ad policy |
+| ViralMint — https://github.com/openclaw-easy/ViralMint | Local trend scout (outliers 3–20× baseline, view velocity) + Whisper + captioned clip studio | Free, own API keys | 228★, AGPL-3.0, read 2026-12-14 (c) | Stage 1: scout outliers in niche, transcribe, extract hook grammar — essence only | Creative Center Trends, manual radar | AGPL-3.0 (distributing modified app triggers AGPL) |
+| tiktok-api-dl — https://github.com/TobyG74/tiktok-api-dl | Node CLI/library: search, profiles, comments, trending, media links | Free, local | 543★, Apache-2.0, read 2026-12-14 (c) | Stage 1/10: research own/public posts + comments at human rate | Official analytics, Creative Center | Apache-2.0 code; TikTok ToS still governs use — no mass scraping/reposting |
+| Endless Egypt radar — https://endless.app/ar/radar/tiktok/egypt | Egypt TikTok top videos/sounds/hashtags, 6h refresh, views/likes | Free web | Read 2026-12-14: top video 48.8M, top-30 sum 247.7M (c, unofficial) | Stage 1: daily Egypt grammar check before briefing creators | Creative Center Trends by country | Site terms; cite as tracker, not official |

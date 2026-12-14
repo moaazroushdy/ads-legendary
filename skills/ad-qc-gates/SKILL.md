@@ -79,3 +79,10 @@ validate organic rules.
 - [ ] Upscale tool/model/settings logged (TOOLS.md); before/after 100%
       compare: no invented text/face/label detail; Arabic ligatures intact
 - [ ] No diffusion upscale on proof/claim/product-label frames
+
+## Gate 10 — TikTok native + eligibility (2026-12-14 16:11 hourly)
+- [ ] Proposition ≤3s, hook ≤6s, captions 5–10 words/sec, safe zones (a)
+- [ ] Creator-volume variants planned; Spark only on organic-proven posts
+- [ ] Search phrase said + shown + written; 2–3 hashtags, no stuffing
+- [ ] Originality: no foreign watermark, creative edits on any reuse (FYF)
+- [ ] AI/AIGC label or clear disclaimer; participation job declared/absent

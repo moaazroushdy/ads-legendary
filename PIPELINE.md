@@ -184,7 +184,10 @@
   (see "Platform algorithm wiring" at the end of this file):
   `youtube-algorithm-viral` / `tiktok-algorithm-viral` /
   `facebook-algorithm-viral`. The same creative is re-packaged per platform;
-  never cross-post a file with another platform's watermark.
+  never cross-post a file with another platform's watermark. TikTok cells:
+  creator-volume variants + Spark-on-proven-organic budget line + search
+  phrase (spoken/on-screen/caption) + FYF originality/AI-label check
+  (Gate 10); Smart+/Symphony automation set module-by-module, human rejects.
 - **Output:** live test matrix (angle × hook × audience cells), daily budget
   per cell, pre-written kill/scale thresholds (spend cap, minimum sample,
   target CAC/CVR range labelled assumption until measured), launch checklist

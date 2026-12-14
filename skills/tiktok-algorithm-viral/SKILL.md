@@ -176,3 +176,64 @@ classification problem. Fix one variable per retest.
   https://ads.tiktok.com/resources/help/article/creative-best-practices
 - Follower count and past virality are NOT direct recommendation factors;
   every video re-earns distribution. https://newsroom.tiktok.com/how-tiktok-recommends-videos-for-you?lang=en
+
+## Hourly evolve additions (2026-12-14 16:11 EET, 20-ad measurement)
+Evidence: `research/hourly-2026-12-14-1611-20-ads.md` (20 TikTok case-study
+ads, Solid Labs synthesis 2026-12-09 of TikTok's own case studies) +
+Egypt trend radar read today. Paid case studies — patterns, not organic proof.
+
+1. **Creators at volume > one face (b, measured in cases).** Goldfish: 6
+   creators beside brand assets tripled viewability 10%→30%, avg time in
+   view ~5s→~13s. Target creator-led package: 2× blended ROAS, +11% CTR vs
+   non-creator. Roadhouse creator first-bites: 2× engagement/€ vs adapted
+   Meta ads. Rule: brief 5–10 native creators per angle, each in own style;
+   brand film is the control, not the hero. Egypt mirror: a creator-style
+   skincare ad sat in Egypt's TikTok top-10 at 9.8M views (2026-12-04, c).
+2. **Spark only proven organic (b).** Kleinanzeigen scaled only strongest
+   organic creator stories → 54M+ views, +5.4% recall. BVG amplified top
+   organic posts → −38% cost/engagement, −15% CPM. Seibu boosted top series
+   episodes → −36% CPM, 6s view rate >30%. Paid amplifies a verdict the
+   feed already gave; never Spark an untested brand cut hoping money fixes it.
+3. **Several hooks per idea, proposition ≤3s (a/b).** Somersby: each
+   creative its own opening hook → 38.07% 2-second view-through, +21.3pt
+   recall. In the 20-ad score, curiosity GAP was only 8/20 while F0/VIS/SHR
+   were 20/20: on paid TikTok, instant proposition clarity beats a mystery
+   gap. GAP stays a declared lever, not a gate (confirms 15:11 finding).
+4. **Save trigger is a commerce lever (6/20 here vs 1/20 seasonal film).**
+   Demos/hauls/catalog (e.l.f., Target, Maybelline, INKEY, M&S, Hormel)
+   carried SAV; entertainment/series did not. Declare SAV only when the ad
+   teaches/compares/lists something worth returning to.
+5. **Search: relevance beats views (a via Creator Academy).** Say it, show
+   it, write it: spoken line + on-screen text + caption first line carry the
+   exact searched phrase; 2–3 relevant hashtags (long lists = myth, can hurt);
+   Creator Search Insights content-gap filter = topics searched often, few
+   videos. Check availability in Egypt before planning on the tool.
+6. **FYF-ineligible is diagnosable, not a shadowban (a).** Unoriginal/
+   watermarked/low-quality → out of For You, possibly harder in search;
+   status appears in post analytics, appeal via Safety Center; pre-check
+   with Content Check Lite where available. Cross-posted watermark = self-inflicted.
+7. **AI behind camera, humans in front (a/b).** INKEY dubbed a proven ad
+   with Symphony Translate & Dub → 20M+ impressions in France without
+   reshoot. Smart+ = buying automation (module-level control); Symphony =
+   creative generation/enhancement inside it. AI content needs AIGC label/
+   clear disclaimer or ads are rejected/restricted (a). Pingo Doce AI-cat
+   series: 5.33M pilot views, +162% engagement vs brand average — AI works
+   as recurring character/series, labelled, not as fake human testimonial.
+8. **Egypt today (c, Endless radar 2026-12-14):** @lambadaeg remix dance
+   48.8M views (participation/share), @omarmarmoush 28.6M (fame/identity),
+   Maggi 'double minced' budget-kitchen utility trending all week (save/
+   share under price pressure), #الشعب_الصيني_ماله_حل comedy-invention
+   format 315.6B cumulative. Lesson: Egyptian TikTok rewards do-it-with-me,
+   football identity, budget utility, and absurd-invention comedy — an ad
+   must enter one of those grammars natively or buy its way in via Spark.
+9. **Participation mechanic (c):** Duolingo death/revival 1.7B impressions,
+   KitKat heist tracker — give viewers a job (revive, track, vote, duet),
+   not just a film. Declare the job in frame 0.
+
+### Added QC checks
+- [ ] ≥5 creator/native variants per angle OR written reason for single-face
+- [ ] Spark budget reserved for organic-proven posts only (threshold pre-written)
+- [ ] Search phrase in spoken + on-screen + caption; ≤3 relevant hashtags
+- [ ] No other-platform watermark; originality/FYF check before publish
+- [ ] AI label/disclaimer present; no AI fake testimonial/claim frame
+- [ ] Participation job declared (duet/vote/track/revive) or consciously absent
