@@ -1,15 +1,124 @@
 # Marketing Plan — خطة تسويق كاملة لأي بيزنس
 
-Use templates/marketing-plan-template.md. Order is mandatory:
-1. Market/starving crowd + competitor teardown (competitor-ad-analysis)
-2. STP + positioning one word + JTBD
-3. Offer architecture (value equation, entry/core/premium, guarantee)
-4. Psychology/desire ladder + objection map
-5. Creative system: 6 angles, hooks, visual assets locked, directing brief
-6. Distribution: channels, funnel cold/warm/hot, test matrix, budget, kill/scale
-7. Ads SEO + landing + tracking
-8. Follow-up/closing: WhatsApp/email sequences, sales principles
-9. Love/retention: peak-end, referral, UGC engine
-10. KPIs + 7/30/60/90 roadmap + risks/compliance
+Write a complete, executable marketing plan for any business — product,
+service, local, online, B2B, or B2C — using
+`templates/marketing-plan-template.md`, in pipeline order (`PIPELINE.md`).
+A finished plan is one a stranger could execute and measure without asking
+what was meant.
 
-Rule: no creative before offer+positioning; no spend before QC 7/7 + thresholds.
+## When to use
+
+- User asks for a marketing plan, go-to-market, launch plan, or "how do I
+  sell X" for a whole business/offer (not a single ad — that's
+  `hook-and-copywriting` + `ad-directing-production`).
+- Before any campaign build: the plan is Stage 0–3 of the pipeline and gates
+  everything after it.
+- When an existing plan is failing and needs a structured rewrite: keep
+  measured facts, replace unlabelled assumptions.
+
+## Inputs to collect first (ask only what's missing and material)
+
+1. Business facts: product/service, price, geography, capacity, channels
+   already working, proof available today.
+2. Unit economics if known: COGS, fulfilment, margin → break-even CAC.
+   If unknown, mark the KPI section blocked on owner input; never invent.
+3. The one commercial goal: metric + number + date, plus budget ceiling.
+4. Constraints: compliance/claim limits for the category, channels
+   off-limits, brand assets, approver.
+5. Existing evidence: past campaign data, reviews, sales-call notes,
+   competitor links. Measured beats assumed — inventory it first.
+
+## Mandatory order (do not reorder)
+
+1. **Market & competitors** — starving-crowd check + competitor teardown
+   (`competitor-ad-analysis`, `social-listening`): angle, hook, proof,
+   offer, longevity, gap. Output: saturated angles to avoid, gap angles to take.
+2. **STP + positioning** — one primary segment, circumstance/trigger, JTBD
+   sentence, awareness level (`lead-research`); positioning in one sentence:
+   "For [audience], [brand] is the [category] that [one difference], unlike
+   [leader]." If a competitor could say it, rewrite.
+3. **Offer architecture** (`offer-architecture`) — value equation
+   (dream outcome × likelihood ÷ time × effort), entry/core/premium tiers,
+   bonuses mapped to named objections, honourable guarantee, honest scarcity
+   only, price anchor, break-even CAC.
+4. **Psychology & objections** (`customer-psychology-desire`,
+   `sales-closing-legends`) — desire-ladder step, deep drive, identity
+   shift, truthful levers, objection map with a truthful answer and a place
+   each answer appears.
+5. **Creative system** (`hook-and-copywriting` → `ad-prompt-engineering` →
+   `ad-directing-production` + `visual-direction`) — 6 angles (enemy,
+   identity, proof, mechanism, story, curiosity) × 3 hooks, frame-0 visual,
+   proof, CTA, formats 9:16/4:5/1:1; brand assets locked; allowed/banned
+   claims + required disclaimer written into the plan.
+6. **Distribution & budget** (`publishing-distribution`, `paid-media-ops`,
+   `media-and-attention`) — cold/warm/hot funnel per channel, budget split,
+   test matrix with one variable per cell, minimum sample, kill/scale
+   thresholds written before spend, tracking + test conversion verified.
+7. **Ads SEO & landing** (`ads-seo`, `cro-ab-testing`) — intent clusters
+   (problem/category/product+price/brand, dialect variants), ad-group map,
+   landing H1 matching the ad promise, FAQ from the objection map.
+8. **Closing & follow-up** (`sales-closing-legends`, `outreach-gtm`) —
+   WhatsApp/email sequence day 0/1/3/7 with a job per touch, response-time
+   target, lost-reason logging that feeds back into objections/angles.
+9. **Love & retention** — peak-end design, onboarding/first-result help,
+   consented review/UGC engine, two-sided referral, repeat-purchase trigger,
+   win-back.
+10. **KPIs + roadmap + risks** (`campaign-analysis`) — thumbstop → hold →
+    CTR → CVR → CAC → payback, AOV/LTV, refund rate; 7/30/60/90 roadmap with
+    exit evidence per horizon; risks, compliance checklist, open decisions
+    with owners and dates.
+
+## Rules
+
+- **No creative before offer + positioning** (§2–§3 of the template done).
+- **No spend before QC 7/7** (`ad-qc-gates`) **+ pre-written thresholds.**
+- **Label every number** measured / assumption / target until measured.
+  Assumptions are fine; unlabelled assumptions and invented sales, efficacy,
+  or market claims are not. In regulated categories (health, finance),
+  soft claims only + required disclaimers in the plan itself.
+- **Proof discipline:** claim only proof that exists and is consented;
+  flag proof "to earn" instead of borrowing it.
+- **One primary segment per plan.** Secondary audiences get a sequenced
+  section or their own plan — never a blended average persona.
+- **Verbatim over paraphrase:** audience phrases in their dialect/words,
+  with sources; invented quotes are banned.
+- **Cash decides:** CAC/payback from real orders, platform metrics only guide.
+- **Dialect/Arabic:** split text by words only, never characters; captions
+  checked by a native reader before QC sign-off.
+
+## Output format
+
+- One filled copy of `templates/marketing-plan-template.md` (guidance lines
+  deleted), saved as `marketing-plan-[business]-[date].md`.
+- Header: owner, approver, budget ceiling, single success metric.
+- Every table filled or explicitly marked `[owner input required]` /
+  `[to measure]` — no silent blanks.
+- End with: open decisions (owner + date), risks/compliance checklist,
+  learning-log location.
+
+## Quality gates (plan is done when all pass)
+
+- [ ] Positioning sentence is ownable, true, and provable today.
+- [ ] Offer tiers, guarantee, and scarcity are deliverable as written.
+- [ ] Each of the 6 angles has a hook that passes the 1-second muted test.
+- [ ] Kill/scale thresholds and minimum sample are numbers, written pre-spend.
+- [ ] Tracking test conversion verified; landing H1 matches ad promise.
+- [ ] Follow-up sequence exists with owner + response-time target.
+- [ ] KPIs defined with formulas; targets labelled; cash triangulation scheduled.
+- [ ] 7/30/60/90 each end with observable exit evidence, not activities alone.
+
+## Common failure modes
+
+- Starting with channels/creative because they're visible — the plan then
+  optimises delivery of a weak offer. Restart at §1.
+- Persona soup: five segments, no trigger moment, generic JTBD.
+- Copying the leader's angle with better production values.
+- Thresholds set after seeing results (rationalising spend).
+- Follow-up left as "we'll reply on WhatsApp" with no sequence or owner.
+- Retention/referral skipped, so CAC must be repaid on first order forever.
+
+## Worked reference
+
+`examples/worked-example-supplement-brand.md` — a full plan for an Egyptian
+supplement brand (doctor/pharmacy + direct), with assumptions labelled and
+no invented sales claims. Mirror its honesty labelling in every plan.
