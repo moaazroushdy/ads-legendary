@@ -82,3 +82,13 @@ engagement-share-comment-secrets skill).
 Essence taken, no code copied. Avenox/mrpaidsocial thumbnail skills seen
 in search (MIT, mascot/Arcads-specific) — not adopted: our fingerprint +
 Gate 11 already cover the workflow; revisit if mascot channel launches.
+
+## Facebook / Meta ads research + creative audit (Stage 1/7/9, checked 2026-12-14)
+| Tool | What | Cost | Evidence | Step + settings | Alternatives | License/terms |
+|---|---|---|---|---|---|---|
+| Meta Ad Library (facebook.com/ads/library) | Every active FB/IG ad by keyword/Page: creative, copy, CTA, platforms, start date | Free, no login | Official transparency (a); spend/reach only political/EU | Stage 1: competitor Page census weekly; longevity = signal (days running, variant count), never performance proof | Official Ad Library API (political/EU only, ID verification) | Meta terms; inspiration/analysis only, never copy creative |
+| browser-act/skills facebook-ads-library-search — https://www.agskills.dev/browser-act/skills/facebook-ads-library-search | Agent skill extracting Ad Library rows by keyword/Page ID | Free open skill; BYO browser agent | 6.5K stars reported, read 2026-12-14 (c) | Stage 1: keyword/Page -> structured rows; expect spend/impressions null for commercial | Apify actors reported $0.20-0.70/1k ads (residential proxy; datacenter IPs blocked reported) | Review SKILL.md/scripts before install; Meta ToS governs use, human rate |
+| Advantage+ creative (Ads Manager native) | ~30 auto enhancements (16 gen-AI) editing media/text/destination at delivery | Free with ad spend; some default-on | Meta Help list via Guard Nov 2026 (c); no post-2022 Meta lift data | Stage 7/9: audit Enhancements + Advanced preview + account test-features; keep placement-fit, kill unapproved text/image/voice/destination changes; pharma gets subset | Native 9:16/4:5/1:1 cuts + manual variants (preferred) | Advertiser liable for AI output accuracy; disclose synthetic where required |
+Essence taken, no code copied. Scavio/AnshumanAtrey/pomlabs Ad Library
+APIs seen in search (paid credits/Apify) — not adopted: free Library +
+longevity census covers Stage 1; revisit if volume census needed.
