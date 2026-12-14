@@ -360,3 +360,16 @@ any gate below is an internal target vs your own format median.
 - Measure: research/hourly-2026-12-14-1711-20-ads.md (FPR Egypt 1/5 vs
   Christmas 6/10; SAV = commerce lever on 2nd platform; seen ≠ loved).
 - Next in rotation: facebook-algorithm-viral (7/100, tied thinnest).
+
+## Hourly evolve wiring 2026-12-14 18:11 EET (Facebook)
+- Stage 4: declare private-share receiver + single topic (Your
+  Algorithm); standalone-for-strangers packaging. Stage 7: Gate 12
+  Facebook native + Advantage+ audit. Stage 9: native cuts per
+  placement or audited touch-ups; Groups as channel. Stage 10:
+  comments+shares/1k, non-follower share, negative feedback;
+  Widely Viewed mix as context (US), never Egypt truth.
+- Measure: research/hourly-2026-12-14-1811-20-ads.md (SHR/COM 20/20,
+  SAV 1/20 utility-only 3rd platform; B.Laban owned format > rented
+  celebrity; backlash sentiment gate).
+- Next in rotation: competitor-ad-analysis / visual-science-framing
+  (11/100 each).
