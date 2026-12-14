@@ -167,3 +167,59 @@ twice → kill the premise, log it.
   watch time alone. https://support.google.com/youtube/answer/11914225
 - One weak video does not doom a channel; each video is judged on its own
   audience response. https://blog.youtube/inside-youtube/on-youtubes-recommendation-system/
+
+## Hourly evolve additions (2026-12-14 17:11 EET, 20-ad measurement)
+Evidence: `research/hourly-2026-12-14-1711-20-ads.md` (5 Egypt Ramadan
+2026 + 10 global Christmas 2026 + 5 YouTube creator-retail holiday).
+Paid-inclusive counts — patterns, not organic proof.
+
+1. **ABCD 5-second audit for paid YouTube (a).** Attention (tight frame,
+   ≥2 shots/5s, face first), Branding (show+say brand ≤5s, rich assets),
+   Connection (think/feel something), Direction (one CTA). ABCD ads:
+   +30% short-term sales likelihood, +17% long-term brand contribution
+   (Google/Kantar reported). Shorts flips order: Connection first —
+   real talent using product, own POV. Google's own playbook adds:
+   pair creator cuts beside brand ads in paid; supply 16:9+9:16+1:1.
+2. **A/B test winner = watch-time share, not CTR (a).** ≤3 title/
+   thumbnail combos, long-form only (Shorts excluded), ≤2 weeks,
+   advanced features + desktop Studio; inconclusive keeps first option.
+   Test significantly different concepts (background/text/placement),
+   ≥1280×720 or all downscale. Packaging workflow (Galloway, b):
+   100→10→1 ideas, ≥10 titles, ~5 thumbnail concepts sketched pre-shoot,
+   ≥3 clearly different finals; unpackageable idea = scrap before filming.
+3. **Public views ≠ engaged views (a).** Shorts view = every start/replay
+   since 2025-03-31; engaged views (stayed past initial seconds, no
+   loops) drive YPP/revenue and live in Analytics. Egypt mega-counts also
+   include paid plays + (late 2026) start-counting/TV co-viewing — never
+   compare raw views across years/platforms; judge chose-to-view %,
+   engaged views, AVD/% viewed vs own format median.
+4. **Retention diagnosis by key moments (a).** Intro % after 30s tests
+   title/thumbnail promise match; spikes = rewatched/shared (make more),
+   dips = skipped/left (cut/move), top moments late = move earlier.
+   Compare vs typical retention (last 10 similar); wait 1–2 days for data.
+5. **Inauthentic ≠ AI ban (a).** 2025-07-15 rename of repetitious policy:
+   mass-produced/interchangeable uploads ineligible regardless of tool;
+   AI storytelling welcome, disclose realistic synthetic. Series format is
+   fine; interchangeable template with swapped words is the trap — vary
+   premise, story, visuals genuinely per upload (queue risk check).
+6. **Character sequel > campaign (measured pattern, b/c).** Christmas
+   2026: returning wolf/Kevin/Wallace&Gromit + visible craft (Prada hand
+   pencil, Levi's ~2,000h stop-motion) carried FPR 6/10 vs Egypt 1/5
+   rented celebrity. Walmart warning: #2 views, most negative comments —
+   credibility before emotion; seen ≠ loved. AI: 75% say prefer human,
+   blind-liked AI film 72% vs human 67% (Ideally) — disclosure/trust is
+   the risk, label honestly and show the hands (making-of = content).
+7. **Creator + Shopping = save/commerce lever (a cases).** Etsy creator
+   ads with Shopping links: 4.5× consideration (brand-reported). SAV hit
+   only in commerce/creator-utility ads (5/20) across both platforms
+   today — declare SAV only with gift-guide/demo/list utility + product
+   tag/link path. Sale timing (Pathfinder, c): launch variants 2–4 weeks
+   before peak; post-peak views halve daily.
+
+### Added QC checks
+- [ ] ABCD ≤5s: face, brand shown+spoken, tight frame, one CTA (paid)
+- [ ] ≥10 titles + ≥3 different thumbnails pre-production; A/B test set
+      (long-form) or frame-0 variants logged (Shorts, no A/B available)
+- [ ] Judged on engaged views/chose-to-view/AVD vs median, not raw views
+- [ ] Intro-30s promise match; spikes/dips read after 1–2 days
+- [ ] Not interchangeable with last 10 uploads; synthetic disclosed
