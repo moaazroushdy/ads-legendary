@@ -38,3 +38,18 @@ lead-research/outreach: pain/dream/objection fields, quote exact words, human ap
 
 ## Honest limits
 AbdUlrh Man YouTube not located; 1 video. Champ no YouTube/repo located; 1 reel + playbook. Send channel links → full video/transcript analysis.
+
+## الزتونة (Essence upgrade 2026-12-14)
+- **AbdUlrh Man — essence:** surgical single-element AI edit. Formula:
+  [keep scene identical] + [change only X→Y] + [match light/perspective],
+  one element per generation, mascot continuity as distinctive asset,
+  before/after in one cut, impossible-scale hook. Apply: product ads
+  where scene must stay trustworthy; iterate element-by-element, never
+  regenerate whole frame. Example: same clinic room, only the poster
+  changes Arabic↔English for Egypt/Gulf variants.
+- **Champ McCorkle — essence:** skills-as-assets operating system.
+  Formula: facts file + voice file → one job = one small saved skill →
+  run with human pressing money buttons → monthly kill/double review.
+  Apply: lead-gen/ads ops; quote prospect's exact words; human approves
+  every send/spend. Example: competitor-ad study skill → draft ads →
+  AI audit → human launches.
