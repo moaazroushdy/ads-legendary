@@ -1,12 +1,54 @@
 # Sales Closing Legends — أساطير البيع والإغلاق (Hormozi style + legends)
-Sources: Hormozi offers/leads/sales, Belfort Straight Line, Klaff Pitch Anything (frame control), Voss, Rackham SPIN, Cialdini, Carnegie, Tracy, Blount, Pink — plus Moaaz marketing diploma site (see research/marketing-diploma-site.md). Ethical filter mandatory: certainty transfer yes, pressure/manipulation/vulnerable targeting no.
+Sources: Hormozi offers/leads/sales, Belfort Straight Line, Klaff Pitch Anything (frame control), Voss, Rackham SPIN, Cialdini, Carnegie, Tracy, Blount, Pink — plus Moaaz marketing diploma site (see research/marketing-diploma-site.md).
+**Ethical filter mandatory:** certainty transfer yes; pressure, manipulation, vulnerable targeting no. If a tactic only works when the buyer is confused, rushed, or ashamed, it is banned here regardless of who taught it.
+
+## When to use
+- Live sales calls, WhatsApp closes, doctor/pharmacy visits, webinar/pitch endings.
+- Writing ad bodies, VSLs, and retargeting that must handle objections (see Ad translation).
+- Training a rep/executor: one system, capped follow-up, dignity preserved.
+- NOT to override a clear "no": a respected no today is a referral tomorrow.
+
 ## Core system
-1. First 4 seconds: sharp, enthusiastic, expert — frame set before facts.
-2. Straight line: rapport → intelligence gathering (SPIN) → transition → presentation loop: product certainty, trust in seller, trust in company (Three 10s).
-3. Objections = uncertainty smoke screens: label (Voss), isolate, answer with proof/guarantee, loop back — capped, dignity preserved.
-4. Tonality: certainty, curiosity, empathy, urgency only if real deadline.
-5. Frame control (Klaff): prize frame, time frame, analyst vs intruder — never beg, never chase.
-6. Hormozi close: offer stack recap, guarantee, honest scarcity, choice close, payment terms remove friction.
-7. Follow-up: capped cadence value-per-touch, opt-out honoured.
+1. **First 4 seconds (Belfort):** sharp, enthusiastic, expert — frame set before facts; tonality carries certainty.
+2. **Straight line:** rapport → intelligence gathering → transition → presentation, always returning to the line when it drifts.
+3. **SPIN discovery (Rackham):** Situation → Problem → Implication → Need-payoff; buyer states the cost of inaction in their own words.
+4. **Three 10s certainty loop:** product certainty, trust in seller, trust in company — every answer raises one of the three.
+5. **Frame control (Klaff):** prize frame (you are the prize, not the beggar), time frame (real agenda), analyst frame over intruder frame — never beg, never chase.
+6. **Hormozi close:** offer stack recap → guarantee → honest scarcity (only if real) → choice close → payment terms remove friction.
+7. **Follow-up (Blount):** capped cadence, value per touch, opt-out honoured instantly.
+
+## Objection handling
+- Objections are uncertainty smoke screens, not attacks: label it first (Voss: "It sounds like the timing worries you more than the price").
+- Isolate: "Besides that, is there anything else stopping us?" — solve the real one, not the first one spoken.
+- Answer with proof or guarantee, never argument; then loop back to the straight line — capped loops, dignity preserved.
+- Price objection = value not yet believed: re-stack outcomes and cost of inaction before ever discounting.
+- "Let me think" = missing certainty: find which of the Three 10s is below 10 and repair that one.
+
+## Tonality & language
+- Certainty for facts, curiosity for discovery, empathy for pain; urgency only with a real deadline.
+- Carnegie: genuine interest, their name, their world first — technique without sincerity reads as manipulation.
+- Cialdini levers only when true: real social proof, real authority, real scarcity, real commitment.
+- Egyptian Arabic closes: dialect warmth + clear numbers; fusha reserved for contract/trust lines.
+
+## Templates / prompts
+- Opener: `[Name], [trigger/observation]. In 10 minutes I'll show [outcome], the proof, and the price — then you decide. Fair?`
+- Choice close: `Two ways to start: [A entry] or [B full]. Which fits you better?` (both real, both acceptable)
+- Label + isolate: `It seems like [concern]. If we solved that, would anything else hold you back?`
+- Script prompt: "Write a close script using SPIN discovery + Three 10s + choice close. Flag every claim needing proof. No fake urgency, no pressure lines."
+
 ## Ad translation
-Hook=frame, body=certainty loop, proof=Three 10s, CTA=choice close, retargeting=objection loops.
+Hook = frame, body = certainty loop, proof = Three 10s, CTA = choice close, retargeting = objection loops.
+Each retargeting ad answers ONE named objection from real calls (outreach-gtm log), in the buyer's words (social-listening).
+
+## QC checklist
+- [ ] Discovery done before presentation; buyer stated problem + cost of inaction
+- [ ] All Three 10s addressed with proof, not adjectives
+- [ ] Every scarcity/deadline/proof claim literally true and documentable
+- [ ] Choice close offered; clear no accepted gracefully, follow-up cap stated
+- [ ] Objections logged verbatim for ad/retargeting angles
+
+## Ethics guardrails
+- No pressure closes, shame, fear-mongering, or targeting people in vulnerable states (illness, debt, grief).
+- Pharma/doctor selling: evidence and patient value only — no inducements, no off-label claims, no bribes.
+- Guarantees honoured exactly as written; terms a buyer would feel tricked by are rewritten before use.
+- Diploma-site material studied and rewritten in own words with attribution (moaazeng/market_deploma, no licence found — see ../../SOURCES.md).
