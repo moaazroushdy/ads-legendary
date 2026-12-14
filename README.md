@@ -27,3 +27,6 @@ Offer → Audience moment → Angle (6) → Hook → Visual prompt → QC 7/7 �
 (a) measured/platform · (b) practitioner consensus · (c) heuristic — test it. No fake proof, no invented numbers, ever.
 
 MIT License. Built 2026-12-14.
+
+## Expansion 2026-12-14 — Legendary marketing for ANY business
+New skills: customer-psychology-desire (attention→desire→buy→love), ad-directing-production (إخراج إعلانات), publishing-distribution, competitor-ad-analysis (+tools), ads-seo, marketing-plan. Plus templates/marketing-plan-template.md, examples/worked-example-supplement-brand.md, research/sales-books-and-tools.md (best 10 sales books + tools). Second Facebook creator link documented in research/creator-analysis.md — access blocked until Facebook connected.
