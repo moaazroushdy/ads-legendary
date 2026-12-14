@@ -6,11 +6,11 @@ Seeded 2026-12-14 from repo research files first, then web search.
 **No padding: only URLs that appeared verbatim in repo files or search
 results. No invented, guessed, or dead links.**
 
-## Counts (2026-12-14, hourly evolve 21:11 EET: PDCA +14)
+## Counts (2026-12-14, hourly evolve 22:11 EET: ad-prompting +18)
 
 | # | Topic | Count | Remaining to 100 | File | Related skill |
 |---|-------|------:|-----------------:|------|---------------|
-| 1 | Ad prompting | 15 | 85 | [research/source-bank/ad-prompting.md](research/source-bank/ad-prompting.md) | skills/ad-prompt-engineering |
+| 1 | Ad prompting | 33 | 67 | [research/source-bank/ad-prompting.md](research/source-bank/ad-prompting.md) | skills/ad-prompt-engineering |
 | 2 | Engagement / share / comment | 23 | 77 | [research/source-bank/engagement-share-comment.md](research/source-bank/engagement-share-comment.md) | skills/engagement-share-comment-secrets |
 | 3 | Visual science / framing | 23 | 77 | [research/source-bank/visual-science-framing.md](research/source-bank/visual-science-framing.md) | skills/visual-neuroscience-framing |
 | 4 | Character / persona | 20 | 80 | [research/source-bank/character-persona.md](research/source-bank/character-persona.md) | skills/character-and-format-fingerprint |
@@ -23,7 +23,7 @@ results. No invented, guessed, or dead links.**
 | 11 | Competitor analysis | 23 | 77 | [research/source-bank/competitor-analysis.md](research/source-bank/competitor-analysis.md) | skills/competitor-ad-analysis |
 | 12 | PDCA / quality | 29 | 71 | [research/source-bank/pdca-quality.md](research/source-bank/pdca-quality.md) | skills/quality-monitoring |
 | 13 | Marketing plan / strategy | 39 | 61 | [research/source-bank/marketing-plan-strategy.md](research/source-bank/marketing-plan-strategy.md) | skills/marketing-plan |
-| | **TOTAL** | **313** | **987** | | |
+| | **TOTAL** | **331** | **969** | | |
 
 Entry format (every row, no exceptions):
 `name | type (official doc/book/expert/video/paper/tool/repo) | essence 1–2 lines | grade a/b/c | URL`
