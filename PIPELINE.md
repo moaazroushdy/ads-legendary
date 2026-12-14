@@ -260,3 +260,22 @@ what was adapted from where, and `examples/` for a full worked plan.
 - Production stage: load skills/ai-video-ad-directing (camera/continuity/voice emotion/editing rhythm) + ad-prompt-engineering surgical-edit formula.
 - Every stage exit: PDCA.md Check gate; weekly Act review with quality-monitoring dashboard + experiment log.
 - Research stage sources: research/experts-top20-videos.md, ai-video-top10.md, best-ads-top10-analysis.md, books-*-top10.md.
+
+## Wiring update 2026-12-14 — Engagement + Visual Neuroscience
+- Stage 4 (Angle & hook): load skills/engagement-share-comment-secrets —
+  declare ≥2 share triggers (STEPPS), ≥1 comment trigger (~50/50 contest,
+  answerable ≤5 words), save reason, loop map with open/close times.
+  Exit gate adds: triggers declared in writing before production.
+- Stage 5 (Prompt): load skills/visual-neuroscience-framing — every
+  prompt states grid position (1080×1920 px/%), angle, shot size, gaze,
+  negative-space side, palette 60/30/10, one saturated accent.
+- Stage 6 (Production): pacing log — state change every 2–5 s; angle log
+  per cut (30°/180° rules); colour judged on final ground (Albers).
+- Stage 7 (QC) measurable gates: frame-0 muted 168px 1s test; centring
+  ±30px of declared grid point; safe zones (top 220 / bottom 420 / right
+  rail clear); hook contrast ≥7:1 target, ≥4.5:1 floor, grayscale pass;
+  one focal point squint test; comment/share trigger present on screen.
+- Stage 10 (Measure): shares/comments/saves per 1,000 views vs baseline;
+  retention dip >5 pts in 1 s = fix that second next iteration.
+- Research: research/books-visual-engagement-top10.md (10 books, essence
+  format), research/ESSENCE-INDEX.md (no name-only entries rule).
