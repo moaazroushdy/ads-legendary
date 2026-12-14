@@ -97,3 +97,16 @@ validate organic rules.
       commerce is the goal; save trigger declared only with utility
 - [ ] Not interchangeable/mass-produced vs last 10; synthetic disclosed;
       credibility check: emotion amplifies prior brand belief (Walmart)
+
+## Gate 12 — Facebook native + Advantage+ audit (2026-12-14 18:11 hourly)
+- [ ] Privately sendable: named receiver + WhatsApp/Messenger reason;
+      legible muted in a chat (captions burned/checked)
+- [ ] Standalone for strangers (36.6% recommended slot) + one clear
+      topic (Your Algorithm classification); no link-first post
+- [ ] Original per Mar 2026 definition: no watch-along/stitch/border/
+      caption-only reuse; sentiment check — conversation you'd defend
+- [ ] Paid: Advantage+ enhancements audited in Enhancements +
+      Advanced preview + account test-features; AI text/image/voice
+      changes preview-approved, health claims re-verified after AI edit
+- [ ] Metrics: comments+shares/1k, non-follower share, hides/reports —
+      cross-platform brand-reported views never the verdict
