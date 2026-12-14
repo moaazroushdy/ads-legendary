@@ -429,3 +429,20 @@ any gate below is an internal target vs your own format median.
   camera/previs control + named QC only 4/20; Egypt song/anthem views
   huge but AI-directing evidence thin — BYD/inDrive are the pattern).
 - Next in rotation: tiktok-algorithm (18/100) / character-persona (20/100).
+
+## Hourly evolve wiring 2026-12-15 00:11 EET (TikTok algorithm)
+- Stage 1/4: Egypt availability gate first — Shop/Rewards/Search Ads/
+  Pulse/TikTok One unverified for Egypt in official sources; evidenced
+  Egypt routes = creator/open-brief, Spark on proven organic, Smart+
+  catalog/retargeting, brand deals. Brief one re-performable sound
+  (CML rights-checked) + participation job + cultural grammar re-shoot.
+- Stage 7: Gate 17 TikTok QC — paid-partnership + AI labels on
+  (disclosure protects For You distribution), Spark creator 18+ with
+  authorization, search phrase spoken+on-screen+caption, no watermark.
+- Stage 9/10: Spark only organic winners; attribution first+last touch
+  (pixel/GA4) not last-click alone; creative analytics tool only when
+  spend justifies (Motion/Foreplay thresholds in TOOLS.md).
+- Measure: research/hourly-2026-12-15-0011-20-ads.md (TikTok lens:
+  Egypt avg 5.5/10 = global 5.5/10; face 19/20, participation 13/20,
+  sound 11/20, search only 2/20, disclosure mentioned 5/20).
+- Next in rotation: character-persona (20/100) / youtube-algorithm (20/100).
