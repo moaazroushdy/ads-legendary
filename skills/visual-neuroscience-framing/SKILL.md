@@ -143,3 +143,41 @@ education and authority talking heads.
   https://www.nngroup.com/articles/visual-hierarchy-ux-definition/
 - WCAG contrast is never rounded: 4.499:1 FAILS 4.5:1. Text over video gets a
   scrim/pill, measured on the brightest frame. https://www.w3.org/TR/WCAG22/
+
+## Source-bank additions (2026-12-14 20:11, see ../../SOURCE-BANK.md)
+- **Gaze is a pointer, not a portrait (a):** mutual/direct gaze traps
+  attention on the face and weakens brand/message memory — worst in
+  vertical formats (Sajjacholapunt & Ball 2014). Face gazing AT the
+  product raises product fixations and purchase intention (Palcu et al.
+  2017; print replication Adil 2016). Rule: direct gaze ≤ hook beat
+  (stop), then eyes/head/body line redirect to product, counter or CTA;
+  in AI prompts state gaze target explicitly ("gaze at product x=720"),
+  never default "looking at camera" for a selling frame.
+- **Feature complexity ≠ design complexity (a):** clutter/dense features
+  hurt brand attention; elaborate-but-organised design helps (Pieters
+  line, via Bocaj & Ahtik 2023: simple ads +9.09% fixation time).
+  Wals et al. 2026 (2,520 viewings): short + simple scenes raise
+  attentional synchrony, complexity hurts with delay, cuts boost.
+  Rule: complexity budget per shot — one idea, ≤3 competing elements;
+  spend richness across cuts, not inside one frame.
+- **Fluency = beauty (a):** contrast, symmetry, repetition,
+  prototypicality raise processing fluency, experienced as liking
+  (Reber et al. 2004). The accent/anchor colour repeated identically
+  is fluency engineering, not decoration.
+- **2-second brand rule (a, OOH→feed transfer c):** System1×JCDecaux
+  1,000+ OOH: recognition ≤2s = +54% recall; top branding 2.7× faster
+  than bottom; asset-aligned = 2× recall. Feed translation: brand
+  asset (character/colour/shape) readable frame 0–2s, upper-half
+  placement preferred; test asset speed+misattribution under time
+  pressure (Guinness harp 1.65s), not opinion.
+- **Meta safe-zone correction (c, verify Ads Guide):** Reels/Stories
+  keep top 14% (269px), bottom 35% (672px; 40% with disclaimer),
+  sides 6% (65px) free on 1080×1920 → usable y≈269–1248. This
+  OVERRIDES the caption zone above for Meta placements: captions/
+  hook/product must end by y=1248; y=1240–1420 captions survive only
+  where the platform UI allows (check per placement, use Ads Manager
+  Safe Zone guardrail overlay before spend).
+- **Saliency pretest (c):** run frame 0 + payoff frame through a
+  predicted-attention heatmap (TOOLS.md MediaAttention) — predicted
+  hotspot must sit on face/product/hook; fog over CTA = redesign.
+  Prediction is a screen, not evidence of performance.
