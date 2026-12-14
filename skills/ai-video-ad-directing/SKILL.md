@@ -1,0 +1,85 @@
+---
+name: ai-video-ad-directing
+description: Direct AI video ads (UGC + cinematic) — prompting, camera language, character continuity, voice/TTS emotion, music/SFX, editing rhythm, hook-body-proof-CTA structure, QC. Use for any AI-generated ad video.
+---
+
+# AI Video Ad Directing — إخراج إعلانات الفيديو بالذكاء الاصطناعي
+
+> Sources: research/ai-video-top10-part2.md (Kavan Cardoza, Dave Clark, GrowUnit Labs,
+> Greg Preece/ElevenLabs, Sirio Berati). Verify tool pricing/limits on official pages
+> before quoting any price — credits and plans change monthly.
+
+## 0. Golden rules
+1. Identity from reference, action from prompt. Never invent face/product from text alone.
+2. Storyboard + script before generation; generation is the cheap middle step.
+3. One tool per job; hide weak actions (hands, caps, pickups) between cuts.
+4. Never publish raw output: edit, grade, caption, label as AI. No fake testimonials.
+
+## 1. Prompt structure (per shot, 60–120 words)
+`[Shot size + lens] [Subject + one concrete action] [Setting/time/weather]`
+`[One named camera move] [Lighting source/direction] [Style block: palette/grade]`
+`[Audio: dialogue in "quotes", SFX, ambience / no music] [Constraints]`
+- One action beat + one camera move per clip; abstract verbs ("working") fail.
+- Dialects: Veo = full cinematic paragraph + native audio written in; Kling = concise,
+  strong motion verb, use negative prompt; Runway = camera instruction first,
+  positive phrasing only ("locked-off tripod", never "no shake").
+
+## 2. Camera language (name it like a director)
+- Sizes: ECU (product detail) · CU (emotion) · MS (UGC talk) · WS (context) · POV (use).
+- Moves: push-in (desire/reveal) · pull-back (context) · tracking (energy) ·
+  orbit (product hero) · handheld selfie (UGC trust) · locked-off (proof/demo).
+- For exact moves, send a grey 3D/reference clip: "reference = camera path only."
+- UGC default: eye-level, slight handheld, product enters frame by second 2.
+
+## 3. Continuity / character consistency
+- Lock assets first: character sheet (front/side/back + face CU), product stills,
+  empty-background plate, wardrobe/lighting notes — a one-page character bible.
+- Derive every scene still from the approved hero still; reuse as avatar "looks."
+- Repeat asymmetric details (mole, tattoo side, logo side) in every text prompt.
+- Same voice, same grade/LUT, same caption style across all variants.
+
+## 4. Voice / TTS emotion direction
+- Write for speech: contractions, short sentences, commas = breath, … = hesitation.
+- ElevenLabs v3+ audio tags inline: `[excited] [whispers] [laughs] [sad] [pause]`
+  `[sarcastically]` — stack where delivery shifts; use v3-optimized voices only.
+- Emotion arc per ad: hook = curious/urgent, body = relatable frustration,
+  proof = calm confidence, CTA = warm direct. One emotion per line, not per ad.
+- Tags not enough? Record yourself, Voice-Changer copies cadence + emotion.
+- Generate VO as one continuous passage; cut picture to voice, not vice versa.
+
+## 5. Music / SFX
+- Music under VO at −18 to −24 LUFS relative; duck on every spoken line.
+- Diegetic SFX sell realism: spray, cap click, room tone — write into Veo prompt
+  or add in edit; silence before the proof reveal = pattern interrupt.
+- Beat-cut on music accents for body section; never let music fight the CTA.
+
+## 6. Editing rhythm
+- Cut every 1.5–3s in feed ads; new visual information on the word that names it.
+- Captions burned in, ≤6 words per card, keyword highlighted; safe zones respected.
+- Talking head only where lip-sync is strong; product/hands inserts carry proof.
+- End frame holds product + offer ≥1s; loop point matches opening frame if possible.
+
+## 7. Ad structure: Hook → Body → Proof → CTA
+- Hook (0–2s): pattern interrupt + named pain/desire + product visible. 3+ variants.
+- Body (2–10s): problem → discovery, one idea per shot, spoken like a real person.
+- Proof (10–20s): demo/result/before-after shown, not claimed; numbers only if true.
+- CTA (last 3s): one action, offer + deadline if real, brand + product hero shot.
+- 12s UGC template: talk-open → use close-up → product CU → talk-recommend.
+
+## 8. Tool routing (verify pricing/limits before use)
+| Job | First choice | Notes |
+|---|---|---|
+| Talking UGC avatar / digital twin | HeyGen | Same face across variants; translate + lip-sync |
+| Cinematic product/hero shots | Veo | Native audio/dialogue in prompt |
+| Portrait image-to-video, hands | Kling | Concise prompt + negative prompt |
+| Precise camera/product reveal | Runway | Camera-first prompt, positive phrasing |
+| Voice emotion / clone / SFX tags | ElevenLabs | Audio tags; Voice Changer for performance |
+| Edit / grade / captions | CapCut / Premiere / DaVinci | Real editor, always |
+
+## 9. QC checklist (all must pass)
+- [ ] Face/product identical in every shot; hands, teeth, logo, text clean
+- [ ] Lip-sync tight; voice emotion matches line; no robotic pacing
+- [ ] Hook readable muted in 2s; captions correct; safe zones clear
+- [ ] Claims true, testimonial real or clearly fictional, AI label on
+- [ ] Audio: VO clear on phone speaker, music ducked, loudness ~−14 LUFS
+- [ ] Correction ledger updated: every failed take → one written DO/DON'T rule
