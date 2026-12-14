@@ -237,3 +237,49 @@ Egypt trend radar read today. Paid case studies — patterns, not organic proof.
 - [ ] No other-platform watermark; originality/FYF check before publish
 - [ ] AI label/disclaimer present; no AI fake testimonial/claim frame
 - [ ] Participation job declared (duet/vote/track/revive) or consciously absent
+
+## Hourly evolve additions (2026-12-15 00:11 EET, 20-ad measurement)
+Evidence: `research/hourly-2026-12-15-0011-20-ads.md` (10 Egypt + 10
+global; scores from published descriptions, metrics as reported).
+Hit rates: face 19/20 · metric published 17/20 · series 14/20 ·
+participation 13/20 · cultural grammar 12/20 · commerce 12/20 ·
+sound 11/20 · Spark/paid 5/20 · disclosure mentioned 5/20 · search 2/20.
+
+1. **Egypt availability gate (a/b).** Creator Rewards, TikTok Shop
+   affiliate, Search Ads, Pulse Tastemakers, TikTok One: Egypt not
+   stated/listed in official sources checked. Never build an Egypt
+   plan on them without in-account/official launch proof. Egypt
+   commerce that IS evidenced: Smart+ catalog + Spark + retargeting
+   (Cotmasr ROAS 14 claimed, TikTok case) and brand deals.
+2. **Sound is the new logo (b, measured cases).** Fan jingle licensed
+   (Dr Pepper 151.3M-view original), paid jingle as reusable asset
+   (Vita Coco 8K audio users), heritage remix (Cornetto), shaabi
+   clips (Naqla). Brief one re-performable sound per campaign;
+   check Commercial Music Library rights before trend-jacking —
+   general library is not cleared for business (a).
+3. **Participation brief design (b).** Open brief at scale (Yango
+   Play Egypt: 1,419 creators, Branded Buzz), vote-decides-next-
+   episode (Afia 42M views claimed), reply-to-question format (valU),
+   UGC volume target (Unilever Egypt 13K+ pieces reported). Declare
+   the job in frame 0; strangers must join without brand in room.
+4. **Cultural re-shoot, not translation (b).** CeraVe as Egyptian
+   Ramadan soap opera, El Abd Mouled hero-product formula, Pepsi
+   Salah x Diab late-night football. Local grammar is the hook.
+5. **Hook evidence (a, VidMob 1,678 ads/7.3B impressions):** everyday
+   people + direct-to-camera > celebrity/logo-first. Celebrity works
+   in Egypt anthem/football scale, but default TikTok hook = real
+   face, brand as story hero. Early feed training is fast (~200
+   videos, arXiv audit a) — niche consistency compounds.
+6. **Disclosure = distribution protection (a).** Paid Partnership
+   disclosure does not hurt recommendation; undisclosed commercial
+   content can exit For You. AI content labelled (auto-label may be
+   irremovable); Symphony output auto-labelled. Spark: creator
+   authorization + 18+ only from 2026-03-15 (a) — contract check.
+
+### Added QC checks (Gate 17)
+- [ ] Egypt availability verified in-account for Shop/Rewards/Search/
+      Pulse/TikTok One, or plan uses evidenced routes only
+- [ ] One re-performable sound briefed; commercial rights checked (CML)
+- [ ] Participation job declared frame 0 (duet/vote/reply/open brief)
+- [ ] Paid partnership + AI labels on; Spark creator 18+ + authorization
+- [ ] Search phrase spoken+on-screen+caption (only 2/20 used search)
