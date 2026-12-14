@@ -1,3 +1,51 @@
 # Outreach & GTM
-References: sachacoldiq/ColdIQ-s-GTM-Skills (no license found — ideas only, no copying), eracle/OpenOutreach (Apache-2.0), ethanplusai/sellbird (AGPL-3.0 — reference/link only, no code copy into MIT repo).
-Triggers: hiring, funding, expansion, new location, review pain, tech change. Message: trigger observation → relevant problem → proof → low-friction CTA. Email infra: SPF/DKIM/DMARC, warmup, separate domain, opt-out honoured, spam law compliance. Follow-up capped value-per-touch. B2B: stakeholder map, champion enablement, doctor/pharmacy bridge for pharma.
+References: sachacoldiq/ColdIQ-s-GTM-Skills (no license found — ideas only, no copying), eracle/OpenOutreach (Apache-2.0), ethanplusai/sellbird (AGPL-3.0 — reference/link only, no code into this MIT repo). See ../../SOURCES.md.
+
+## When to use
+- A scored lead list exists (lead-research) and it's time for first contact: email, WhatsApp, call, DM.
+- B2B/pharma GTM: reaching doctors, pharmacies, clinics, distributors with a relevant, timed reason.
+- Reviving dormant accounts or following up after ads/content created warm awareness.
+- NOT as a substitute for a real offer: outreach amplifies offer-architecture, it doesn't replace it.
+
+## Workflow
+1. **Pick the trigger:** hiring, funding, expansion, new location, review pain, tech/menu change, seasonal moment. No trigger = weaker, generic batch.
+2. **Segment by trigger + ICP fit;** top-scored leads get personal first touches, the rest get honest templated ones.
+3. **Write the message:** trigger observation → relevant problem → proof → low-friction CTA (one ask, easy yes/no).
+4. **Set up infra before volume:** separate sending domain, SPF/DKIM/DMARC, warmup, bounce/complaint monitoring.
+5. **Send small, measure:** reply rate and positive-reply rate per segment/trigger before scaling volume.
+6. **Follow up capped:** each touch adds new value (insight, proof, resource); silence after the cap = stop.
+7. **Hand off warm replies** to sales-closing-legends; log objections back into hook-and-copywriting.
+
+## Rules
+- Relevance beats volume: 34 well-triggered messages outperform 3,400 blasts — and protect the domain.
+- First line proves you looked: name their trigger/place/specialty specifically, or don't send.
+- One CTA per message; "quick favour?" asks must actually be quick and specific.
+- WhatsApp first where publicly listed and culturally normal (Egypt B2B), else a 30-second call script; never message private numbers.
+- B2B stakeholder map: user, champion, economic buyer, blocker — enable the champion with forwardable proof.
+- Pharma bridge: doctor/pharmacy outreach leads with patient/clinic value and evidence, never inducements (no lunch/fridge bribes).
+- Every sequence has a written cap (touches + days) and an honoured opt-out before launch.
+
+## Templates / prompts
+- Cold opener: `Saw [trigger] at [place]. [Segment] usually hits [problem] right after that. We helped [proof, only if true]. Worth a 10-min look this week?`
+- WhatsApp opener (AR): `أهلاً دكتور [الاسم]، أنا [ ] من [ ]. لاحظت [trigger]. عندنا [قيمة محددة للعيادة/المريض]. أبعت لحضرتك ملخص صفحة واحدة؟`
+- Follow-up ladder: `T+2 value/insight → T+5 proof/case → T+10 direct question → T+17 polite breakup. Then stop.`
+- Personalisation prompt: "Given this public listing and trigger, write line 1 that only this prospect could receive. No flattery, no invented facts."
+
+## QC checklist
+- [ ] Trigger + segment named for every batch; top leads personalised
+- [ ] SPF/DKIM/DMARC + warmup verified before volume; separate domain used
+- [ ] Opt-out present and honoured same-day; suppression list checked
+- [ ] Follow-up cap written; breakup message ends the sequence for real
+- [ ] Reply/objection log feeds copy and offer, not just the CRM
+
+## Ethics / ToS guardrails
+- Comply with spam/privacy law and platform ToS (email, WhatsApp, LinkedIn); no bought scraped personal lists.
+- No fake personalisation, fake "Re:" threads, invented proof, or pressure deadlines that don't exist.
+- ColdIQ material is ideas-only (no licence found): concepts re-derived in own words, nothing copied.
+- sellbird is AGPL-3.0: reference/link only — no code or text imported into this MIT repo.
+- No outreach without the owner's approval on list, message, and volume.
+
+## Sources / attribution
+- eracle/OpenOutreach (Apache-2.0, 4,033★): B2B lead-gen/outreach ideas.
+- sachacoldiq/ColdIQ-s-GTM-Skills (340★, no licence): trigger/template concepts only.
+- ethanplusai/sellbird (AGPL-3.0, 11,084★): reference only. Full audit: ../../SOURCES.md.
