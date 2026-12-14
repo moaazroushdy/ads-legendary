@@ -132,3 +132,18 @@ do not start new work. msprt (GPL) and experiment-toolkit (license
 unverified) = ideas only. Statsig/Eppo proprietary = workflow benchmark
 only. Pretest suites (Behavio/Alison/Neurons/System1/Kantar) remain
 paid/demo; vendor "best overall" claims labelled vendor-sourced.
+
+## Prompt eval / versioning + product placement (Stage 6/7, checked 2026-12-14 22:11)
+| Tool | What | Cost | Evidence | Step + settings | Alternatives | License/terms |
+|---|---|---|---|---|---|---|
+| Promptfoo — https://github.com/promptfoo/promptfoo | Eval/red-team prompts, model side-by-side, CI checks | Free OSS; pay model API per eval case | ~28.3k★ reported, MIT, active (b) | Stage 7: YAML cases assert CTA, no cure claim, length, exact price; start small | Langfuse, PromptPilot | MIT; part of OpenAI, remains MIT per README |
+| Langfuse — https://github.com/langfuse/langfuse | Prompt versioning, tracing, evals, playground | Free self-host; Cloud free+usage | ~38.5k★ reported (b) | Adopt later: staging/production labels + rollback; heavy infra for solo repo | Promptfoo (eval-first, adopted) | MIT except ee/ commercial |
+| f/prompts.chat — https://github.com/f/prompts.chat | Community prompt library text/image/video | Free | ~180k★ reported (c quality unvetted) | Reference only: mine role structures, rewrite + test own templates | natnew/Awesome-Prompt-Engineering (MIT, reference) | Code MIT, prompts CC0 |
+| ComfyUI Product Placement (Flux.2 Klein) — https://comfy.org/hub/workflows/product-placement-flux-2-klein-c3e308dab99b/ | ≤3 product shots + reference composition → placed product, label+light matched; Qwen3-VL drafts edit prompt, LTX animates | Open stack local / Comfy Cloud credits | Official Comfy hub (b) | Stage 6: white-BG pack shot + strong reference; verify label spelling 100% zoom | Poster workflow on Comfy hub (paid Cloud) | Open stack; confirm each model license pre-commercial |
+| IP-Adapter — https://github.com/tencent-ailab/IP-Adapter | Reference-image guidance, no fine-tuning; Plus-Face | Free | ~6.7k★, Apache-2.0 base (b) | Quick consistency; crop face tight; ~70-80% claimed, plan QC pass | Character LoRA (stronger) | Base Apache-2.0 OK; FaceID/InstantID/InsightFace = research/non-commercial ONLY, never paid ads |
+| Kohya_ss — https://github.com/bmaltais/kohya_ss | Train character/product LoRA (SDXL/FLUX/SD3.5) | Free + GPU hours | ~12.7k★, Apache-2.0, pushed 2026-12-14 (b) | 15-30 varied images, trigger word, log dataset/settings per version | IP-Adapter (no training) | Apache-2.0 mostly; base-model license applies |
+| Ideogram (text-in-image) | Headline/poster typography in-image | Free tier; Plus $20/mo reported | ~90% first-pass long-text in one independent test, Latin only (c) | Quote exact headline, ≤~8 words, 2K, proofread; TEST Arabic yourself first | FLUX (product volume), designed type layer (preferred for Arabic) | Proprietary terms |
+| HeyGen UGC avatars — https://www.heygen.com/blog/best-ai-avatar-tools-ugc-ads | AI presenter UGC, product on camera, hook variants | Free 3 watermarked/mo; Creator $29/mo reported | Vendor-biased ranking; pricing cross-checked (c) | Hook-first 15s variants; disclose AI actor, never fake testimonial | Arcads (~$11/video reported, opaque pricing — not adopted) | Paid plan for ad use |
+Essence taken, no code copied. ComfyUI core already registered above
+(GPL-3.0). PromptPilot not adopted (overlaps Promptfoo, license unclear).
+FLUX klein Apache-2.0, dev non-commercial (reported) — check before use.
