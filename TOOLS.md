@@ -103,3 +103,15 @@ longevity census covers Stage 1; revisit if volume census needed.
 Essence taken, no code copied. Paid spy suites (Minea/PiPiAds/BigSpy)
 remain unadopted: free libraries + clustering cover Stage 1; revisit
 only with verified Egypt coverage + data-source legality.
+
+## Visual attention pretest + safe zone (Stage 5/7, checked 2026-12-14 20:11)
+| Tool | What | Cost | Evidence | Step + settings | Alternatives | License/terms |
+|---|---|---|---|---|---|---|
+| MediaAttention — https://pypi.org/project/mediaattention/0.2.0/ | Predicted attention heatmap/fog, focus, cognitive demand (entropy), memory score for image/video ads; UNISAL retrained on posters/ads (UEyes) | Free; pip install mediaattention; local UI | Self-benchmarked vs eye-tracking posters (c); video mode unvalidated on ad eye-tracking per authors | Stage 7: frame 0 + payoff frame, AOI on product/CTA/hook; hotspot must = message, fog over CTA = redesign; log scores, never report as performance proof | Squint/168px/grayscale tests (free, in skill); DeepGaze IIE (no licence file = all rights reserved, do not ship commercially) | Code Apache-2.0; model weights NON-COMMERCIAL terms — internal pretest only, check before any client/commercial use |
+| Meta Ads Manager Safe Zone guardrail | Yellow overlay of UI-covered bands on vertical creative | Free in Ads Manager | Meta spec via secondary guides Dec 2026 (c): top 14%, bottom 35% (40% disclaimer), sides 6% | Stage 7/9: toggle on every Reels/Stories ad; captions end above bottom band (y≤1248 on 1080×1920) | Manual overlay PNG in editor (14/35/6) | Meta terms |
+| System1 distinctive-asset test (method) | Timed recognition + misattribution of colour/shape/character/sound | DIY panel free; System1 paid | Guinness harp 1.65s mean, low misattribution (b) | Stage 3/7: 2s exposure, name the brand; pass = fast + correct, fix asset not media | Fame×Uniqueness survey (character skill) | Method essence only |
+Essence taken, no code copied. DeepGaze repo studied via search
+(matthias-k/DeepGaze, saliency/scanpath models) — not adopted
+directly: no licence file; MediaAttention wraps the idea with
+documented terms. Commercial heatmap suites unadopted until a
+validated Egypt/Arabic benchmark exists.
