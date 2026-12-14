@@ -6,7 +6,7 @@ Seeded 2026-12-14 from repo research files first, then web search.
 **No padding: only URLs that appeared verbatim in repo files or search
 results. No invented, guessed, or dead links.**
 
-## Counts (2026-12-14, hourly evolve 22:11 EET: ad-prompting +18)
+## Counts (2026-12-14, hourly evolve 23:11 EET: ai-video-directing +19)
 
 | # | Topic | Count | Remaining to 100 | File | Related skill |
 |---|-------|------:|-----------------:|------|---------------|
@@ -16,14 +16,14 @@ results. No invented, guessed, or dead links.**
 | 4 | Character / persona | 20 | 80 | [research/source-bank/character-persona.md](research/source-bank/character-persona.md) | skills/character-and-format-fingerprint |
 | 5 | Offers / sales closing | 28 | 72 | [research/source-bank/offers-sales-closing.md](research/source-bank/offers-sales-closing.md) | skills/offer-architecture + skills/sales-closing-legends |
 | 6 | Customer psychology | 37 | 63 | [research/source-bank/customer-psychology.md](research/source-bank/customer-psychology.md) | skills/customer-psychology-desire |
-| 7 | AI video directing | 18 | 82 | [research/source-bank/ai-video-directing.md](research/source-bank/ai-video-directing.md) | skills/ai-video-ad-directing |
+| 7 | AI video directing | 37 | 63 | [research/source-bank/ai-video-directing.md](research/source-bank/ai-video-directing.md) | skills/ai-video-ad-directing |
 | 8 | YouTube algorithm | 20 | 80 | [research/source-bank/youtube-algorithm.md](research/source-bank/youtube-algorithm.md) | skills/youtube-algorithm-viral |
 | 9 | TikTok algorithm | 18 | 82 | [research/source-bank/tiktok-algorithm.md](research/source-bank/tiktok-algorithm.md) | skills/tiktok-algorithm-viral |
 | 10 | Facebook algorithm | 20 | 80 | [research/source-bank/facebook-algorithm.md](research/source-bank/facebook-algorithm.md) | skills/facebook-algorithm-viral |
 | 11 | Competitor analysis | 23 | 77 | [research/source-bank/competitor-analysis.md](research/source-bank/competitor-analysis.md) | skills/competitor-ad-analysis |
 | 12 | PDCA / quality | 29 | 71 | [research/source-bank/pdca-quality.md](research/source-bank/pdca-quality.md) | skills/quality-monitoring |
 | 13 | Marketing plan / strategy | 39 | 61 | [research/source-bank/marketing-plan-strategy.md](research/source-bank/marketing-plan-strategy.md) | skills/marketing-plan |
-| | **TOTAL** | **331** | **969** | | |
+| | **TOTAL** | **350** | **950** | | |
 
 Entry format (every row, no exceptions):
 `name | type (official doc/book/expert/video/paper/tool/repo) | essence 1–2 lines | grade a/b/c | URL`
