@@ -1,19 +1,40 @@
-# Facebook Creator Analysis — Status 2026-12-14
+# Creator Analysis — Identified 2026-12-14
 
-Source link: https://www.facebook.com/share/r/18pHFEZKGv/
+## Creator 1: AbdUlrh Man (@abdullrhmaaan)
+- Facebook: https://facebook.com/abdullrhmaaan — professional, 357,469 followers, Dubai, UAE.
+- Reel analyzed: https://www.facebook.com/reel/1951891879499930/ (2026-12-11, 8,945 likes, 343 comments).
+- YouTube: user said he has a channel. Searched site:youtube.com abdullrhmaaan / "AbdUlrh Man" / Arabic Nano Banana queries — **not found in public search index**. Need channel name/link from user. Videos analyzed: **1** in detail. Do not claim more.
 
-## Honest access limit
-- Facebook connector (`facebook-cli link-sharing decode-url`) returned: not connected / reconnect required.
-- Share token is not searchable on public web; creator identity could not be verified.
-- Videos analyzed: **0** — not because of effort, because access is blocked without connected Facebook account or direct profile/name.
+### Reel observed (Nano Banana 3 demo, <1 min)
+1. Hook: newspaper with banana + chicken in frame 0.
+2. Selective edit: delete toy car/notebook; replace corgi with chicken in red scarf — one element changes, scene stays.
+3. Repair torn sofa in place. 4. Giant-hand miniature city; recolor neon sign.
+5. Layer isolation: ice cubes → cotton. 6. Extract street elements as stickers to laptop.
+7. Custom fonts: storefront sign English ↔ Arabic. 8. Payoff: chicken retrieves booklet from vending machine.
+Comments: praise, course requests, file-link asks, AI-consistency limits noted.
 
-## What is needed to complete
-1. Connect Facebook account, OR
-2. Creator name / direct profile URL / direct reel URLs.
-Then: analyze all accessible videos — prompt structure shown on screen, hook timing, visual signature, before/after method, iteration — and update `skills/ad-prompt-engineering` creator-method section with attributed formulas.
+### Method extracted
+- **Edit-one-thing prompting (observed):** tiny prompt scope = clean results, low consistency burden.
+- **Mascot continuity (observed):** same chicken = distinctive asset; fixed subject, infinite contexts (Absolut formula).
+- **Before/after in one cut (observed):** transformation shown, not described.
+- **Impossible-scene hook (observed):** giant hand/miniature city stops scroll.
+- **Localization swap (observed):** Arabic↔English sign — Egypt/Gulf variant system.
+- Inference (c): prompt ≈ [keep scene identical] + [change only X to Y] + [match lighting/perspective]; iterate per element, never regenerate whole scene. Labelled inference until actual prompts/channel seen.
 
-## Interim
-Core prompt formulas in this repo are synthesized from practitioner consensus + platform guidance and labelled as such. Nothing is falsely attributed to this creator.
+## Creator 2: Champ McCorkle
+- Reel: https://www.facebook.com/reel/1083290131422009/ (2026-11-12).
+- Playbook: https://www.champmack.ai/playbook — 6 stages/21 steps Claude skills system. No public GitHub repo found under his name (search 2026-12-14); assets are site files, not open repo. No invented repo link.
+- YouTube: site:youtube.com search — **no channel found**. Analyzed: **1 reel + full playbook page**.
 
-## Second creator link (2026-12-14)
-https://www.facebook.com/share/r/1DjCGspFGG/ — same blocker: Facebook connector not connected, decode failed, identity/repo unknown, videos analyzed 0. Do not attribute method/repo until connected or name/direct links supplied. If his repo is public, link it with license attribution once identified; never copy code violating license.
+### Reel method (observed)
+"/lead-finder yourwebsite.com" in Claude: Scraper → Profile Builder (pain/dream/objection) → Email Finder → Sender quoting prospect's exact words. Claims 3,265 hours / 4,800+ leads — **unverified**; comments skeptical, ToS scraping warning. CTA: comment "customer" = comment-gate lead magnet.
+
+### Playbook method (observed)
+Research market → company brain (facts file kills made-up claims + voice files) → one job = one small skill, do out loud once then save → run (SEO; ads: study competitor ads, write yours, AI audits, human presses budget buttons) → close loop (overnight filing, skill improvement proposals, monthly kill/double) → team shared skills.
+LinkedIn claim: AI SEO machine coaching took client 14→114 leads/60 days — **reported, not verified**.
+
+### Transfer to skills
+lead-research/outreach: pain/dream/objection fields, quote exact words, human approves send, ToS caution. ads-seo/paid-media: competitor study first, human presses buttons. PIPELINE: facts+voice files stage 0, monthly kill/double.
+
+## Honest limits
+AbdUlrh Man YouTube not located; 1 video. Champ no YouTube/repo located; 1 reel + playbook. Send channel links → full video/transcript analysis.
