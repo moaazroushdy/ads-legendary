@@ -1,16 +1,262 @@
 # PIPELINE — صناعة أفضل إعلان في العالم (End-to-End Workflow)
-| Stage | Skill routing | Output | Gate |
+
+> One system, twelve stages, no stage skipped. Research → psychology → offer →
+> creative → media → SEO → closing, in that order, Egypt/dialect aware, with an
+> ethics/QC gate before any money is spent.
+>
+> **Golden rule:** no creative before offer + positioning; no spend before
+> QC 7/7 + pre-written kill/scale thresholds; no claim without proof on file.
+
+## How to use this pipeline
+
+- Work top to bottom. A stage is done only when its **exit gate** passes —
+  not when its output merely exists.
+- Every stage writes one named artifact. Keep artifacts in one campaign folder
+  so the next stage (and the next person) can audit inputs, not just outputs.
+- Time boxes are for one campaign cycle with inputs ready. If a stage blows
+  its box, the usual cause is a missing input from the stage before — go back,
+  don't push forward.
+- Skills live in `skills/<name>/SKILL.md`. Load the routed skill(s) at the
+  start of the stage; don't improvise the stage from memory.
+- Label every number as **measured**, **assumption**, or **target** until it
+  is measured. Assumptions are allowed; unlabelled assumptions are not.
+
+## Stage map
+
+| Stage | Name | Primary skill(s) | Time box |
 |---|---|---|---|
-| 0 Brief | marketing-plan | one-page brief: audience moment, promise, proof, offer | offer written |
-| 1 Research | social-listening + lead-research | phrase bank, triggers, ICP | verbatim evidence |
-| 2 Competitor analysis | competitor-ad-analysis | teardown table, gap angles | longevity+links |
-| 3 Psychology & offer | customer-psychology-desire + offer-architecture + sales-closing-legends | desire step, value equation, objection map | levers true |
-| 4 Angle & hook | hook-and-copywriting | 6 angles × 3 hooks | 1s comprehension |
-| 5 Prompt | ad-prompt-engineering | image/video/copy prompts | negatives+safe space |
-| 6 Production | ad-directing-production + visual-direction + shortform-clipping | creative set 9:16/4:5/1:1 | muted+168px |
-| 7 QC | ad-qc-gates | 7/7 pass | no fake proof |
-| 8 SEO & landing | ads-seo + cro-ab-testing | intent clusters, H1 match, tracking | message match |
-| 9 Publish | publishing-distribution + paid-media-ops | test matrix live, thresholds | tracking verified |
-| 10 Measure | paid-media-ops + campaign-analysis | thumbstop→hold→CTR→CVR→CAC→payback | cash triangulated |
-| 11 Iterate | cro-ab-testing + outreach-gtm | winner scale, objection ads, follow-up | learning logged |
-Loop weekly: teardown → hypothesis → test → scale/kill → prompt+result asset log. Stronger than source repos by integration: research+psychology+offer+creative+media+SEO+sales closing in one system, Egypt/dialect aware, ethics/QC gates.
+| 0 | Brief | marketing-plan | 1–2 h |
+| 1 | Research | social-listening + lead-research | 0.5–2 d |
+| 2 | Competitor analysis | competitor-ad-analysis | 0.5–1 d |
+| 3 | Psychology & offer | customer-psychology-desire + offer-architecture + sales-closing-legends | 0.5–1 d |
+| 4 | Angle & hook | hook-and-copywriting | 2–4 h |
+| 5 | Prompt | ad-prompt-engineering | 1–3 h |
+| 6 | Production | ad-directing-production + visual-direction + shortform-clipping | 0.5–3 d |
+| 7 | QC | ad-qc-gates | 1–2 h |
+| 8 | SEO & landing | ads-seo + cro-ab-testing | 0.5–1 d |
+| 9 | Publish | publishing-distribution + paid-media-ops | 2–4 h |
+| 10 | Measure | paid-media-ops + campaign-analysis | daily, 30 min |
+| 11 | Iterate | cro-ab-testing + outreach-gtm | weekly, 0.5 d |
+
+---
+
+## Stage 0 — Brief
+
+- **Input:** business facts (product, price, margin if known, geography,
+  capacity), the one commercial goal, deadline, budget ceiling, hard
+  constraints (compliance, claims we may/may not make, channels off-limits).
+- **Skill routing:** `marketing-plan` (template:
+  `templates/marketing-plan-template.md`).
+- **Output:** one-page brief — audience moment, promise, proof available,
+  offer sketch, single success metric, owner + approver.
+- **Exit gate:** the offer can be written in one sentence a stranger
+  understands; goal is a number with a date; approver named. If the promise
+  needs a claim we cannot prove, rewrite the promise now, not at QC.
+- **Time box:** 1–2 h. Longer means the goal or the offer is not decided —
+  escalate, don't draft around it.
+
+## Stage 1 — Research
+
+- **Input:** signed brief; where the audience actually talks (groups,
+  comments, reviews, search queries, sales calls, WhatsApp threads with
+  consent).
+- **Skill routing:** `social-listening` (voice of customer) +
+  `lead-research` (who/where the buyers are, reachable channels).
+- **Output:** phrase bank (verbatim lines, dialect preserved), trigger list
+  (moments that make people buy), ICP card (segment, circumstance, JTBD
+  sentence, awareness level), source links for every claim about the market.
+- **Exit gate:** every key insight traces to a verbatim quote or a counted
+  source — no "people probably feel…" without evidence. At least one trigger
+  moment is specific enough to stage in frame 0 of an ad.
+- **Time box:** 0.5–2 d depending on market familiarity. Stop when new
+  sources stop adding new phrases (saturation), not at a fixed count.
+
+## Stage 2 — Competitor analysis
+
+- **Input:** phrase bank + ICP; competitor list (direct, indirect, and the
+  "do nothing" alternative).
+- **Skill routing:** `competitor-ad-analysis`.
+- **Output:** teardown table per competitor — angle, hook, proof, offer,
+  price anchor, landing, longevity (how long the ad has run), links/screenshots;
+  gap angles nobody is using; angles that are saturated and must be avoided.
+- **Exit gate:** every teardown row has a link or capture and a longevity
+  signal; at least two credible gap angles identified; no angle copied
+  verbatim from a competitor.
+- **Time box:** 0.5–1 d. Longevity beats opinion: an ad running for months is
+  evidence; a beautiful ad from yesterday is a hypothesis.
+
+## Stage 3 — Psychology & offer
+
+- **Input:** ICP + phrase bank + teardown gaps; product truth (what it does,
+  what it does not do, real capacity, real margins).
+- **Skill routing:** `customer-psychology-desire` (desire ladder, deep
+  drive) + `offer-architecture` (value equation, entry/core/premium) +
+  `sales-closing-legends` (objection map, closing principles).
+- **Output:** desire-ladder step we sell at; value-equation worksheet
+  (dream outcome × perceived likelihood ÷ time delay × effort); tiered offer
+  (entry / core / premium) with bonuses mapped to named objections, guarantee
+  we can actually honour, honest scarcity only (real capacity/deadline);
+  objection map with a truthful answer for each.
+- **Exit gate:** every lever in the offer is true and deliverable today;
+  guarantee terms written plainly; scarcity is real or removed; positioning
+  fits one sentence: "For [audience], [brand] is the [category] that
+  [one difference], unlike [leader]."
+- **Time box:** 0.5–1 d. This is the highest-leverage stage — a weak offer
+  cannot be rescued by creative.
+
+## Stage 4 — Angle & hook
+
+- **Input:** positioning, offer, objection map, phrase bank, gap angles.
+- **Skill routing:** `hook-and-copywriting`.
+- **Output:** 6 angles (e.g. enemy, identity, proof, mechanism, story,
+  curiosity) × 3 hooks each = 18 hooks, each with the visual first frame it
+  implies and the proof it will show; shortlist of hooks to produce.
+- **Exit gate:** each shortlisted hook passes the 1-second test — a cold
+  viewer gets the tension/promise in ≤1 s, muted; no hook promises what the
+  offer/proof cannot deliver; hooks use the audience's own words where possible.
+- **Time box:** 2–4 h. Quantity first, then cut ruthlessly against the gate.
+
+## Stage 5 — Prompt
+
+- **Input:** shortlisted angle/hook pairs; brand assets (logo, product shots,
+  colours, fonts); format list (9:16 / 4:5 / 1:1, durations).
+- **Skill routing:** `ad-prompt-engineering`.
+- **Output:** production-ready prompts for image/video/copy — subject, action,
+  setting, lighting, composition, safe space for captions/CTA, negative
+  prompts, seed/variation plan, and the exact on-screen text per frame.
+- **Exit gate:** every prompt carries negatives + caption safe space; text to
+  be rendered is spelled out verbatim (no AI-invented copy in the image);
+  dialect/Arabic text handled as words, checked for ligature breaks.
+- **Time box:** 1–3 h. A prompt that needs luck is not finished — lock the
+  variables that matter, vary one at a time.
+
+## Stage 6 — Production
+
+- **Input:** locked prompts, hooks, brand assets, proof assets (real,
+  consented), voice/casting decision.
+- **Skill routing:** `ad-directing-production` (shoot/generate + edit) +
+  `visual-direction` (look, hierarchy, brand consistency) +
+  `shortform-clipping` (cutdowns, captions, hooks-first edits).
+- **Output:** creative set per angle in 9:16 / 4:5 / 1:1, captioned, muted-
+  first, frame 0 = the hook moment (no logo intro), CTA end-card, source
+  files + export log.
+- **Exit gate:** each creative reads muted, at 168 px thumbnail size, and in
+  the first 2 seconds; captions ≤6 words per line and error-free; proof shown
+  is real and consented; nothing in frame contradicts the offer terms.
+- **Time box:** 0.5–3 d depending on shoot vs generated vs UGC. UGC speed is
+  a feature — don't polish the authenticity out of it.
+
+## Stage 7 — QC
+
+- **Input:** full creative set, offer terms, claim/proof file, landing URL.
+- **Skill routing:** `ad-qc-gates`.
+- **Output:** scored QC sheet per creative (7/7 required), fix list for
+  failures, compliance check (platform policy + category rules, e.g.
+  supplement/health claim limits and required disclaimers).
+- **Exit gate:** 7/7 pass on every creative that will spend; no fake proof,
+  no invented numbers, no before/after or cure claims where prohibited;
+  disclaimer present where required. A fail sends the creative back to
+  Stage 5/6 — never "launch and see".
+- **Time box:** 1–2 h. QC is cheap; a banned account or a refund wave is not.
+
+## Stage 8 — SEO & landing
+
+- **Input:** offer + angles; keyword demand data; landing page or
+  WhatsApp/lead destination.
+- **Skill routing:** `ads-seo` (intent clusters, ad groups) +
+  `cro-ab-testing` (landing structure, message match, test design).
+- **Output:** keyword clusters by intent (problem / category / product+price /
+  brand), ad-group map, landing page whose H1 matches the ad promise word
+  for word in meaning, FAQ from the objection map, tracking verified
+  (pixel/events/UTM, test conversion fired and seen).
+- **Exit gate:** message match ad → landing → offer with no bait-switch;
+  tracking test conversion recorded end-to-end; page loads fast on a mid-range
+  phone on mobile data.
+- **Time box:** 0.5–1 d. Search captures demand the ads create — skipping this
+  stage donates that demand to competitors.
+
+## Stage 9 — Publish
+
+- **Input:** QC-passed creatives, landing + tracking, budget, test matrix.
+- **Skill routing:** `publishing-distribution` (channel plan, scheduling,
+  organic + paid sequencing) + `paid-media-ops` (campaign structure, budgets,
+  audiences).
+- **Output:** live test matrix (angle × hook × audience cells), daily budget
+  per cell, pre-written kill/scale thresholds (spend cap, minimum sample,
+  target CAC/CVR range labelled assumption until measured), launch checklist
+  signed.
+- **Exit gate:** tracking verified on the live ads (not just in preview);
+  thresholds written before spend starts; one variable differs per cell so
+  results are interpretable; naming convention applied.
+- **Time box:** 2–4 h to launch. The test then runs to its pre-set sample —
+  no peeking-and-killing before the minimum sample unless a hard stop
+  (compliance, broken link, wrong price) fires.
+
+## Stage 10 — Measure
+
+- **Input:** live campaign data; sales/CRM/WhatsApp outcomes; spend ledger.
+- **Skill routing:** `paid-media-ops` (in-flight optimisation) +
+  `campaign-analysis` (funnel diagnosis).
+- **Output:** daily funnel read — thumbstop → hold → CTR → CVR → CAC →
+  payback — per cell, with the bottleneck named (creative? landing? offer?
+  audience?) and cash triangulated against actual orders/revenue, not
+  platform-reported conversions alone.
+- **Exit gate (per review):** every cell is classified scale / hold / kill
+  against the Stage 9 thresholds; discrepancies between platform numbers and
+  cash are explained or flagged, never averaged away.
+- **Time box:** 30 min daily during a test; one deeper read at test end.
+
+## Stage 11 — Iterate
+
+- **Input:** measured funnel, objection log from real replies/calls, winner
+  and loser creatives.
+- **Skill routing:** `cro-ab-testing` (next test design) + `outreach-gtm`
+  (follow-up, partnerships, next segment/channel).
+- **Output:** winner scaled in controlled steps; objection ads answering the
+  top real objections; follow-up sequence updated (WhatsApp/email day
+  0/1/3/7); learning log entry — hypothesis, result, decision, next test;
+  prompt + result pairs archived as reusable assets.
+- **Exit gate:** learning logged in writing (not just in someone's head);
+  exactly one next hypothesis queued; scaled budget still inside payback
+  limits measured in Stage 10.
+- **Time box:** 0.5 d weekly. Iteration is where compounding happens — protect
+  this slot.
+
+---
+
+## The weekly loop
+
+```
+teardown (Stage 2) → hypothesis (Stage 4) → test (Stages 6–10)
+        ↑                                          ↓
+learning log (Stage 11) ← scale / kill ← measured result
+```
+
+- One loop per week minimum while a campaign is live.
+- Winners become the new control; losers become objection/FAQ material.
+- Archive every prompt with its result: prompt + spend + funnel numbers.
+  That archive is the asset that makes the next campaign faster.
+
+## Non-negotiables (all stages)
+
+1. **Truth gate:** no fake proof, invented numbers, fake scarcity, or claims
+   the product cannot support. Soft/illustrative claims are labelled as such.
+2. **Order gate:** offer + positioning before creative; QC + thresholds
+   before spend; tracking verified before launch.
+3. **Dialect gate:** audience language verbatim where possible; Arabic text
+   split by words only, never characters; captions checked by a native reader.
+4. **Cash gate:** platform metrics guide, cash decides. CAC and payback are
+   computed from real orders.
+5. **Learning gate:** a test without a written learning did not happen.
+
+## Why this beats the source repos
+
+Integration: research + psychology + offer + creative + media + SEO + sales
+closing in one system instead of disconnected tactics, Egypt/dialect aware,
+with ethics/QC gates built in rather than bolted on. See `SOURCES.md` for
+what was adapted from where, and `examples/` for a full worked plan.
+
+## Wiring update 2026-12-14
+- Production stage: load skills/ai-video-ad-directing (camera/continuity/voice emotion/editing rhythm) + ad-prompt-engineering surgical-edit formula.
+- Every stage exit: PDCA.md Check gate; weekly Act review with quality-monitoring dashboard + experiment log.
+- Research stage sources: research/experts-top20-videos.md, ai-video-top10.md, best-ads-top10-analysis.md, books-*-top10.md.
