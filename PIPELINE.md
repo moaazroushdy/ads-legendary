@@ -279,3 +279,11 @@ what was adapted from where, and `examples/` for a full worked plan.
   retention dip >5 pts in 1 s = fix that second next iteration.
 - Research: research/books-visual-engagement-top10.md (10 books, essence
   format), research/ESSENCE-INDEX.md (no name-only entries rule).
+
+## Expansion 5 — Ahmed Ibrahim channel (13/13) + Trend launch (2026-12-14)
+- Stage 4: hook button declared, ethical only (curiosity/laughter) — `brain-first-content-kitchen`.
+- Stage 5/6: centre-by-cm, colour harmony, frame-QC zero dead frames, standalone cold-viewer title.
+- Stage 3: format+fingerprint + character 3-circles test — `character-and-format-fingerprint`.
+- Stage 0/11: signal-vs-noise audit of hooks and inputs — `signal-vs-noise-attention`.
+- Research: `research/ahmed-ibrahim-channel-analysis.md` (claims audited; goldfish myth flagged).
+- Launch: `MARKETING.md` + `TREND-PLAN.md` (legitimate trend plan, scenario estimates labelled).
