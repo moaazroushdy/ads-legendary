@@ -63,3 +63,35 @@ justified by verbatim comment language, none copying rival creative.
 - **Steal-first ranked list:** teardown output ends with a ranked "adopt first" list (format/copy/CTA/landing element × evidence of longevity × fit), not a data dump.
 - **Scraper → writer → creative loop:** Meta Ad Library / Google Ads Transparency (official, grade a) → patterns → draft variants in brand voice → human approves budget moves; account connection never auto-spends.
 - Cross-channel winner recycling: winning ad angle becomes post → email → blog (his /ultramarketing assembly line), each re-measured per channel.
+
+## Hourly evolve 2026-12-14 19:11 EET — census doctrine v2
+- **Coverage truth first (a/b):** Meta Ad Library API does NOT return
+  Egypt commercial ads (political worldwide + UK/EU-delivered only);
+  TikTok Commercial Content Library/API is EU/EEA/UK/CH only. Egypt
+  census = web Meta Ad Library (active only, no archive) + Google Ads
+  Transparency + TikTok Creative Center Top Ads + OOH photo log.
+  Anyone selling "API competitor data for Egypt" is selling scraping —
+  price/ToS/legality check mandatory, label it.
+- **Variant clustering before counting:** 40 variants of one angle = 1
+  bet, not 40. Cluster by hook×offer×format; longevity of the CLUSTER
+  (first-seen → still active, variant refresh cadence) is the signal.
+  min_duration 60–90d = inference filter, never profit proof.
+- **Demand-side pairing (mandatory):** what rivals RUN × what market
+  ASKS (comments, search questions, reviews, unanswered objections).
+  Gap = asked-but-unanswered, in customer words. Teardown without the
+  demand side is a catalog, not intelligence.
+- **ESOV lens (Binet & Field, b):** estimate rival SOV share of category
+  voice vs their market share; positive ESOV = growth pressure on you
+  even if their creative is weak; creative fame multiplies ESOV
+  efficiency (~4x IPA) — score both, report as estimate with method.
+- **Asset ledger audit:** per rival list claimed assets, test fame ×
+  uniqueness (≥50/50 Romaniuk); only ~15% of tested assets are Gold
+  (Ipsos-JKR). Rented celebrity (Egypt telecom pattern) = fame without
+  uniqueness — attackable gap: owned character + sonic cue.
+- **Enemy-positioning guardrail:** WendyQuest (playable rival-as-villain,
+  4.5M tracked views) vs B.Laban-vs-Al-Abd backlash (ad removed):
+  punch at a category practice/giant with humour + own proof; never
+  mock a loved local incumbent's identity; legal check comparative
+  claims per market before launch.
+- Output contract unchanged: ranked steal-first list + 6 gap angles +
+  test plan (angle × hook × proof × kill metric), human approves spend.
