@@ -89,3 +89,37 @@ description: Direct AI video ads (UGC + cinematic) — prompting, camera languag
   colon, no quotes (Veo official). https://cloud.google.com/gemini-enterprise-agent-platform/models/video/best-practice
 - Sora API is deprecated/shutting down (reported) — treat Sora prompt dialect
   as legacy; port structures to Veo/Kling/Runway. https://platform.openai.com/docs/guides/video-generation
+
+## 10. Directing system upgrades (2026-12-14 23:11, 20-ad measurement + official docs)
+- **AI owns world/volume, humans own identity/voice.** Winners: Telekom full-AI
+  world + human edit/sound/grade; Sky real dancers + AI world/previs; Very AI
+  versioning inside locked CGI ("AI for volume, not identity"); inDrive Egypt
+  live voice + AI puppet/fanous world; BYD Egypt render-locked product.
+- **Previs is where directing happens:** test camera moves/timing/lensing in AI
+  before shoot/generation (Sky/Framestore, Promise MUSE storyboards). Name an
+  AI Supervisor on hybrid jobs; Ford ran an AI review agent that re-rendered
+  drift/artefact shots before anyone saw them — automate QC, don't eyeball.
+- **Versioning matrix is the deliverable:** Telekom 8 lengths x 3 ratios = 24
+  assets from one world; Fresh Step 3x15s one proof each; ixigo 4 films one
+  feature each. Plan lengths/ratios before generation, not as cutdowns after.
+- **Disclosure is a directing choice:** Telekom/Fresh Step declare AI openly;
+  Intermarche/Morrisons sell no-GenAI craft. Either position works; vague
+  middle fails. YouTube: realistic AI must be disclosed (official help).
+- **Continuity toolkit by model:** Veo Ingredients + Scene Extension; Runway
+  last-frame chaining + timestamp beats; Luma frame0/frame1 + Modify tiers
+  (preserve performance, restyle world); Kling Motion Brush + Static Brush
+  against drift; Firefly structured shot controls beside prompt.
+- **Sound-first Egypt rule:** anthem/song films (Orange 334.4M, Banque Misr
+  268M, Vodafone 169.9M reported views, paid+organic) prove voice/dialect/
+  lip-sync is the gate, picture second. Lock dialect VO before picture;
+  dubbing without lip resync (ElevenLabs) needs a lip-sync pass (LatentSync/
+  HeyGen Precision) when the speaking face is visible.
+- **Prop-lock > face-lock** when budget is thin (SAFE Egypt tomato across
+  formats); **rewind-replay** (Allianz Egypt) and **self-vs-AI-self**
+  (ixigo) are native AI structures: same locked scene, one variable changed.
+- **Frame-0 poster test:** if the beat doesn't read as a static poster
+  (SAIB one-numeral OOH), motion won't save it.
+- **QC by dimensions (VBench):** subject consistency, background consistency,
+  temporal flicker, motion smoothness, dynamic degree, prompt consistency —
+  scored separately per clip; credit budget per shot (Runway reported
+  12 credits/s Gen-4.5; BYD Egypt 47 takes/50s practitioner-reported).
