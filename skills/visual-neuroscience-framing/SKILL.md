@@ -1,0 +1,127 @@
+# Visual Neuroscience & Framing — علم الصورة والكادر بالسنتيمتر
+
+## When to use
+Frame 0, thumbnails, 9:16 ads/shorts, AI image/video prompts, edit pacing,
+camera-angle transitions. Load at Stage 5 (prompt) + 6 (production),
+verify at Stage 7 QC with the measurable gates below.
+Evidence: (a) measured/standard · (b) craft consensus · (c) heuristic, test.
+Centimetre note: phone screens vary, so specs are given in px on a
+1080×1920 master + % — convert: on a 6.1" phone (≈7.1 cm wide) 108 px ≈
+0.71 cm; subject centre tolerance ±30 px ≈ ±2 mm on screen. Precision is
+in the master file, not the viewer's hand.
+
+## 1. The 1080×1920 master grid (9:16)
+- Canvas 1080×1920. Centre x=540, y=960.
+- Rule-of-thirds lines: x=360 / 720; y=640 / 1280. Power points:
+  (360,640) (720,640) (360,1280) (720,1280).
+- Golden-ratio lines (φ): x=413 / 667; y=734 / 1186. Use thirds for speed,
+  φ when the subject must feel calm/premium (c).
+- Platform UI danger zones (a, verify per platform): top 0–220 px
+  (title/search), bottom 1500–1920 px (caption/CTA/music), right rail
+  x=900–1080, y=900–1500 (like/comment/share buttons).
+- **Safe stage:** x=60–900, y=240–1480. Nothing critical outside it.
+- **Hook text zone:** y=260–520, x=80–860, ≤4 words, cap-height ≥90 px.
+- **Face zone:** eyes on y=640 line (±40 px), face width 35–55% of frame
+  (378–594 px) for direct-response; 25–35% for cinematic (b/c).
+- **Product hero zone:** centre (540, 900–1100), product height 30–45%
+  of frame (576–864 px), one product, one shadow direction.
+- **Caption zone:** y=1240–1420, ≤6 words/line, font ≥54 px, stroke or
+  pill background, never over the face/product focal point.
+- **CTA end-card:** centre (540,960), button/text width ≤700 px.
+
+## 2. Centring rules (بالسنتيمتر)
+- Dead-centre (540,960) = confrontation/icon: use for verdict, product
+  hero, symmetrical power. Tolerance ±30 px x, ±50 px y (b).
+- Off-centre power point = story/tension: subject eye or product edge on
+  (360,640) or (720,640); negative space on the opposite side carries
+  text or the incoming threat/benefit.
+- Lead room: subject looking/moving right → place at x≈400, leave
+  ≥55% of width ahead of the gaze/motion; reverse for left (b).
+- Headroom: top of head 120–260 px from top edge in talking shots;
+  cropping into hairline is allowed only in intentional close-up.
+- Two subjects (contest A vs B): centres x=300 and x=780, eyes both on
+  y=640, equal size ±5% unless hierarchy is the message; divider/counter
+  at x=540. Equal size = 50/50 prediction = comment fuel.
+- Horizon: never at y=960 by accident; y=640 (sky/hope) or y=1280
+  (ground/weight) (b).
+
+## 3. Colour harmony & contrast
+- One dominant (60%), one support (30%), one accent (10%) by area (b).
+- Accent = the only saturated colour; everything else muted. Eye goes to
+  saturation + luminance contrast first (a/b).
+- Complementary accent (opposite hue) for stop-power; analogous palette
+  for calm/luxury; triadic only with one clearly dominant (b).
+- Colour is relative (Albers): judge every colour on its actual ground,
+  never from a swatch. Same red reads different on black vs white.
+- Text contrast (a, WCAG): normal text ≥4.5:1, large text ≥3:1; hook
+  text target ≥7:1. Measure, don't eyeball; 4.49 fails 4.5.
+- Figure/ground: subject luminance differs from background by ≥30%
+  (grayscale test must still read). Blur/darken background 20–40% or add
+  rim light when it doesn't.
+- Skin/brand colour memory: keep brand accent identical across campaign
+  (distinctive asset); change scene, never the anchor colour (b).
+- Colour psychology is context, not law (c): red=urgency/appetite in
+  food, danger in finance. Test in-category, label assumption.
+
+## 4. Space & negative space
+- Negative space is a shape: ≥35% of frame empty of detail in hero shots
+  makes the subject monumental; clutter = cheap (b/c).
+- Gestalt grouping (a): proximity (near=related), similarity (same look=
+  same role), common region (box=group), common fate (move together=
+  one object), closure (brain completes gaps — use for logo teases).
+- Space inside a group < space between groups, ratio ≥1:2 (b).
+- One focal point per frame. Second element ≤50% visual weight of first
+  (size × contrast × saturation). Squint test: one thing survives.
+- Depth layers: foreground (blurred edge), subject, background — 3 layers
+  minimum for premium feel; flat = screenshot (b).
+
+## 5. Speed, pacing, cut rhythm
+- Frame 0 already moving or mid-action; static opening = swipe (b).
+- Short-form state change every 2–5 s: cut, zoom punch (110–125%),
+  counter tick, angle change, text swap (b).
+- Cut rate guide (c, test by retention graph): hook 0–3 s = 2–4 shots;
+  body 1 shot / 1.5–3 s; payoff hold 1.5–2.5 s so it registers;
+  final frame holds ≥0.7 s for loop recognition.
+- Speed ramps: slow (0.5×) only on the money moment; fast (1.5–2×) on
+  travel/setup. Constant speed = wallpaper.
+- Motion direction continuity: movement left→right reads as progress in
+  LTR feeds; keep screen direction consistent across cuts (180° rule).
+- Audio-visual sync: cut on beat/action peak; silence 0.3–0.5 s before
+  payoff raises prediction error (c).
+
+## 6. Camera angle grammar & transitions
+- Eye-level = neutral/trust. Low angle (camera below eye line, tilt up
+  10–25°) = power. High angle (down 15–30°) = vulnerability/small.
+  Dutch tilt 5–15° = instability — one beat only (b).
+- Angle change between cuts of same subject ≥30° or change shot size,
+  else jump-cut look (30° rule) — unless jump cut is the style.
+- Shot-size ladder: wide (context) → medium (action) → close (emotion/
+  proof). Punch in on the claim, pull out on the consequence.
+- Transitions with meaning: match cut = "same thing, transformed";
+  whip pan = energy/time skip; zoom punch = "look closer, proof";
+  hard cut = contrast/verdict. Decorative transitions = delete.
+- Eyeline match: subject looks off-frame → next shot shows what they see,
+  same screen side. Break only to disorient on purpose.
+- AI prompt spec: always state angle + shot size + subject position %
+  + gaze direction + negative-space side + light direction. Example:
+  "low angle 15°, medium close-up, subject centre-left x=35%, eyes on
+  upper-third line, gaze right into 55% negative space, key light
+  camera-left, accent red only on product, background dark muted".
+
+## 7. Eye-tracking reality (a/b)
+- Faces and eyes win first fixation; gaze direction drags viewer gaze.
+- Text is read after image; hook text must not fight the face.
+- Brightest + most saturated + moving element = first look. Make sure
+  that element IS the message, or remove its advantage.
+- Reading order in 9:16: face → hook text → product/counter → caption.
+  Design that path; don't let UI zones steal a step.
+
+## QC gates (Stage 7, measurable)
+- [ ] Frame 0 test: muted, 168 px wide, 1 s — contest/promise readable
+- [ ] Centring check: subject centre within ±30 px of declared grid point
+- [ ] Safe zones: nothing critical in top 220 / bottom 420 / right rail
+- [ ] Contrast check: hook text ≥7:1 target (≥4.5:1 floor), grayscale pass
+- [ ] One focal point squint test; negative space ≥35% in hero frame
+- [ ] Pacing check: state change every 2–5 s logged with timestamps
+- [ ] Angle log: every cut has angle/size/direction reason; 180° respected
+- [ ] Colour: 60/30/10 areas, one saturated accent, brand anchor exact
