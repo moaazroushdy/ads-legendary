@@ -410,3 +410,22 @@ any gate below is an internal target vs your own format median.
   asset-lock wins, realistic AI faces backlash, Egypt Arabic type 8/10
   vs global 0/10, AI declared 6/20).
 - Next in rotation: ai-video-directing (18/100) / tiktok-algorithm (18/100).
+
+## Hourly evolve wiring 2026-12-14 23:11 EET (AI video directing)
+- Stage 6: AI owns world/volume, humans own identity/voice; previs camera/
+  timing/lensing before generation; continuity toolkit per model (Veo
+  Ingredients/Scene Extension, Runway last-frame+timestamps, Luma
+  frame0/frame1+Modify, Kling Motion/Static Brush); versioning matrix
+  (lengths x ratios) planned pre-generation; dialect VO locked before
+  picture, dubbing paired with lip-sync pass.
+- Stage 7: Gate 16 directing QC — VBench dimensions scored per clip
+  (subject/background consistency, flicker, motion smoothness, dynamic
+  degree, prompt consistency) + disclosure position declared (open AI or
+  no-GenAI craft, never vague) + Frame-0 poster test + credit/take budget
+  per shot. Named AI Supervisor on hybrid jobs; automated drift review
+  where possible (Ford pattern).
+- Measure: research/hourly-2026-12-14-2311-20-ads.md (directing lens:
+  Egypt avg 5.0/10 vs global 6.1/10; identity lock + one beat 17/20,
+  camera/previs control + named QC only 4/20; Egypt song/anthem views
+  huge but AI-directing evidence thin — BYD/inDrive are the pattern).
+- Next in rotation: tiktok-algorithm (18/100) / character-persona (20/100).
