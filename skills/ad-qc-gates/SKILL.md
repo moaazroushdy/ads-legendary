@@ -241,3 +241,17 @@ validate organic rules.
       not controller, FTC/TikTok AI + endorsement disclosure in-content;
       weights/free-tier licence checked (InsightFace, FLUX dev traps)
 - Next in rotation: youtube-algorithm / facebook-algorithm (40/100).
+
+## Gate 38 — Model-dialect + reference-budget + plate-first (2026-12-15 22:11)
+- [ ] Prompt record names model+version+date; negatives/dialogue-quote
+      syntax verified for THIS model, not copied from another guide
+- [ ] Reference count inside stable range (start 1 hero + 1 style + 1
+      motion); every asset role re-mentioned at its beat; no burned-in
+      role labels; character slots all filled or invention accepted
+- [ ] Geometry plate verified before motion spend: pack/face/logo locked
+      in keyframe, video model only moves it; plates archived as statics
+- [ ] One detail that cannot be lost named pre-generation; CTA/price/
+      claims composited by editor, never generated text
+- [ ] Prompt optimizer (if used) has held-out eval + version log;
+      exemplar set curated before instruction rewriting
+- Next in rotation: tiktok-algorithm (57/100).
