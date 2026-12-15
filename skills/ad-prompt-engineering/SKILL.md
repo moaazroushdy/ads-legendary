@@ -147,3 +147,27 @@ Iteration: one element per generation; chain edits; never regenerate whole scene
 - **Prompt eval & orchestration:** DSPy for metric-driven optimization; Langfuse for versioning/traces; DeepEval for QA gate before publish. [a]
 - **Reference consistency tools:** IP-Adapter for style/product/character; InstantID R&D only (licence caution). [a]
 - **Media stack:** ComfyUI/InvokeAI layered or graph workflows; Real-ESRGAN for final still upscale; WhisperX for Arabic word-timed captions; rembg BiRefNet for clean cutouts. [a]
+
+## Source-bank additions (2026-12-15 22:11, ad-prompting rotation, see ../../SOURCE-BANK.md)
+- **Model dialect is dated, not universal (c, 7-vendor comparison):**
+  Veo/Sora/Runway/Kling/Luma/LTX/MiniMax guides contradict on negatives,
+  dialogue quotes and prompt shape; agree only on concrete nouns +
+  motion-only image-to-video. Every prompt record carries model+version+
+  date; a recipe ported across models is re-tested at low res first.
+- **Reference budget: more assets != more control (b/c):** Seedance-class
+  reference mode accepts up to 50 assets, stable sweet spot 1-8 subject
+  images / 5-10s subject video; start 1 product-or-character + 1 style +
+  1 motion. Re-mention @image/@video at each beat to bind role; never
+  burn role labels into the image. Skipped character slots = invention.
+- **Keyframe-plate fan-out (c workflow):** lock SKU geometry/lighting in
+  verified portrait keyframes FIRST, then fan plates to video models by
+  shot role (hook/macro/scene); archive plates as statics/covers. One
+  prompt never does geometry + motion + layout at once.
+- **Optimize exemplars before instructions (a):** APO evidence — exemplar
+  selection can eclipse instruction rewriting; reuse validated outputs
+  as exemplars, optimize both within budget. Promptbreeder/OPRO/DSPy
+  need held-out eval + change control or they overfit the dev set.
+- **20-ad lesson (22:11):** winners are asset-locked worlds (LEGO craft,
+  Budweiser restraint, Egypt star anthems) — promptability is low where
+  value is rented star/craft; AI prompt must protect the one detail that
+  cannot be lost and leave CTA/price/claims to editor compositing.
