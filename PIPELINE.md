@@ -622,3 +622,17 @@ range, never 100%, Brier-validated against real outcomes.
   Egypt/Arab 6.43 vs global 7.86 analyst-coded; Egypt wins counters,
   global wins series/search/commerce system design).
 - Next in rotation: facebook-algorithm (40/100, thinnest).
+
+## Hourly evolve wiring 2026-12-15 17:11 EET (Facebook algorithm 40->68)
+- Stage 5/6: FB hero cut 120-180s native (engagement peak reported),
+  cutdowns for TikTok/Shorts; caption relevant, <=5 hashtags, no bait;
+  originality standing (Support home) checked pre-season.
+- Stage 7: Gate 33 Facebook system QC — FB-only split + shares/
+  comments/saves per 1k views, paid labelled; save reason + Group
+  path + named private-share receiver; CTWA reply SLA <=24h (free
+  7d window reported); sentiment gate on conversation scaling.
+- Measure: research/hourly-2026-12-15-1711-20-ads.md (FB lens:
+  Egypt/Arab 5.6 vs global 7.4 analyst-coded; Egypt wins counters
+  NBE 710M+ FB reported, loses split/save/group/CTWA design).
+- Next in rotation: competitor-analysis / engagement-share-comment
+  (43/100 each, thinnest).
