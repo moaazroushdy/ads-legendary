@@ -6,7 +6,7 @@ Seeded 2026-12-14 from repo research files first, then web search.
 **No padding: only URLs that appeared verbatim in repo files or search
 results. No invented, guessed, or dead links.**
 
-## Counts (2026-12-15, hourly evolve 04:11 EET: engagement-share-comment +20)
+## Counts (2026-12-15, hourly evolve 05:11 EET: competitor-analysis +20)
 
 | # | Topic | Count | Remaining to 100 | File | Related skill |
 |---|-------|------:|-----------------:|------|---------------|
@@ -20,10 +20,10 @@ results. No invented, guessed, or dead links.**
 | 8 | YouTube algorithm | 40 | 60 | [research/source-bank/youtube-algorithm.md](research/source-bank/youtube-algorithm.md) | skills/youtube-algorithm-viral |
 | 9 | TikTok algorithm | 36 | 64 | [research/source-bank/tiktok-algorithm.md](research/source-bank/tiktok-algorithm.md) | skills/tiktok-algorithm-viral |
 | 10 | Facebook algorithm | 40 | 60 | [research/source-bank/facebook-algorithm.md](research/source-bank/facebook-algorithm.md) | skills/facebook-algorithm-viral |
-| 11 | Competitor analysis | 23 | 77 | [research/source-bank/competitor-analysis.md](research/source-bank/competitor-analysis.md) | skills/competitor-ad-analysis |
+| 11 | Competitor analysis | 43 | 57 | [research/source-bank/competitor-analysis.md](research/source-bank/competitor-analysis.md) | skills/competitor-ad-analysis |
 | 12 | PDCA / quality | 29 | 71 | [research/source-bank/pdca-quality.md](research/source-bank/pdca-quality.md) | skills/quality-monitoring |
 | 13 | Marketing plan / strategy | 39 | 61 | [research/source-bank/marketing-plan-strategy.md](research/source-bank/marketing-plan-strategy.md) | skills/marketing-plan |
-| | **TOTAL** | **448** | **852** | | |
+| | **TOTAL** | **468** | **832** | | |
 
 Entry format (every row, no exceptions):
 `name | type (official doc/book/expert/video/paper/tool/repo) | essence 1–2 lines | grade a/b/c | URL`
