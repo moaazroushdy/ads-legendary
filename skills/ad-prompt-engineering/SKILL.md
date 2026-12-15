@@ -141,3 +141,9 @@ Iteration: one element per generation; chain edits; never regenerate whole scene
   in first 5s (EBank/Housing Bank reach without engagement), AI continuity
   failure = comment backlash even when System1 emotion scores top
   (Coca-Cola trucks, Toys R Us). See QC Gate 28.
+
+## Source-bank additions (2026-12-15, see ../../SOURCE-BANK.md)
+- **Stability SDXL / OpenAI PEM / Adobe / Gemini 101 / Copilot / Meta Advantage+ / Cohere / Canva / CapCut / Pika / Suno / Amazon / X Grok / ElevenLabs:** official guidance shows structured subject→action→setting→lighting→mood formula; place compliance constraints at prompt start+end; use CoT/few-shot; prefer short action-oriented prompts. [a]
+- **Prompt eval & orchestration:** DSPy for metric-driven optimization; Langfuse for versioning/traces; DeepEval for QA gate before publish. [a]
+- **Reference consistency tools:** IP-Adapter for style/product/character; InstantID R&D only (licence caution). [a]
+- **Media stack:** ComfyUI/InvokeAI layered or graph workflows; Real-ESRGAN for final still upscale; WhisperX for Arabic word-timed captions; rembg BiRefNet for clean cutouts. [a]
