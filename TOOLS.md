@@ -573,3 +573,26 @@ sheet standard. https://github.com/omnichar/ComfyUI-Omnichar
 Workflow: SparkToro persona -> Midjourney/IP-Adapter stills -> LoRA or
 Ingredient/Element lock -> Flow/Kling/Runway shots -> ElevenLabs voice
 ID locked in character sheet -> Rive states for web/app reuse.
+
+
+## YouTube research / packaging tools (2026-12-15 16:11 EET)
+Licence lesson: tool licence != content rights. Metadata/caption
+research is not permission to re-upload; downloading violates
+YouTube ToS except via provided features.
+- yt-dlp (Unlicense, free) — competitor teardown without video:
+  --skip-download --write-subs --write-auto-subs --write-info-json;
+  needs ffmpeg to merge streams. https://github.com/yt-dlp/yt-dlp
+- youtube-transcript-api (MIT, free) — transcript by video ID incl.
+  auto-captions/translation; undocumented endpoint, cloud IPs blocked,
+  run locally + cache. https://github.com/jdepoix/youtube-transcript-api
+- video-watch (MIT, young repo) — local transcript + sound map +
+  timestamped frames for agent analysis; pin version.
+  https://github.com/AAyberkU/video-watch
+- VidHoist (GPL-3.0) — RTL-first Arabic UI, search clips by spoken
+  words; copyleft, internal use. https://github.com/sagheerys/vidhoist
+- Native first: Studio Trends (Top searches/Content gaps), Test &
+  Compare (long-form), Shorts series custom thumbnails, auto-dub
+  manual review, edited SRT captions — all free, eligibility-gated.
+Workflow: Trends gap -> title/thumbnail concepts -> publish with
+captions + series/playlist + related video -> retention key moments
+-> transcript teardown of winners (yt-dlp/transcript-api) -> next cut.
