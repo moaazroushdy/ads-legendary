@@ -309,3 +309,25 @@ Meridian/Robyn/GeoLift, OSF preregistration) + 20-ad measurement
 10. **MMM is calibrated, never standalone.** Robyn/Meridian/PyMC-Marketing
     allocate budget only after lift/geo ground-truth calibration;
     uncalibrated MMM output is a hypothesis, labelled as such.
+
+## Source-bank additions (2026-12-15 08:11, see ../../SOURCE-BANK.md)
+11. **Anti-tampering gate (Deming funnel, a).** Plot CPA/CTR/hook-rate on a
+    run/control chart; forbid budget/creative changes responding to
+    common-cause noise. Act only on special-cause signals or a
+    pre-registered PDSA with written prediction.
+12. **Poka-yoke + cost-of-quality (ASQ, a).** Blocking source checks
+    (real product reference, price, claim, safe-zone, captions, audio)
+    replace final inspection; justify by external-failure cost. Tally
+    escapes on a check sheet, Pareto the vital few monthly.
+13. **Measurement-system GR&R (ASQ, a).** Two reviewers scoring the same
+    ad differently = broken rubric, not a creative verdict. Calibrate
+    reviewers before trusting scores.
+14. **SRM + power before verdicts (Kohavi, a).** 44:56 on designed 50:50
+    invalidates the test; precompute MDE. Incrementality needs no-ad
+    holdout (Google Conversion Lift, a) — attribution/A/B alone never prove it.
+15. **Metric-integrity readout (20-ad measure 2026-12-15).** Every reported
+    figure carries platform + paid/organic + brand-vs-independent +
+    sentiment. Cross-platform sums and brand-reported totals are labelled,
+    never ranked raw (Nike 3B brand-reported; Walmart 13M views/22.4%
+    negative). Utility fit (Maggi Egypt) and 24–48h backlash scan are
+    first-class metrics, not footnotes.
