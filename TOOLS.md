@@ -692,3 +692,41 @@ Prices vendor-claimed Dec 2026 snippets, verify before buying.
 Workflow: offer stack -> landing all-in price -> COD/BNPL checkout
 -> WhatsApp confirm <=5min -> same-day recap -> price test only
 with SRM+sticky assignment+profit/visitor.
+
+## PDCA/quality/verification tools (2026-12-15 21:11 EET)
+Prices vendor-claimed/reported Nov-Dec 2026, verify before buying.
+- DV vs IAS verification: IVT/viewability/suitability, MRC-accredited
+  SIVT; no public rate card, ~$0.07/1k DV avg fee FY2025 reported.
+  Programmatic/CTV scale only — overkill Meta/TikTok native Egypt SMB.
+  https://aboutmartech.com/blog/ias-vs-doubleverify-vs-human/
+- CreativeX CQS / VidMob: machine QC score vs brand/channel rules,
+  Quality-Spend %; quote-only enterprise. Essence: encode our gates
+  machine-checkable + one score in PDCA log; 74% ROAS vendor claim (c),
+  score ≠ performance prediction (vendor admits).
+  https://hawky.ai/blog/best-creative-testing-tools
+- Zappi Amplify pretest ~$2,500-5,000/test reported, n=400; Swayable
+  RCT exposed-vs-control ~24h, quote-only. Hero film only; Egypt/
+  Arabic panel+norms UNVERIFIED both — confirm before spend.
+  https://www.swayable.com/insights/frequently-asked-questions/
+- Statsig free 2M events/mo, Pro $150/mo reported Dec 2026; sequential
+  + CUPED auto. Eppo/Datadog $450/exp/mo reported — copy stats bar,
+  don't buy solo. Export registry to repo (ownership churn).
+  https://aboutmartech.com/blog/best-ab-testing-experimentation-tools-marketing-teams/
+- axe-core MPL-2.0 free WCAG CI gate landing pages (~57% auto-found
+  vendor claim, manual Arabic order/contrast still needed);
+  Subtitle Edit/Aegisub caption CPS QC free (>20 CPS flag, English
+  norm — validate Arabic CPS with Egyptian readers; licence reports
+  conflict, verify LICENSE before redistribution).
+  https://github.com/dequelabs/axe-core
+- QCTools free GPLv3/BSD-3 video QC (freeze/black/loudness/range) +
+  ffprobe/ebur128 asserts vs spec LUFS written in brief, never assumed.
+  https://raw.githubusercontent.com/bavc/qctools/master/README.md
+- Great Expectations Apache-2.0 data tests nightly on leads/spend
+  (GX Cloud shut down reported — self-host, pin version); Evidently
+  drift Apache-2.0 (Cloud discontinued, self-host only); Uptime Kuma
+  MIT ~95k stars monitor landing/order links, alert Telegram/WhatsApp.
+  https://panoply.io/tools/great-expectations-gx/pricing/
+Workflow: spec targets -> machine QC score + axe + caption CPS +
+ffprobe/QCTools -> hero pretest (causal > norms, panel verified) ->
+uptime monitor links -> data checks before readout -> sequential+
+CUPED readout -> DV/IAS only programmatic scale -> PDCA log.
