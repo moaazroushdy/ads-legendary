@@ -67,3 +67,6 @@ there); curiosity gap ~50% only 12/20. Gap is a niche lever
 chant (Baby Shark) and answer-first ads (Dollar Shave Club) win
 without it. Before writing, declare which engine replaces the gap if
 you don't use one: superiority / novelty / repetition / identity.
+
+## Loa Vert lesson (2026-12-16)
+Retention by action: pair the spoken hook with an unresolved physical task whose completion is withheld to the payoff; contrast proof (same line, wildly different result) makes Frame 0 legible. Counters must be sourced/labelled, never causal proof.
