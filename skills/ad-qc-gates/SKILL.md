@@ -255,3 +255,27 @@ validate organic rules.
 - [ ] Prompt optimizer (if used) has held-out eval + version log;
       exemplar set curated before instruction rewriting
 - Next in rotation: tiktok-algorithm (57/100).
+
+## Gate 39 — TikTok behaviour-first + waves + search-as-media (2026-12-15 23:11)
+- [ ] Listening log: existing TikTok behaviour/hack/phrase/sound the
+      brief officialises (KFC Om Bdr pattern); invention-only brief
+      labelled risk, not presented as trend
+- [ ] Creator waves before paid hero: multiple cheap native cells,
+      Spark/Smart+ budget follows organic winners (Puy du Fou CPA
+      -79%, Eternal $2-5 CPM Spark); creative variety refreshed
+      (stale creative = CPA decay, TikTok -29% variety figure)
+- [ ] Search treated as media: intent phrase spoken+on-screen+
+      caption, search rank/intent in KPI set (Chipsy Brand Lift,
+      Gap #1 search); feed views alone never the KPI
+- [ ] Conversion surface staffed: Messaging Ads/DM/WhatsApp reply
+      rota <3 min in ad hours, welcome/FAQ prompts ready; LIVE
+      claim demonstrated live if LIVE format used (du pattern)
+- [ ] Egypt availability verified in-account for Shop/GMV Max/
+      Creative Challenge/Search Ads/Rewards, or plan uses evidenced
+      routes (Spark, Smart+ catalog, messaging, brand deals)
+- [ ] Disclosure + AI labels on; undisclosed creator content =
+      fail (DSA blind-spot audit); pre-publish moderation check +
+      appeal owner named (automation-first enforcement)
+- [ ] Figure labels: platform/agency/founder/tracker/Brand-Lift/
+      sales; scale needs decision-grade metric, not views/award
+- Next in rotation: customer-psychology / ai-video-directing (61/100).
