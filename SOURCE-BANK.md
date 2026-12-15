@@ -6,11 +6,11 @@ Seeded 2026-12-14 from repo research files first, then web search.
 **No padding: only URLs that appeared verbatim in repo files or search
 results. No invented, guessed, or dead links.**
 
-## Counts (2026-12-15, hourly evolve 21:11 EET: pdca-quality +28)
+## Counts (2026-12-15, hourly evolve 22:11 EET: ad-prompting 54->86 incl. renumbered rows)
 
 | # | Topic | Count | Remaining to 100 | File | Related skill |
 |---|-------|------:|-----------------:|------|---------------|
-| 1 | Ad prompting | 54 | 46 | [research/source-bank/ad-prompting.md](research/source-bank/ad-prompting.md) | skills/ad-prompt-engineering |
+| 1 | Ad prompting | 86 | 14 | [research/source-bank/ad-prompting.md](research/source-bank/ad-prompting.md) | skills/ad-prompt-engineering |
 | 2 | Engagement / share / comment | 69 | 31 | [research/source-bank/engagement-share-comment.md](research/source-bank/engagement-share-comment.md) | skills/engagement-share-comment-secrets |
 | 3 | Visual science / framing | 67 | 33 | [research/source-bank/visual-science-framing.md](research/source-bank/visual-science-framing.md) | skills/visual-neuroscience-framing |
 | 4 | Character / persona | 70 | 30 | [research/source-bank/character-persona.md](research/source-bank/character-persona.md) | skills/character-and-format-fingerprint |
@@ -23,7 +23,7 @@ results. No invented, guessed, or dead links.**
 | 11 | Competitor analysis | 69 | 31 | [research/source-bank/competitor-analysis.md](research/source-bank/competitor-analysis.md) | skills/competitor-ad-analysis |
 | 12 | PDCA / quality | 79 | 21 | [research/source-bank/pdca-quality.md](research/source-bank/pdca-quality.md) | skills/quality-monitoring |
 | 13 | Marketing plan / strategy | 63 | 37 | [research/source-bank/marketing-plan-strategy.md](research/source-bank/marketing-plan-strategy.md) | skills/marketing-plan |
-| | **TOTAL** | **859** | **441** | | |
+| | **TOTAL** | **891** | **409** | | |
 
 Entry format (every row, no exceptions):
 `name | type (official doc/book/expert/video/paper/tool/repo) | essence 1–2 lines | grade a/b/c | URL`
