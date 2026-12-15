@@ -182,3 +182,17 @@ validate organic rules.
       changes only on special-cause signal or pre-registered PDSA
 - [ ] Test validity: hypothesis+OEC+power/MDE+SRM check; incrementality
       claims only from no-ad holdout, never attribution
+
+## Gate 28 — Prompt provenance + continuity + cutdown-first (2026-12-15 09:11)
+- [ ] Prompt record saved: model+version, prompt, seed/settings, reference
+      assets with roles, licence per model/node — reproducible or fail
+- [ ] Continuity lock verified frame-by-frame: hero/pack/face/truck does
+      not morph between shots (Coke/Toys R Us backlash pattern)
+- [ ] 20s (and 6s) cutdown understood muted BEFORE hero film approved;
+      hero is not the feed ad (Amazon pattern)
+- [ ] Recurring asset or local usage occasion named; cold one-off hero
+      with no memory asset flagged brand-risk (Aldi/Duo vs Jaguar)
+- [ ] Product proof inside first 5s; star/mood without proof = reach
+      without engagement risk (Egypt bank pattern)
+- [ ] AI disclosure set in-platform (TikTok toggle / Google label),
+      not only caption; comment-backlash scan at 24-48h (Gate 27)
