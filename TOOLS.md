@@ -332,3 +332,36 @@ never on testimonial/claim imagery. Essence only, no code copied.
   price tests/peeking) https://www.evanmiller.org/announcing-evans-awesome-ab-tools.html
 Workflow: WTP survey -> tier/default design -> powered A/B -> margin
 check. No tool output overrides Gate 26 honesty checks.
+
+## Ad-prompting tools/repos (2026-12-15 09:11 EET)
+Already registered, not duplicated: ComfyUI (GPL-3.0), Langfuse (MIT
+except ee/), Promptfoo (MIT), Real-ESRGAN (BSD-3). New:
+- DSPy https://github.com/stanfordnlp/dspy — MIT, ~39.5k stars reported,
+  free + token cost; signatures/modules optimized against a metric
+  (BootstrapFewShot ~10 examples, MIPROv2 200+ reported); overfits a weak
+  metric — build the eval first. Alt: Langfuse experiments, DeepEval.
+- DeepEval https://github.com/confident-ai/deepeval — Apache-2.0, ~20.2k
+  stars reported, free + judge tokens; pytest-style golden cases, G-Eval/
+  DAG rubrics (hook, claims, CTA, Arabic dialect); LLM judge is
+  non-deterministic — deterministic checks stay for price/dose/name.
+- InvokeAI https://github.com/invoke-ai/InvokeAI — Apache-2.0, ~29.4k
+  reported, free local; layered canvas, regional prompting, PSD export
+  for designer revisions; model licences separate from app licence.
+- IP-Adapter https://github.com/tencent-ailab/IP-Adapter — Apache-2.0
+  reported, ~6.7k reported; image-prompt reference for product/style/
+  character, tune weight fidelity vs editability; base model + encoder +
+  FaceID licences checked separately; rights clearance still yours.
+- InstantID https://github.com/InstantID/InstantID — code Apache-2.0
+  reported BUT checkpoints research-only + InsightFace models
+  non-commercial reported: NOT commercially clean by default; paid ads
+  only with licences + explicit likeness consent. Alt: IP-Adapter FaceID
+  (check), PhotoMaker, character LoRA.
+- WhisperX https://github.com/m-bain/whisperX — BSD-2, ~26.8k reported,
+  free local; word-timed captions/diarization; verify Egyptian Arabic
+  alignment on real VO before trusting timings; pyannote terms gated.
+- rembg https://github.com/danielgatis/rembg — MIT code, ~26.2k reported,
+  free local; product/person cutouts; DEFAULT BRIA RMBG-2.0 model is not
+  MIT and reportedly needs paid commercial agreement — pin a commercially
+  cleared BiRefNet variant + licence in the production log.
+Essence only, no code copied; star counts reported, re-verify licences
+before commercial use.
