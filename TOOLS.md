@@ -746,3 +746,38 @@ CUPED readout -> DV/IAS only programmatic scale -> PDCA log.
   https://dev.to/wyun100/turn-1-product-photo-into-3-vertical-tiktok-shop-reels-ad-videos-in-parallel-with-comfyui-13gd
 Workflow: brief+facts vault -> plate lock -> model-dialect prompt ->
 low-res single-variable retries -> editor composites CTA/price/Arabic.
+
+## TikTok LIVE / hook / caption / Arabic-sentiment tools (2026-12-15 23:11 EET)
+- zerodytrash/TikTok-Live-Connector (AGPL-3.0, 2,383 stars read
+  2026-12-15): unofficial LIVE chat/gifts/viewer timeline for own
+  LIVE objection mining; reverse-engineered, NOT production-ready,
+  ToS risk, never share session credentials with signing services.
+  https://github.com/zerodytrash/TikTok-Live-Connector
+- nglmercer/TikTools-app (MIT, 29 stars): desktop LIVE moderator
+  view, points/rankings, OBS overlays; trial own LIVE only,
+  automation must never fake engagement.
+  https://github.com/nglmercer/TikTools-app
+- shixinzhang/tiktok-viral-hooks (CC BY-NC-SA badge): daily hook
+  teardowns, pattern names/structure only — NON-COMMERCIAL, do not
+  copy templates/transcripts into ads or this repo.
+  https://github.com/shixinzhang/tiktok-viral-hooks
+- 0xpratzyy/dissect (MIT, 66 stars): frame-accurate hook blueprint
+  (first-3s sheet, cuts, text boxes, beat grid) + rebuild score;
+  yt-dlp download = ToS/copyright risk, own/licensed study only.
+  https://github.com/0xpratzyy/dissect
+- tmoroney/auto-subs (MIT, ~4.6K stars reported): on-device
+  word-timed captions into Resolve/Premiere/AE + SRT; GATE: prove
+  Egyptian Arabic + RTL before ad use. https://tom-moroney.com/auto-subs/
+- CAMeL-Lab CAMeLBERT-DA sentiment (Apache-2.0 model): dialectal
+  Arabic comment sentiment; old Twitter-era data — validate on
+  Egyptian TikTok comments, aggregate only, hand-read sarcasm sample.
+  https://huggingface.co/CAMeL-Lab/bert-base-arabic-camelbert-da-sentiment/blob/main/README.md
+- Viewlify MCP / Crawlora tiktok-research / HasData tiktok-shop-mcp
+  (MIT clients, 1-star/young, paid scraping APIs reported): trend/
+  sound/Shop research; Egypt coverage unproven, US Shop only for
+  HasData — test before paying, ToS risk labelled, keys in env only.
+  https://serverdex.io/server/io-github-benjaminb10-viewlify
+  https://www.corpusiq.io/docs/hermes/skills/catalog/crawlora-skills-setup
+  https://ai.tn/mcp/com-hasdata--tiktok-shop
+Workflow: listening log -> creator waves -> Spark winners ->
+search/messaging conversion -> LIVE objection mining -> next hook.
