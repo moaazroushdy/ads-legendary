@@ -542,3 +542,12 @@ curiosity/identity/clarity/rhythm, 15pts) + complete variable map audit
 signals, engagement quality, distribution/context, luck residual) before
 scoring; revised weights in skill §6; probability always a calibrated
 range, never 100%, Brier-validated against real outcomes.
+
+## Hourly evolve wiring 2026-12-15 06:11 EET (Visual science)
+- Stage 5: frame-0 still + one motion onset on hero; saturation matched
+  to promise; brand colour always paired with shape/silhouette.
+- Stage 7: Gate 25 visual hero asset (silent unbranded 4/5 test,
+  per-shot 1 focal/1 motion/<=3 words, visual score >=8.0, APCA floors).
+- Measure: research/hourly-2026-12-15-0611-20-ads.md (visual lens;
+  Egypt/Arab 7.30 vs global 8.78, analyst-coded).
+- Next in rotation: offers-sales-closing (28/100, thinnest).
