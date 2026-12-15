@@ -155,3 +155,19 @@ validate organic rules.
       brand colour paired with shape/silhouette, never colour alone
 - [ ] Caption system: colour/size follow performance, safe-zone placed,
       APCA Lc>=75 hook / >=60 body, readable at 120px thumbnail
+
+## Gate 26 — Offer honesty + mechanics (2026-12-15 07:11)
+- [ ] Price visible in ad/landing (no 'price in DM'); compare-at/former
+      price genuine and provable (FTC a; Egypt CPA reported)
+- [ ] Anchor absolute (EGP before/after or threshold) preferred over
+      'up to X%'; if %, share of range at that discount stated
+- [ ] Promo budgeted as trial/retention with margin math — never
+      claimed as acquisition engine (Ehrenberg-Bass a)
+- [ ] Risk reversal explicit (guarantee/return/trial/trade-in) with
+      one-sentence terms and costed return rate; simple > double MBG
+- [ ] Scarcity type matches product (demand/supply/time), one type,
+      verifiable quantity/date; fake countdown = fail (meta-analysis a)
+- [ ] Installment/BNPL shows total cost (interest/fees), not only
+      '0 down / X per month'; default tier pre-selected with easy opt-out
+- [ ] Offer score >=7/10 (10-criteria rubric in hourly research) or
+      reach film labelled brand-only, not a selling ad
