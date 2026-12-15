@@ -287,3 +287,53 @@ Paid-inclusive counters — patterns, not organic proof.
 - [ ] Shorts cuts + teaser + extended cut planned (inventory, not orphan)
 - [ ] Paid cut clears EVC threshold (5s Shorts / 10s in-stream) by design
 - [ ] Judged on engaged views/completion/shares, counter labelled paid+organic
+
+
+## Source-bank additions (2026-12-15 16:11 EET, see ../../SOURCE-BANK.md)
+Evidence: `research/hourly-2026-12-15-1611-20-ads.md` (10 Egypt/Arab
+avg 6.43/10 vs 10 global 7.86/10 analyst-coded, YouTube lens).
+
+1. **Search is a separate ranker (a).** Relevance (title/tags/
+   description/content match) + engagement (watch time for that query)
+   + quality (expertise/authoritativeness/trust), personalised, no
+   paid organic placement. Egypt anthem films win star search, not
+   necessarily brand+topic search — title must carry both.
+2. **Shorts exits are plumbing, not links (a/c).** URLs in Shorts
+   descriptions/comments are non-clickable. Clickable routes:
+   related-video link (advanced features required), channel profile
+   links, mentions/hashtags. Pinned comment = signpost naming the
+   exact long-video title, never a dead URL.
+3. **Advanced features are a dependency (a).** Pinned comments,
+   related video, clickable long-form links, A/B tests and custom
+   thumbnails need phone + history/ID verification by primary owner.
+   Declare eligibility in the brief; unverified channel = tactic
+   unavailable, plan the fallback.
+4. **Series/playlist = next-video inventory (a).** Shorts series
+   (Shorts-only playlist, <=180s, seasons/episodes, custom thumbnails,
+   watch-series button) and playlists decide what plays next instead
+   of suggestions. Sequel characters (Intermarche wolf) compound;
+   orphan hero films decay.
+5. **Captions + reviewed dub widen match (a).** Captioned videos see
+   higher watch time on average (YouTube); auto-captions are
+   default-language only. Auto-dub is on by default for eligible
+   creators and skips music-only/fast/copyrighted audio — for ads
+   publish dubs manually after brand/idiom check, add translated
+   title/description (dub is audio only).
+6. **AI label/likeness governance (a/c reported).** Undisclosed
+   photorealistic AI may be auto-labelled (reported from 2026-05-27);
+   label alone does not change recommendations per YouTube.
+   Likeness detection lets faces find altered-face uploads — star/
+   icon remakes need documented consent before publish.
+7. **Counter honesty (measured pattern).** Egypt: 334.4M official-
+   upload YouTube vs 400M/48h and 1B/5d cross-platform claims;
+   Intermarche 3.6M YouTube vs 300M cross-channel claim. Never rank
+   cross-platform totals against single-upload counts.
+
+### Gate 32 — YouTube system QC (added 2026-12-15 16:11)
+- [ ] Every counter tagged source/platform/read-date/type; no merging
+- [ ] Title wins brand+topic search, not only star/song search
+- [ ] Shorts cuts + related video + playlist/series + end screen planned
+- [ ] No dead URLs in Shorts description/comment; profile link set
+- [ ] Advanced-features eligibility verified for promised tactics
+- [ ] Edited captions uploaded; auto-dub reviewed or held manual
+- [ ] AI disclosure filed; likeness consent documented for real faces
