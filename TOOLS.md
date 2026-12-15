@@ -646,3 +646,20 @@ Prices/stars from search snippets Nov-Dec 2026, verify before buying.
 Workflow: official libraries census -> Foreplay/Atria boards
 (export quarterly) -> SpyFu/AdClarity estimates labelled ->
 logo-swap + proof-file + commerce-step teardown -> 6 gap angles.
+
+## Engagement measurement tools/repos (2026-12-15 19:11 EET)
+- Buffer benchmarks free / Socialinsider free reports (paid tool) —
+  median engagement by format; vendor samples, label denominator.
+  https://buffer.com/resources/state-of-social-media-engagement-2026/
+- EDO Super Bowl ranker (free page) — engagement multiple vs median
+  ad; predictive TV outcomes, preliminary. https://www.edo.com/resources/super-bowl-lx-top-ads
+- SocialPulse (open-source, AAAI paper) — BERTopic+VADER+bot
+  detection comment sensemaking; Reddit-first, licence check.
+  https://birkelbachs.github.io/pdf/SocialPulse.pdf
+- social-mcp (MIT claimed) — read-only YT/IG engagement, outlier vs
+  median, top comments; never posts. Verify before install.
+  https://glama.ai/mcp/servers/nilaydatta1234/mcp-social-tools
+- Native first: IG sends/reach + saves, TikTok shares/saves, YT
+  comments/heart/pin — free, account-owner only.
+Workflow: share object brief -> publish -> unique-reply rota 2h ->
+per-1k split + stance sample -> UGC repost with consent -> next cut.
