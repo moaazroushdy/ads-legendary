@@ -283,3 +283,43 @@ sound 11/20 · Spark/paid 5/20 · disclosure mentioned 5/20 · search 2/20.
 - [ ] Participation job declared frame 0 (duet/vote/reply/open brief)
 - [ ] Paid partnership + AI labels on; Spark creator 18+ + authorization
 - [ ] Search phrase spoken+on-screen+caption (only 2/20 used search)
+
+## Source-bank additions (2026-12-15 10:11 EET, see ../../SOURCE-BANK.md)
+Evidence: `research/hourly-2026-12-15-1011-20-ads.md` (8 Egypt + 12 global).
+
+1. **Early additive branding, never logo slap (a).** System1/TikTok
+   (887 ads, ~92K users): brand recognition in first 2s +57% happiness,
+   -19% attention decay; sonic asset first 2s +191% awareness lift
+   reported, logo-in-context +182%, fluent character +57% — but logo
+   OVERLAY alone reduced awareness lift. Brand must act in the scene
+   (sound, character, product in use), not sit on top of it.
+2. **Text is often the first fixation (b, eye-tracking n=20).** Gen Z
+   looked at on-screen text before faces; platform-native beat
+   high-production; transparent commercial intent + originality won.
+   Frame 0 needs readable text hook + native grammar, not polish.
+3. **Search is a second feed with 7 intents (a, WARC/TikTok 2025).**
+   Inspiration/experiential/relational/learning/research/solution/
+   purchase. 86% Gen Z search TikTok weekly (US). Brief which intent
+   the video serves; a purchase-intent video needs price/proof, an
+   inspiration one needs save/share trigger.
+4. **Algorithm claims expire (a, SIGIR 2025).** Sock-puppet audit
+   findings reproduce poorly, hold short-term only. Date every
+   algorithm rule in this skill; re-test on own account analytics
+   before scaling spend on a folklore threshold (e.g. 70% completion).
+5. **Egypt SMB proof (b).** Euphoria Denims EGP 1M/month organic
+   reported; Naqla shaabi sound -> 305 UGC, installs +243% reported;
+   Trident 70M views/12K creator videos reported BUT search-lift
+   figure conflicts between secondaries (2.4% vs 2,377%) — quote
+   neither without primary case.
+6. **Efficiency > volume (b, measured pulls).** Scrub Daddy ~614K
+   likes/video from ~170 posts vs Ryanair ~65K from 1,071; Duolingo
+   median 878K views. Judge accounts by median + likes/video, not
+   follower total or one viral outlier.
+
+### Added QC checks (Gate 29)
+- [ ] Brand acts in-scene in first 2s (sound/character/product-in-use);
+      no logo-overlay-only branding
+- [ ] Frame-0 text hook readable muted; native grammar over polish
+- [ ] Search intent named (1 of 7) and proof matches that intent
+- [ ] Algorithm rule relied on is dated + re-tested on own analytics
+- [ ] Conflicting secondary metrics reconciled to primary or dropped
