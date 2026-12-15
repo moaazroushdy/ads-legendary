@@ -132,3 +132,42 @@ plot optional, in kids/AI-novelty niches.
 - **QC Gate 18 character:** owned? role named? silhouette+sonic in
   0-3s? Fame/Uniqueness/speed pre-test planned? IP+voice/face consent
   documented? master asset (SVG/3D/rig/LoRA on commercial base) exists?
+
+## Source-bank additions (2026-12-15 15:11 EET, see ../../SOURCE-BANK.md)
+- **20-ad character measure:** Egypt/Arab 6.34/10 (Egypt-only 6.10) vs
+  global 8.13 analyst-coded. Egypt wins views, loses ownership: 8/10
+  rented stars vs 6/10 global owned. HungerStation owned mascot inside
+  licensed Fananees world = Arab proof (orders +35.4% agency-reported).
+  Abla Fahita = Egyptian dialect puppet precedent (45M views, bundle
+  base +17%, Dubai Lynx). Measure: research/hourly-2026-12-15-1511-20-ads.md.
+- **Deletion test + attribution leak (new QC):** remove character — if
+  story survives, it was a sticker. Same star, 2 brands, same season
+  (Tamer Hosny NBE+e& Ramadan 2026) = attribution leak, banned without
+  hard differentiation. Measure correct attribution, not views
+  (Kevin 43% recognition, only 31% correct brand).
+- **Memory is not choice (Tsai & Honka, a):** Gecko/Flo/Mayhem raised
+  awareness, zero effect on quote-shopping/final choice (300k+,
+  2008-2016). Character buys memory; price/product/offer must close —
+  never let mascot budget substitute offer architecture.
+- **Owned beats licensed/borrowed (Mulligan 2023; BAT/E-Poll, a/b):**
+  kids impact owned 3.98 > licensed 3.80 > none 3.19; correct-brand
+  naming mascot 45% vs celebrity 21%. Coordinate character ad+pack
+  (Garretson & Burton 2005); relevant > cute.
+- **Do not over-humanize synthetic persona (Chong; Mori; Stein, a/b):**
+  high anthropomorphism nullified parasocial effect for virtual
+  influencers; near-human in motion = uncanny plunge. Stylized mascot
+  at Mori first peak + flaws/routines/homophily (Lee 2025) beats
+  photoreal AI human. Audit Guido & Peluso 3 dimensions: body form,
+  face, self-reflection/values.
+- **Supporter not rival/controller (Puzakova & Aggarwal 2018, a):**
+  distinctiveness-positioned brands: character as supporter of user
+  identity, never agent competing with it. Self-congruity r=.31
+  (meta-analysis) — cast to actual/ideal self; persona evidence level
+  labelled proto/qualitative/statistical (NN/g).
+- **Disclosure is law/platform rule (FTC 2023; TikTok, a):** virtual
+  influencer = endorser; disclose material connection in-content,
+  label realistic AI faces/voices; C2PA labels irremovable. Cultural
+  borrowing pre-test (Ibn Firnas backlash, AUC case).
+- **Rotate performer, keep silhouette (Colonel Sanders; Old Spice):**
+  costume/silhouette constant, celebrity rotates = 12 quarters growth;
+  cast for buyer not user (Old Spice +107% peak month).
