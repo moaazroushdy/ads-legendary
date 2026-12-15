@@ -608,3 +608,17 @@ range, never 100%, Brier-validated against real outcomes.
   Egypt/Arab 6.34 vs global 8.13 analyst-coded; Egypt wins views,
   global owns character).
 - Next in rotation: youtube-algorithm / facebook-algorithm (40/100).
+
+
+## Hourly evolve wiring 2026-12-15 16:11 EET (YouTube algorithm 40->64)
+- Stage 4/9: title carries brand+topic for Search ranker (relevance +
+  query watch time + channel quality); Shorts exits via related video
+  + profile links only (description/comment URLs non-clickable).
+- Stage 7: Gate 32 YouTube system QC — counter tagging/no merging,
+  inventory (Shorts cuts/series/playlist/end screen) at brief,
+  advanced-features eligibility, edited captions + reviewed auto-dub,
+  AI disclosure + likeness consent.
+- Measure: research/hourly-2026-12-15-1611-20-ads.md (YouTube lens:
+  Egypt/Arab 6.43 vs global 7.86 analyst-coded; Egypt wins counters,
+  global wins series/search/commerce system design).
+- Next in rotation: facebook-algorithm (40/100, thinnest).
