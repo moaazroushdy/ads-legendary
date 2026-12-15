@@ -1,7 +1,7 @@
 # Source Bank — Competitor Analysis — تحليل المنافسين
 
 > Registry for `skills/competitor-ad-analysis/SKILL.md`. Goal: 100 verified sources/topic via hourly accumulation (rules in `../../SOURCE-BANK.md`).
-> Count this run: **43** · Grades: (a) official/peer-reviewed/measured · (b) practitioner/book consensus · (c) heuristic/single-creator — test it.
+> Count this run: **69** · Grades: (a) official/peer-reviewed/measured · (b) practitioner/book consensus · (c) heuristic/single-creator — test it.
 > Dedupe key: normalized URL (YouTube = video ID). One URL lives in exactly one topic file.
 
 | # | Source | Type | Essence (الزتونة) | Grade | URL |
@@ -49,3 +49,29 @@
 | 41 | Nielsen Ad Intel (official) | tool/vendor | Cross-media competitive spend + creative + placement, 90+ markets vendor-claimed; paid SOV census where libraries blind (TV/OOH/radio), spend vendor-estimated not audited. | b | https://www.nielsen.com/solutions/media-planning/ad-intelligence/ |
 | 42 | Kantar Media Reactions 2026 | research/measured | 23,000+ consumers / 33 markets: ad equity = preference + presence; receptive contexts ~7x more impactful (Context Lab) — rival channel choice is receptivity signal, not just reach. | a | https://www.kantar.com/inspiration/advertising-media/media-reactions-2026 |
 | 43 | Google Trends compare (official help) | tool/official | Relative search interest, normalized/sampled not absolute volumes — Share of Search computed inside one same-window comparison set only. | a | https://support.google.com/trends/answer/17261722?hl=lv |
+| 44 | Minea | tool review | Trace rival ad to product/shop/supplier; filter spend/activity/engagement before copying angle; reported from $49/mo. | b | https://appterly.com/tools/minea/ |
+| 45 | PiPiAds | tool review | TikTok-first ad search + advertiser/store tracking; budget credits, detail views cost more than list. | b | https://roasan.com/blog/pipiads-review |
+| 46 | BigSpy | tool review | Broad multi-network database; plan-gating first, TikTok/Google/YouTube reported on higher tiers not entry. | b | https://affninja.com/bigspy-review/ |
+| 47 | Foreplay Swipe File | official tool | Save Meta/TikTok/LinkedIn ads permanently into boards before library links expire; organise hook/offer/persona for briefs. | a | https://www.foreplay.co/swipe-file |
+| 48 | Atria Competitive Ad Tracking | official tool/guide | Follow rival brands, extract recurring hooks/angles/personas into briefs not screenshots; vendor size claims reported. | a | https://www.tryatria.com/blog/competitive-ad-tracking |
+| 49 | MagicBrief to Canva Grow (closed) | tool-status | MagicBrief reportedly shut 31 Jul 2026 after Canva acquisition; export swipe files, verify successor before relying on any vendor. | b | https://ecomterminal.ai/blog/magicbrief-alternatives |
+| 50 | Semrush AdClarity | official docs | Compare rivals display/video/social creative, publishers, estimated spend 50+ markets reported; spend is modelled. | a | https://www.semrush.com/knowledge-base/en/articles/18184190-adclarity |
+| 51 | SpyFu | official tool | Reconstruct rivals Google Ads keywords, copy history, paid/organic overlap; copy longevity = survival signal. | a | https://www.spyfu.com/?alt=1 |
+| 52 | Similarweb Ad Intelligence | official docs | Benchmark rival creative/publishers/impressions/spend/media mix; share-of-voice context, estimates labelled. | a | http://support.similarweb.com/hc/en-us/articles/24435120044957-Ad-Intelligence-Overview |
+| 53 | Sensor Tower App Advertising Insights | official tool | App rivals share of voice, impression trends, networks, formats beside downloads/revenue signals. | a | https://sensortower.com/product/mobile-app/app-advertising-insights |
+| 54 | MediaRadar Competitive Intelligence | official tool | Monitor rival spend/channel mix/creative/SOV across digital/social/CTV/search/print/OOH; vendor scale reported. | a | https://www.mediaradar.com/competitive-intelligence-platform |
+| 55 | Adbeat | official tool | Crawl display/native/video placements for rivals publishers/networks/landing pages/estimated spend; strongest outside paid social. | a | https://www.adbeat.com/tour |
+| 56 | PowerAdSpy | official tool | Search rival ads by keyword/advertiser/domain multi-network, AI hook/copy/visual/CTA breakdown; verify plan coverage. | a | https://poweradspy.com/ |
+| 57 | Motion | official tool | Tag own+competitor creative by hook/format/angle vs performance; complements not replaces large ad library. | a | https://motionapp.com/ |
+| 58 | FTC Comparative Advertising Policy | official policy | Naming competitors encouraged when truthful/clear/non-deceptive; state comparison basis, substantiate claims. | a | https://www.ftc.gov/legal-library/browse/statement-policy-regarding-comparative-advertising |
+| 59 | Thompson & Hamilton 2006 JCR | peer-reviewed | Comparative ads win under analytical processing, imagery processing favours noncomparative; match format to mindset. | a | https://ideas.repec.org/a/oup/jconrs/v32y2006i4p530-540.html |
+| 60 | Pechmann & Esteban 1993 JCP | peer-reviewed | Comparative ads deepen argument processing at moderate involvement; weak arguments exposed, proof quality decides. | a | https://www.deepdyve.com/lp/wiley/persuasion-processes-associated-with-direct-comparative-and-MvpSvhsdIE |
+| 61 | Positioning Ries & Trout | book | Win unclaimed mental ladder position or reposition leader around weakness; analysis starts in prospect mind. | b | https://books.google.com/books?id=_BHj1OYgF7wC |
+| 62 | Blue Ocean Strategy Kim & Mauborgne | publisher excerpt | Competitor factor curves eliminate/reduce/raise/create to escape head-on category competition. | b | https://store.hbr.org/content/pdfs/10876pr.pdf |
+| 63 | Playing to Win Lafley & Martin | book | Where to play/how to win/capabilities/systems explicit; competitor intel must change a choice. | b | https://books.google.com/books/about/Playing_to_Win.html?id=qJFQqVa_p3YC |
+| 64 | Competitive Strategy Porter | book catalogue | Map rivalry/entrants/substitutes/buyer/supplier power before judging ad rival; cost/differentiation/focus. | b | https://searchworks.stanford.edu/view/11486535 |
+| 65 | System1 Extraordinary Cost of Dull | measured report | Neutral/dull creative reportedly needs far more media to match interesting work; score rivals emotion not only claims, modelled figures. | a | https://www.bandt.com.au/189b-lost-to-dull-advertising-new-system1-report-reveals-why-emotion-is-whats-missing/ |
+| 66 | Kantar Advertising Effectiveness Awards 2026 | official research | Winners judged real consumer reactions campaign/digital/TV/print/OOH; separate creative quality from media scale. | a | https://www.kantar.com/press-center/kantar-reveals-the-most-effective-advertising-of-the-year |
+| 67 | Nielsen/NCS Five Keys Effectiveness | measured study | ~500 CPG campaigns reported 49% sales lift creative/context; prioritise creative diagnosis in rival audits. | a | https://www.marketingcharts.com/advertising-trends-80662 |
+| 68 | IAB MENA 2025 Digital Adspend | market report | MENA digital $8.185bn 2025 +17.8% reported; Egypt fastest +23.1%, social video +23.6%; auction/creative competition intensifies. | a | https://campaignme.com/digital-ad-spend-in-mena-reaches-8b-in-2025-iab-report-reveals/ |
+| 69 | DataReportal Digital 2026 Egypt | audience report | Size rival reach vs 98.2m internet users / 51.6m social identities late 2025 reported; platform denominators not population. | a | https://datareportal.com/reports/digital-2026-egypt |
