@@ -435,3 +435,28 @@ Tools:
   invented notification = fake social proof, banned by Gate 30.
 Workflow: Lyssna 5-second -> jsPsych/lab.js message test -> Clarity
 friction audit -> GrowthBook/PostHog disciplined A/B -> Formbricks VoC.
+
+## AI video directing tools/repos (2026-12-15 12:11 EET)
+- Runway Act-Two — performance capture from filmed actor (reported
+  5 credits/s, Standard+); Aleph 2.0 — verb+target edit pass on footage.
+  https://help.runwayml.com/hc/en-us/articles/42311337895827-Performance-Capture-with-Act-Two
+- Kling VIDEO 3.0 Elements + multi-shot; Hailuo bracket camera commands;
+  Seedance native multi-shot; Pika Pikaframes keyframes (via fal, paid);
+  Higgsfield Cinema Studio optics-as-settings (paid); Luma Ray3 Draft
+  Mode + HDR EXR. Verify current limits/prices in-app before quoting.
+- Local/free: Wan2.2 (Apache-2.0) https://github.com/Wan-Video/Wan2.2 —
+  previs + LoRA lock on own GPU; LTX-2 (Community License, free below
+  reported $10M revenue) https://github.com/Lightricks/LTX-2 — joint
+  audio-video; HunyuanVideo-1.5 — EU/UK/S.Korea EXCLUDED by license,
+  territory gate; ComfyUI LTX workflows https://docs.comfy.org/tutorials/video/ltx/ltx-2-5
+- Finishing: Topaz Video (paid; Proteus/Iris/Gaia by defect)
+  https://docs.topazlabs.com/video-ai/filters/enhancement · Adobe
+  Generative Extend (Creative Cloud) · MuseTalk lip-sync repair (MIT)
+  https://github.com/TMElyralab/MuseTalk · sync. dubbing->lip-sync
+  (free tier reported, steps billed separately) https://sync.so/docs/web-app-guides/dubbing-ui
+- QC/provenance: VBench-2.0 dimensions https://arxiv.org/abs/2503.21755 ·
+  EvalCrafter fixed test-set https://arxiv.org/pdf/2310.11440 · C2PA
+  Content Credentials https://c2pa.org/a-new-implementation-guide-for-content-credentials/
+Workflow: local draft (Wan/LTX/ComfyUI) -> hero API shots (Veo/Kling/
+Runway) -> performance/fix pass (Act-Two/Aleph) -> lip-sync repair
+(MuseTalk/sync.) -> upscale by defect (Topaz) -> C2PA export.
