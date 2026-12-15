@@ -60,3 +60,33 @@ terms writable in one sentence or they do not ship.
 ## Champ Mack channel upgrade (2026-12-14)
 - **Competitor offer census before rebuilding:** table every nearby competitor's service / price / guarantee / bonuses from public pages+ads, rank your offer against the field, then rebuild with value equation — price position is data, not vibes. His /offer video is the worked pattern; his "$1,000/hour still under market" is an unverified claim, the census method is the transferable part.
 - **Price-anchor honesty:** former-price anchors ("was $15,000/month, now free") only if literally true and provable; otherwise anchor on cost-of-problem math.
+
+## Source-bank additions (2026-12-15 07:11, see ../../SOURCE-BANK.md)
+- **Absolute price beats % anchor:** Egypt/global 20-ad measure: 'up to
+  80-90%' scored lowest on anchor honesty; absolute anchors (under
+  100 EGP, $3, $10.99, before/after in EGP) + documented real discount
+  17-30% (Adobe panel) won. Show price in ad — hiding it ('price in
+  DM') is reported illegal in Egypt (CPA) and deceptive-pricing risk
+  under FTC guides for compare-at prices.
+- **Discount != acquisition (a):** Ehrenberg-Bass: ~58% of promo buyers
+  already bought the brand; 175 cases ~1% before/after difference.
+  Budget promos for trial/retention/clearance with margin math, never
+  as new-buyer engine. Brand building lowers elasticity; promos can
+  raise it (Binet, ~60:40 brand:activation).
+- **Guarantee is priced insurance (a):** return option raised purchase
+  >50% in catalog data but costs real money; simple MBG = double MBG —
+  fix credibility/price gap before escalating guarantee theatre.
+  Sample-wide gap: explicit risk reversal almost absent in Egypt ads.
+- **Scarcity type must match product (a):** demand-based for
+  utilitarian, supply-based for experiences, time-based for
+  high-involvement; true 'selling fast' > fake countdown. Never stack.
+- **Price talk timing (Gong measured, b):** raise price on first
+  contact after value (~38-49 min in B2B calls), mention 3-4x,
+  'approved pricing' not list price, pause after price; email price,
+  negotiate by voice. Indecision (JOLT, author-reported) kills more
+  deals than rivals: recommend one option, limit exploration.
+- **Defaults + decoy with ethics (a/b):** pre-select recommended tier
+  (~+27pp choice, meta-analysis) with easy opt-out; decoy tier needs
+  explicit price trade-off. Reach without offer (<5/10: Ramadan brand
+  films, viral global) needs an attached offer layer before it counts
+  as a selling ad.
