@@ -223,3 +223,67 @@ Paid-inclusive counts — patterns, not organic proof.
 - [ ] Judged on engaged views/chose-to-view/AVD vs median, not raw views
 - [ ] Intro-30s promise match; spikes/dips read after 1–2 days
 - [ ] Not interchangeable with last 10 uploads; synthetic disclosed
+
+
+## Hourly evolve additions (2026-12-15 02:11 EET, 20-ad measurement)
+Evidence: `research/hourly-2026-12-15-0211-20-ads.md` (10 Egypt/Arab +
+10 global, YouTube lens: Egypt/Arab avg 5.2/10 vs global 7.2/10;
+credible metric 1/10 vs 4/10; commerce path 0/10 Egypt).
+Paid-inclusive counters — patterns, not organic proof.
+
+1. **Read CTR by surface, expect decay (a).** CTR falls as impressions
+   widen to colder viewers; Search CTR (high intent) and Home CTR
+   (discovery) are different sports — compare only within traffic
+   source. High CTR + AVD still may not earn impressions if the topic
+   is narrow or contested. Falling CTR + rising impressions + stable
+   AVD = scaling, not dying.
+   https://support.google.com/youtube/answer/16767369
+2. **Two-stage system: be retrievable, then be satisfying (a).**
+   Candidate generation pulls hundreds from millions using viewer
+   history; ranking predicts watch time, not clicks (Covington 2016).
+   Practical: topic legibility + audience fit decides whether you are
+   even a candidate; packaging/retention decide the rank. Suggested/
+   end-screen topical match raises satisfaction (Jeong 2019, n=149,
+   reported — small sample).
+3. **Metadata hygiene, official (a).** Tags: minimal discovery role,
+   misspelling insurance only. Hashtags: max 3 shown, >60 ignored.
+   Chapters: manual, 00:00 start, >=3, >=10s, titled as searchable
+   promises. End screens: last 5-20s is conversion space (<=4
+   elements), design the visual room for it. Trends tab: mine Top
+   searches (28d) + Shorts content gaps for YOUR audience.
+4. **Paid thresholds shape the cut (a).** Engaged-view conversion:
+   Shorts/in-feed ads >=5s or CTA, skippable in-stream >=10s — first
+   5s of a Shorts ad must earn the threshold, not just hook. Demand
+   Gen can optimise on subscriptions/follow-on views, not CPV alone.
+   Brand Lift (recall/consideration) needs large minimum budgets —
+   never promise it on small spend; Reach Planner forecasts are
+   modelled ranges, not promises.
+5. **Artist channel captures the search, brand channel pays (measured
+   pattern).** Khatfoony: 80.7M on Amr Diab channel vs 6.76M brand
+   cut. Egypt anthem search intent belongs to the singer. Fix:
+   co-release/full song on brand channel, brand-named searchable
+   title, Shorts hooks linking to the long film, end screen to next
+   brand asset. Counter trap mirror: Starbucks 71M unlisted =
+   bought, not earned — always check listing/search presence and
+   sibling cuts before celebrating a counter.
+6. **Inventory beats hero film (measured pattern, b).** Dunkin'
+   66% view-through on 7 min, Uber Eats series >20M, Almarai 1,200
+   variants 56.8% completion: teasers + Shorts + playlist + extended
+   cut give the matcher stock to recommend. One Ramadan film with no
+   Shorts cuts, no next-video path and no product tags wastes the
+   spend after the counter stops.
+7. **Thumbnail idea > thumbnail polish (a, ASONAM 2024).** Brightness/
+   colourfulness/quality did not significantly predict interaction in
+   study sample; broadly appealing topics did. Spend on premise and
+   curiosity gap first, colour second. MrBeast doc (c, leaked/
+   reported): title+thumbnail = contract paid in minute 1,
+   re-engagement beats ~min 3 and 6 — copy structure, not budget.
+
+### Gate 19 — YouTube QC (added 2026-12-15)
+- [ ] CTR/chose-to-view read within traffic source; decay expected
+- [ ] Title searchable by brand+topic, not only singer/celebrity name
+- [ ] <=3 hashtags, chapters as promises (long-form), tags = misspellings
+- [ ] End screen space designed; next-video/playlist path exists
+- [ ] Shorts cuts + teaser + extended cut planned (inventory, not orphan)
+- [ ] Paid cut clears EVC threshold (5s Shorts / 10s in-stream) by design
+- [ ] Judged on engaged views/completion/shares, counter labelled paid+organic
