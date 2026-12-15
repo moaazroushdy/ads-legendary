@@ -381,3 +381,18 @@ before commercial use.
 - Real-ESRGAN https://github.com/xinntao/Real-ESRGAN — BSD-3 ~37k★; final still upscale/restoration; free. Caution: synthesizes texture, can blur text/logos.
 - WhisperX https://github.com/m-bain/whisperX — BSD-2 ~26.8k★; word-timed captions + diarization; free. Caution: Arabic word alignment verify.
 - rembg https://github.com/danielgatis/rembg — MIT ~26.2k★; product/person cutouts; select BiRefNet for commercial; default BRIA model needs paid licence.
+
+## TikTok research tools (2026-12-15 10:11 EET)
+Already registered, not duplicated: davidteather/TikTok-Api (MIT),
+yt-dlp (Unlicense). New:
+- SamuelZ12/research-sources (rsrc) https://github.com/SamuelZ12/research-sources
+  — MIT, free, no API keys; reads TikTok search/video/comments via own
+  signed-in session for agent research. Unofficial route: TikTok ToS
+  restricts automated access, account-limit risk stated by author —
+  own account, low volume, research only, never mass-scrape/repost.
+- ScrapeIO case-studies https://scrapeio.com/case-studies — measured
+  same-day API comparison of 10 brands (median views/engagement);
+  use as benchmark method (median + likes/video), verify figures
+  before quoting; commercial tool, pricing not verified this hour.
+Workflow: rsrc/Creative Center Top Ads scout -> median-benchmark vs
+competitors -> Spark only organic-proven -> Gate 29 check.
