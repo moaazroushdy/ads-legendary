@@ -169,3 +169,44 @@ description: Direct AI video ads (UGC + cinematic) — prompting, camera languag
 - **Provenance deliverable:** C2PA Content Credentials through export;
   TikTok Shop: label AI, never alter product size/color/features —
   supplement pack on screen = real pack, natural size.
+
+## 12. Directing upgrades (2026-12-16 01:11, 20-ad measure + Kantar/System1)
+- **Seamless or declared, never almost-real (Kantar, hundreds of ads):**
+  seamless GenAI >40% top-tier branded cut-through; obvious/distracting
+  AI worse; emotion stronger but net positivity LOWER. QC question is not
+  "does it look AI?" but "does the tell steal the brand moment?"
+- **Brand at the emotional peak:** Kantar Liquid Death case — brand early,
+  absent during peak-engagement scenes = bottom-25% memorability. Put
+  pack/mascot/sonic inside the peak beat, not only bookends.
+- **Curated vs uncurated reconciles System1 vs Kantar:** 18 curated AI ads
+  3.4 stars vs 2.3 norm (small/biased) vs hundreds uncurated lower
+  branding. Craft selection is the variable; volume generation without
+  selection/QC is the failure mode.
+- **AI-as-subject fatigue:** Super Bowl LX 15/66 AI ads, bottom-third
+  likeability, "WTF" top descriptor; Anthropic Super Clio + bottom-3%
+  likeability. Industry applause is not audience evidence.
+- **Vendor-exit is a directing deliverable:** Sora discontinued
+  2026-04-26 (official page). Archive model-agnostic: reference sheets,
+  ingredient images, prompts per shot, seeds/settings, VO masters, edit
+  project — any film must be re-shootable on another model in one day.
+- **Consent standard for likeness:** attestation + owner controls who
+  uses the character + revoke anytime + owner sees drafts (OpenAI
+  characters model; H&M twin terms). Egypt deceased-icon resurrection
+  needs documented heir rights before generation, not after backlash.
+- **Mascot = actor with a reference sheet:** LikeCard Monster (reported
+  68.2M views, 64 takes/76 stills one day): official sheet locked first,
+  anatomy checklist per take (4 fingers, leg length, fur material).
+- **Cultural mediator role (Egypt):** HVIM study (NBE/Pepsi cases):
+  named human signs off landmarks, food, dress, dialect, religious/
+  seasonal cues and corrects model bias — a credit line, not a prompt.
+- **Endpoint-first directing:** FramePack anti-drifting = lock final
+  frame/pose, generate toward it; VACE compose reference+mask+edit in
+  one pass; SkyReels diffusion-forcing for long takes with artifact
+  budget per 10s. Long != free: drift QC every section.
+- **Licence chain per shot:** code licence != weights licence != detector
+  licence (LivePortrait InsightFace non-commercial; FramePack Hunyuan
+  weights; SkyReels community licence; Firefly partner models outside
+  Adobe indemnity). Log all four before client work.
+- **Camera-control QC (WorldScore):** test the exact move (orbit/push/
+  reveal) for 3D/photometric consistency on your scene; demo reels
+  overstate controllability.
