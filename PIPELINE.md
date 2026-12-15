@@ -561,3 +561,22 @@ range, never 100%, Brier-validated against real outcomes.
   Egypt identity/fluency strong, purchase bridge missing; global winners
   make customer do the product inside the ad).
 - Next in rotation: ai-video-directing (37/100, thinnest).
+
+## Hourly evolve wiring 2026-12-15 12:11 EET (AI video directing 37->61)
+- Stage 3/5: AI seat declared in brief (previs-only / volume / world /
+  chaos / refusal); performance captured (Act-Two) or real footage
+  fix-passed (Aleph) before any generated face; multi-shot native
+  (Kling Elements, Seedance cut list, Pikaframes) with drift test.
+- Stage 7: Gate 31 AI-directing QC — beloved-icon remake banned by
+  default (continuity audit + sentiment pre-test to override); identity
+  governance filed (consent/ownership/pay/withdrawal/label; deceased-
+  icon heir rights for Egypt); 3s brand-lock test separate from
+  character-lock; price-of-product rule (>$100 real human front);
+  output metrics only (continuity/brand match/sentiment), cost claims
+  name exclusions; C2PA credentials + product-truth (size/color/features
+  unaltered) on export.
+- Measure: research/hourly-2026-12-15-1211-20-ads.md (directing lens:
+  Egypt/Arab avg 6.7/10 vs global 5.8/10 analyst-coded; winners put AI
+  in exactly one seat; Egypt gap = no published performance metrics,
+  icon-resurrection rights undocumented).
+- Next in rotation: marketing-plan-strategy (39/100, thinnest).
