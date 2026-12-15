@@ -273,3 +273,33 @@ eligibility flag → audience-fit. Check Dashboard insights before theorising.
   group/community path; brand in joke/product/price early; distinct-
   concept count declared; caption relevant no bait; CAPI dedupe
   checked; judge shares+comments+saves/1k reach vs own median.
+
+## Hourly evolve additions 2026-12-15 17:11 EET (FB split + length peak + CTWA)
+- **FB split or it didn't happen (c cases):** NBE published 710M+
+  Facebook-only reported; Amr Diab split FB 391.4M of 1.557B reported.
+  Most Egypt heroes publish cross-platform only. Gate 33: report FB
+  counter + shares/comments/saves per 1k views, paid labelled.
+- **Length peak (b, Socialinsider 23.6M videos):** FB Reels engagement
+  peaks 120-180s, >3min near-peak; avg FB engagement 0.15%, Reels
+  0.18%, links 0.05% (25M posts). Hero 2-3min native on FB; cutdowns
+  serve TikTok/Shorts. Posting -22% YoY, engagement flat: fewer,
+  better. Buffer median reach 403/post (52M posts, vendor sample).
+- **Originality account risk (c, Meta Jul 2025/Mar 2026 reported):**
+  repeat unoriginal = reduced distribution on everything + ~90d
+  monetisation loss; own content across own Pages allowed; duplicate
+  copies cut so original wins. Check Support home before season.
+- **Conversation ethics (b paper):** engagement-weighted ranking
+  amplifies polarization (Germano et al. 2026, MSI evidence). Design
+  awe/utility/lyric conversation, never outrage bait; sentiment gate
+  scales with comment volume.
+- **Egypt commerce = CTWA (c):** click-to-WhatsApp free entry window
+  up to 7d if reply <=24h reported; marketing template $0.0644 Egypt
+  reported 1 Oct 2026 — reply speed cuts media cost. Opt-in required.
+- **Measured 17:11 (20 ads, FB lens):** Egypt/Arab 5.6 vs global 7.4
+  analyst-coded; Egypt wins counters, loses split/save/group/CTWA
+  design; B.Laban owned format 7.2 = Egypt proof.
+- **Gate 33 Facebook system QC:** FB split published; shares+comments+
+  saves/1k views vs own median; 120-180s hero or justified shorter;
+  originality standing checked; caption relevant <=5 hashtags no
+  bait; CTWA reply SLA <=24h staffed; sentiment checked before
+  scaling conversation.
