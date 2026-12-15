@@ -596,3 +596,25 @@ YouTube ToS except via provided features.
 Workflow: Trends gap -> title/thumbnail concepts -> publish with
 captions + series/playlist + related video -> retention key moments
 -> transcript teardown of winners (yt-dlp/transcript-api) -> next cut.
+
+## Facebook research / commerce tools (2026-12-15 17:11 EET)
+- Meta Ad Library (free, no login) — keyword/advertiser, country =
+  delivery country; no spend/results for normal commercial ads
+  outside EU/UK. Longevity = proxy, not proof of profit.
+  Guide: https://getscaleforge.com/blog/facebook-ad-library-guide
+- proxy-intell/facebook-ads-library-mcp + the-baweja/competitor-ad-spy
+  (MIT) — already registered in competitor-analysis source bank;
+  min_duration_days=90 winner filter, template-first teardown.
+- meta-ads-collector (PyPI, free) — reverse-engineered GraphQL,
+  ToS/rate risk; prefer official Library/API. Essence only.
+  https://pypi.org/project/meta-ads-collector/1.4.2/
+- Buffer benchmarks (free page) / Socialinsider benchmarks (paid
+  tool, free reports) — median reach/engagement by tier+format;
+  vendor samples, directional for Egypt.
+  https://buffer.com/social-media-benchmarks/facebook
+- Click-to-WhatsApp (Meta native) — Egypt: reply <=24h opens free
+  window up to 7d reported; marketing template $0.0644/msg reported
+  1 Oct 2026; opt-in required. Staff reply SLA before launch.
+Workflow: Ad Library longevity scan -> teardown winners -> FB hero
+120-180s + save/group/CTWA design -> publish, judge shares+comments+
+saves/1k views vs own median -> scale distinct concepts only.
