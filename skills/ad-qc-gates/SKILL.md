@@ -299,3 +299,21 @@ validate organic rules.
 - [ ] Idea traced to search/viewer question or proven-format log; fingerprint asset recognisable without channel name
 - [ ] Exactly one next step (one keyword OR one choice question) matched to bio/pinned comment
 - [ ] Portfolio rule: median + hit-rate tracked, winner gets sequel with one variable changed, loser premise killed/reworked
+
+## Gate 42 — AI-directing QC (2026-12-16 01:11, Kantar/System1 + 20-ad measure)
+- Seamless-or-declared: unprompted viewer test — if the AI tell is
+  noticed AND distracts from brand/product, reshoot or declare the
+  style deliberately (animation/chaos). Almost-real fails.
+- Brand at emotional peak: pack/mascot/sonic present inside the peak
+  beat, not only opening/end card (Kantar Liquid Death rule).
+- Vendor-exit archive: reference sheets, ingredients, per-shot prompts,
+  settings, VO masters, edit project stored model-agnostic (Sora
+  shutdown rule); re-shootable on another model in one day.
+- Consent file: likeness attestation, who may use it, revoke path,
+  heir rights for deceased icons — signed before generation.
+- Licence chain logged per tool: code + weights + detector/dependency
+  + partner-model indemnity status; non-commercial parts swapped out.
+- Mascot/character sheet check per take (anatomy, proportions,
+  material, colours) against official reference.
+- Egypt cultural-mediator sign-off: landmarks, food, dress, dialect,
+  seasonal/religious cues reviewed by named human.
