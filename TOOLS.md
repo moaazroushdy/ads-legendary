@@ -258,3 +258,28 @@ Egyptian-Arabic caption accuracy unevidenced for all — real-VO test gate.
 | Postiz — https://github.com/gitroomhq/postiz-app | OSS scheduler, first comment, plugs, analytics | Self-host free AGPL; cloud reported $29+ | 42k stars reported (c) | Schedule hero+reply+community; first comment real question | Buffer/Hootsuite | AGPL network clause; cannot read/reply comments |
 Essence only. No tool legitimately reveals who saved/shared — aggregate
 rates only; vendor promising identities = scraping/ToS violation, reject.
+
+## Competitor analysis tools (2026-12-15 05:11 EET)
+Free first: LinkedIn Ad Library (B2B census, EU impressions only,
+https://www.linkedin.com/help/lms/answer/a1517918), Metricool free
+(5 rival profiles, https://metricool.com/metricool-vs/), Visualping
+free (5 pages rival price/offer watch, https://visualping.io/pagecrawl-alternative),
+Google Trends for share of search (same-window sets only).
+Paid, verify Egypt coverage in trial before buying: GetHookd (Meta
+only, run-time sort, from $29/mo reported), Atria (Meta+TikTok library,
+Core $129/mo annual reported, prices conflict across reviews),
+Share of Searching/Croft (£500/yr single, Binet method), Similarweb
+(from $199/mo reported, modelled estimates not measurement), SpyFu
+(paid-search history, prices conflict $39-59 Basic), Awario (social
+listening from $29/mo annual reported). All spend/click figures from
+spy tools are vendor estimates — label, never present as fact.
+Repos studied (essence, attribution, no code copied): 
+dansugc/reverse-engineer-marketing (MIT, evidence-cited teardown),
+dgtlmoon/changedetection.io (Apache-2.0 + commercial licence file —
+read before service use; self-host rival page watch),
+meka-im/google-trends-for-agent (MIT, share-of-search CLI; unofficial
+endpoints, ToS caution), thatrebeccarae/claude-marketing (MIT,
+Competitor Ads Analyst scoring), kostja94/marketing-skills (MIT,
+separate evidence collection from judgement). Scraping ad libraries
+violates platform ToS even when data is public — official libraries
+are the safe route; creative copyright stays with its owner.
