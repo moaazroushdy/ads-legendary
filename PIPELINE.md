@@ -727,3 +727,6 @@ range, never 100%, Brier-validated against real outcomes.
 - Stage 7: Gate 41 retention-by-action + contrast-proof QC (see ad-qc-gates). One keyword/choice only.
 - Stage 10: median/hit-rate portfolio review; sequel winners one-variable, reuse winning format not caption.
 - Research: research/artgrowthclub-loa-vert-teardown.md (honest coverage: 49 inspected of 1,170 total).
+
+## Retention-by-Action wiring (Loa Vert @artgrowthclub, 2026-12-16)
+Mandatory skill: `skills/retention-by-action/SKILL.md`. Stage 2 exit: side-by-side identical-hook proof artifact when replicating a proven hook. Stage 4/plan: declare action loop (start<=1s, unresolved past midpoint, resolves at payoff), idea loop, one keyword CTA, faceless fingerprint, niche promise per video. Stage 1: platform-change urgency check with official source + expiry. Stage 9/11: cadence floor 6/week class, bank/batch, missed-day rule. Gate 24 scores unresolved-task, keyword CTA, faceless fingerprint, niche match. Keyword-for-asset allowed; empty YES bait banned.
