@@ -663,3 +663,32 @@ logo-swap + proof-file + commerce-step teardown -> 6 gap angles.
   comments/heart/pin — free, account-owner only.
 Workflow: share object brief -> publish -> unique-reply rota 2h ->
 per-1k split + stance sample -> UGC repost with consent -> next cut.
+
+## Offer/pricing/closing tools+repos (2026-12-15 20:11 EET)
+Prices vendor-claimed Dec 2026 snippets, verify before buying.
+- sellX Egypt landing+COD+WhatsApp confirm+Pixel/CAPI: free 30
+  orders/mo, 499-1,999 EGP/mo claimed, 0% commission claimed;
+  no independent reviews found. https://sell1x.com/en
+  Alt Thikaa WhatsApp bot Egypt $9.99/mo claimed.
+  https://thikaa.com/whatsapp-chatbot-egypt?lang=en
+- Paymob Egypt checkout cards/wallets/cash/BNPL (valU/Souhoola/
+  Aman/Forsa reported): Egypt price NOT published currently
+  reported Nov 2026, older 2.75%+3 EGP unverified — written quote
+  before pricing. https://paymentreview.com/reviews/paymob/
+- Sympl Egypt BNPL 3-5 payments any bank card, no application:
+  limits/fees conflicting reports (300-30,000 EGP, service fee
+  100-200 EGP at IKEA Egypt reported) unverified; bundle-only for
+  130-250 EGP products. https://akta.pro/company-profiles/0002pfe/sympl
+- Intelligems Shopify price/offer A/B, profit/visitor, server-side
+  price: $69-349+/mo, price testing excluded from trial, 3mo min
+  reported; 4.8/5 ~204 reviews reported.
+  https://apps.shopify.com/intelligems?surface_intra_position=1&
+- Repos: coreyhaines31/marketingskills pricing/offers/paywalls
+  (MIT, ~66k stars, already in SOURCES/ad-prompting bank; sponsored
+  mentions labelled); growthbook price-test QC SRM/sticky/CUPED
+  (already above, enterprise dirs commercial); shawnpang/
+  startup-founder-skills LAER+4 closes (MIT ~400 stars, stale
+  Mar 2026 reported) https://github.com/shawnpang/startup-founder-skills
+Workflow: offer stack -> landing all-in price -> COD/BNPL checkout
+-> WhatsApp confirm <=5min -> same-day recap -> price test only
+with SRM+sticky assignment+profit/visitor.
