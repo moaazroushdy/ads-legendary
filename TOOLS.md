@@ -618,3 +618,31 @@ captions + series/playlist + related video -> retention key moments
 Workflow: Ad Library longevity scan -> teardown winners -> FB hero
 120-180s + save/group/CTWA design -> publish, judge shares+comments+
 saves/1k views vs own median -> scale distinct concepts only.
+
+## Competitor intelligence tools/repos (2026-12-15 18:11 EET)
+Prices/stars from search snippets Nov-Dec 2026, verify before buying.
+- Foreplay $59/mo, Workflow $175 (Spyder competitor tracking gated);
+  Atria Core $159/$129 annual reported; MagicBrief CLOSED 31 Jul
+  2026 reported, team to Canva Grow — do not buy, export swipe files.
+  https://www.foreplay.co/swipe-file
+- BigSpy free FB-only, Growth $159 multi-network; Minea $49
+  ad->product->shop->supplier; PiPiAds $49 promo TikTok-first
+  credits; AdSpy $149 Meta depth; PowerAdSpy breadth paywalled.
+  Egypt/TikTok Shop coverage unverified — test before paying.
+- SpyFu $39 search-ad history; Semrush AdClarity, Similarweb Ad
+  Intelligence, MediaRadar, Adbeat, Sensor Tower (apps), Motion
+  (creative tagging) — all spend/traffic modelled estimates.
+- Repos/actors (essence, licence/ToS check, no code copied):
+  apify/awesome-skills apify-ads-intelligence router (312 stars
+  claimed) routes Meta/Google/TikTok/LinkedIn/X actors;
+  harshmaur + kyamasam Meta Library scrapers (Apify paid / OSS
+  PyPI, HTML-breakage + Meta ToS risk); Efesngl TikTok Creative
+  Center scraper (Top Ads sample, not census);
+  yun87457-web/google-ads-transparency-mcp (no licence declared —
+  do not copy); ralf9090/adpulse-competitor-ad-spy (MIT claimed,
+  ad+landing teardown, verify). NiubiGEO Apache-2.0 AI-answer
+  brand visibility. Scraping = ToS/breakage risk; official
+  libraries first, low volume, public data only.
+Workflow: official libraries census -> Foreplay/Atria boards
+(export quarterly) -> SpyFu/AdClarity estimates labelled ->
+logo-swap + proof-file + commerce-step teardown -> 6 gap angles.
