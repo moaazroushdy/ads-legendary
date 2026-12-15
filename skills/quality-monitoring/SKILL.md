@@ -331,3 +331,31 @@ Meridian/Robyn/GeoLift, OSF preregistration) + 20-ad measurement
     never ranked raw (Nike 3B brand-reported; Walmart 13M views/22.4%
     negative). Utility fit (Maggi Egypt) and 24–48h backlash scan are
     first-class metrics, not footnotes.
+
+## Source-bank additions (2026-12-15 21:11, see ../../SOURCE-BANK.md)
+16. **Control limits, not targets (NIST Shewhart, a).** Plot CPA/CTR/
+    hook-rate in time order; ±3σ from process variation. Only
+    out-of-limit = act; inside = common-cause, hands off.
+17. **Jidoka stop authority (Toyota, a) + FMEA pre-mortem (ASQ, a).**
+    Any reviewer stops publish on claim/price/product defect; before
+    launch list failure mode × effect × cause, Action Priority first.
+18. **Price nonconformance (Crosby, a) + Taguchi loss (b).** Escaped
+    defect cost in EGP in the log; off-target inside spec still loses
+    quadratically — aim on target, don't just pass.
+19. **Pretest as spend gate, honestly (Kantar LINK a / System1 b).**
+    Top-third +33% sales vs bottom-third −27% (970 cases); Star+Spike+
+    Fluency split long/short/brand. AI pretest screens, human/live
+    confirms. Egypt/Arabic panel+norms unverified — check before spend.
+20. **Adversarial guardrail pretest (20-ad measure).** Ring 91.8 liking
+    failed privacy; Coca-Cola internal win failed sentiment guardrail.
+    Separate worst-interpretation test: privacy/identity/minors/health/
+    money/out-of-context screenshot. Liking never overrides guardrail.
+21. **Provenance + automated-variant control.** Dior hand-drawn claim,
+    REI Meta-generated two-handlebar bike: ledger human/automated/
+    generative per asset; platform variants = your ads legally —
+    human gate, version log, kill-switch, daily escape scan.
+22. **Blameless postmortem + correction SLA (Google SRE, a).** Impact,
+    root cause, owned preventive action; stop/apologize/correct at
+    same reach, refund when false claim moved a purchase (Sillybandz).
+    Bandit auto-allocation biases naive comparisons (arXiv, a) —
+    reweight or hold out before declaring a winner.
