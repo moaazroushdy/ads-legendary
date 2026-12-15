@@ -217,3 +217,57 @@ education and authority talking heads.
   captions as afterthought vs caption-as-performance (Caption with
   Intention). Best Egypt: Orange Khatafoony 8.2 (owned colour),
   B.Laban apology 8.0 (one speaker, one idea, 1:05).
+
+## Source-bank additions (2026-12-15 14:11, see ../../SOURCE-BANK.md)
+- **Area budget (a):** pictorial captures regardless of size, text in
+  proportion to surface; only enlarging TEXT adds total attention
+  (Pieters & Wedel 2004, 1,363 ads). Brand+picture fixations build
+  memory, text fixations do not (Wedel & Pieters 2000). Stop enlarging
+  hero image past capture; give area to brand element + fewer, bigger words.
+- **Original + familiar (a):** novelty captures, familiar brand cues
+  convert capture to memory (Pieters et al. 2002). New gag, old asset.
+- **Goal beats heatmap (a):** viewer goal controls gaze in seconds
+  (Pieters & Wedel 2007); saliency pretest is free-viewing only — state
+  the viewer's goal in brief before trusting any heatmap.
+- **Onset placement trade-off (a):** abrupt onset > colour singleton
+  (2025 review) but onset near copy destroys reading (Simola 2011).
+  Onset on hero, away from caption/price; or deliberate deadpan stillness.
+  Slow musical drift = worst of both (20-ad measure below).
+- **One-feature pop-out + isolation (a/b/c):** hero differs on ONE
+  preattentive feature (Treisman); von Restorff isolate needs homogeneous
+  background — uniformize rest of frame. Enclose claim+product in one
+  common region (Wagemans 2012).
+- **Banner blindness (b):** ad-like treatment/location gets ignored even
+  for real content (NN/g 2018). Native look is framing, not camouflage
+  deception — disclose paid, avoid ad costume.
+- **Colour levers reverse (a):** lightness=relax/liking, chroma=excite/
+  liking (Gorn 1997); saturation enlarges perceived size (want-large vs
+  want-small reverse); red helps auction/scarcity, hurts negotiation/
+  direct-seller (Bagchi & Cheema 2013); colour meaning is context-bound
+  (Elliot & Maier 2014) — no universal chart.
+- **Arabic captions sized up (a/b):** Arabic needs larger nominal size
+  than Latin (Abubaker & Lu 2012); captions improve comprehension/memory
+  for all, ASR errors erode it (Gernsbacher 2015) — caption accuracy is
+  a QC gate; ceilings BBC 160-180wpm / Netflix <=20cps, ~25 chars/line
+  vertical. TikTok clear box ~37.7% of 1080x1920, RTL template separate (c).
+- **Thumbnail face = table stakes (b):** 507K-video dataset face 84.2%
+  breakout vs 82.2% underperformer; edge = 4-6 word overlay (Eden);
+  vidIQ winners <=3 words median 5, high contrast declines at top.
+  Face formula alone is not a strategy.
+- **Judge as viewer (a):** finished-frame rating rewards symmetry/balance,
+  makers overweight proximity (Hubner 2025) — final QC by fresh eyes /
+  5-second test (OOH brevity test transfer), not by the arranger.
+- **20-ad visual measure 2026-12-15 14:11:** Egypt/Arab ~6.7 vs global
+  ~8.6 analyst-coded (research/hourly-2026-12-15-1411-20-ads.md).
+  Egypt rents attention with celebrity face, brand = sponsor, owned
+  colour stays in logo; global winners = one element + owned colour/
+  shape, readable de-branded <1s (Duolingo/Heinz/Aldi 9.5). Best Egypt:
+  Wadi Degla 7.5 (repeatable incongruity gag, 2 people).
+- **Gate 25 extension (de-branded still):** remove logo, show frame 0
+  1s — target >=~40% brand recognition (Aldi benchmark 43% branded /
+  55% recognition, Ipsos tracker) or frame fails regardless of celebrity.
+  Plus: asset in first frame (not end card), <=3 readable elements,
+  owned colour = largest colour mass in frame 0, gaze vector to
+  product/asset, motion onset <0.4s or deliberate stillness, hero-vs-
+  sponsor test (remove brand: if story unchanged, you are sponsor),
+  celebrity only becomes asset via repeated brand-owned action/prop.
