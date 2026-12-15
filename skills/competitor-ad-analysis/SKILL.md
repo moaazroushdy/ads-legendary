@@ -95,3 +95,37 @@ justified by verbatim comment language, none copying rival creative.
   claims per market before launch.
 - Output contract unchanged: ranked steal-first list + 6 gap angles +
   test plan (angle × hook × proof × kill metric), human approves spend.
+
+## Hourly evolve 2026-12-15 05:11 EET — contrast x defensibility
+- **Score rival contrast and defensibility SEPARATELY (20-ad measure,
+  Egypt/Arab 6.3 vs global 7.7):** B.Laban vs El Abd contrast max,
+  defensibility zero, ad removed on legal complaint; El Abd implicit
+  simplicity reply scored 7 with no exposure. Pepsi/Wendy's pair named
+  rival + proof ritual + transaction. Comparative meta-analysis
+  (Grewal 1997, a): comparative wins attention/intention, loses
+  believability/liking — proof pays the believability tax, new brands
+  vs established rivals benefit most.
+- **Share of Search early warning (Binet/IPA, a):** excess share of
+  search leads share of market in UK tests; compute inside ONE
+  same-window Trends set (normalized, not volumes); separate spike
+  (fast-decay) from base-building when reading rival Ramadan bursts.
+  Egypt gap: views/interactions published, share/search almost never
+  (Mobily Hajj 53% volume share reported = exception pattern).
+- **CEP linkage audit (Ehrenberg-Bass, a):** list category entry
+  points, score your vs each rival's linkage; attack winnable CEPs
+  where rivals weak (CIB instalment CEP, Mobily arrival CEP), not the
+  loudest shared CEP (Ramadan togetherness, everyone sings).
+- **Asset benchmarks, not hope (Phua et al., b):** average asset 26%
+  fame / 54% uniqueness; shape 40/71, colour 12/39. Fresh x Ruby =
+  fame x uniqueness decay after 6 identical Ramadans — refresh device
+  before asset becomes background. e& reused audio = sonic asset test:
+  do people reuse it without the brand paying?
+- **Library coverage truth:** LinkedIn (B2B, 1yr, EU impressions),
+  Microsoft/Snap/Pinterest/X/Reddit libraries are EU/political/curated
+  only — blank result = no EU delivery, never "rival not advertising"
+  (DSA Art.39 is why EU data exists). Egypt census stays web Meta
+  Library + Google Transparency + TikTok Top Ads + OOH log.
+- **Gate 22 (new):** no comparative/enemy ad ships without (1) proof
+  asset, (2) legal check on rival name/likeness/trademark per market,
+  (3) defensibility score separate from contrast, (4) commerce step.
+  Mocking a loved local incumbent identity = automatic fail.
