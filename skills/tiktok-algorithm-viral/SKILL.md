@@ -323,3 +323,50 @@ Evidence: `research/hourly-2026-12-15-1011-20-ads.md` (8 Egypt + 12 global).
 - [ ] Search intent named (1 of 7) and proof matches that intent
 - [ ] Algorithm rule relied on is dated + re-tested on own analytics
 - [ ] Conflicting secondary metrics reconciled to primary or dropped
+
+## Source-bank additions (2026-12-15 23:11 EET, see ../../SOURCE-BANK.md)
+Evidence: `research/hourly-2026-12-15-2311-20-ads.md` (10 Egypt/Arab
+avg 7.3 + 10 global avg 8.4, analyst-coded TikTok-system /10).
+
+1. **Behaviour before brief (b, measured cases).** KFC Arabia Om Bdr
+   (sales +15% record, CTR +91% vs benchmark), Pizza Hut UAE
+   Pay-With-Trend, du LIVE-as-proof, Taj Misr guessing: Arab winners
+   officialise an existing TikTok behaviour. Listening log (hacks,
+   phrases, sounds users already attach to category) precedes brief.
+2. **Creator waves -> Spark the winners (a/b).** Eternal Water 12
+   waves/$6.24 CPM, Puy du Fou Spark beat made-for-paid (CPA -79%),
+   Creative Challenge up to 30 creatives/10 days, new-creative
+   variety -29% CPA (TikTok figure). Budget rule: many cheap creator
+   cells first, paid money follows organic proof, never precedes it.
+3. **Search is media, not metadata (a).** Chipsy Search banner ->
+   intent +4.6% Brand Lift; Gap #1 TikTok search launch week; Ipsos
+   ~1/4 search within 30s of opening; Search Hubs (World '26).
+   Search rank + intent lift belong in KPI set beside views.
+4. **Messaging is a TikTok conversion surface (a).** Messaging Ads
+   to WhatsApp/Messenger + auto-DM on high-intent comments; reply
+   <3 min up to 2.2x engagement (TikTok figure). Egypt route while
+   Shop unverified: native video -> DM/WhatsApp -> COD confirmation,
+   ads only in staffed hours.
+5. **Measurement-grade honesty (a/b).** Egypt cases report views/
+   awards/founder anecdotes; decision-grade = Brand Lift, qualified
+   leads (Ford Saudi 40%), sales spike vs benchmark, CPA/ROAS.
+   Label every figure; views never justify scale alone. Platform
+   numbers (Events API +19%, Kantar 3.5x) are vendor/funded — direction.
+6. **Disclosure + automation risk (a).** Disclosure raises ad
+   recognition without measured brand cost (CHB 2023) and +30%
+   authenticity (Ipsos via TikTok); undisclosed creator content is
+   the DSA audit blind spot (5-8x minor targeting). >85% moderation
+   automated — pre-publish check + appeal path ready.
+
+### Added QC checks (Gate 39)
+- [ ] Listening log attached: existing user behaviour/hack/phrase
+      the brief officialises, or brief labelled invention-risk
+- [ ] Creator-wave plan: >=5 cheap cells, Spark budget reserved for
+      organic winners; no paid-first hero
+- [ ] Search KPI declared (rank/intent phrase spoken+on-screen+
+      caption); Search Hub/banner considered where available
+- [ ] Conversion step in-app or DM/WhatsApp with <3 min reply rota
+      in staffed hours; Egypt Shop/GMV Max/Creative Challenge
+      availability verified in-account or not planned on
+- [ ] Every reported figure labelled platform/agency/founder/
+      tracker/Brand-Lift; scale decision needs decision-grade metric
