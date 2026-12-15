@@ -168,3 +168,6 @@ Hilton/Deepika Reel: 1.9B views, rubric score 1/10.
   rota + controversy playbook; UGC rights/consent; counter labels
   (paid+organic views, registered vs claimed players); no weight
   folklore (no 'share = 5x like').
+
+## Loa Vert lesson (2026-12-16)
+One keyword lead magnet matched to bio; multiple keywords (Grow/Guide/Viral/Hooks) split the funnel. One-word comments inflate count, not depth — report stance/quality beside volume.
