@@ -171,3 +171,6 @@ plot optional, in kids/AI-novelty niches.
 - **Rotate performer, keep silhouette (Colonel Sanders; Old Spice):**
   costume/silhouette constant, celebrity rotates = 12 quarters growth;
   cast for buyer not user (Old Spice +107% peak month).
+
+## Loa Vert lesson (2026-12-16)
+Mascot + fixed backdrop in 44/49 inspected videos = recognition before topic. Lock one silhouette/colour/backdrop system; copy proven format chassis, never clone creative; fingerprint carries the spin.
