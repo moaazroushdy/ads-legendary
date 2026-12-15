@@ -143,3 +143,15 @@ validate organic rules.
 - [ ] Captions x140-760 y990-1240 end <=y1240; disclaimer pill y880-970
       36-44px; hook y300-560; nothing in right rail/bottom UI
 - [ ] Overlay template checked on frame 0 + caption changes; qc_safe_zones.py pass
+
+## Gate 25 — Visual hero asset + motion onset (2026-12-15 06:11)
+- [ ] Silent unbranded test: first 2s muted, logo removed — 4/5 viewers
+      name brand/category from moving asset (shape/colour/character)
+- [ ] Frame 0 held still; ONE motion onset on existing hero element;
+      no everything-animates opening (Smith & Abrams; Lee & Ahn)
+- [ ] Per-shot budget: 1 focal + 1 motion + text <=3 words/frame;
+      10-criteria visual score >=8.0 before publish/spend
+- [ ] Saturation matches promise (gentle/safety = moderate, not max);
+      brand colour paired with shape/silhouette, never colour alone
+- [ ] Caption system: colour/size follow performance, safe-zone placed,
+      APCA Lc>=75 hook / >=60 body, readable at 120px thumbnail
