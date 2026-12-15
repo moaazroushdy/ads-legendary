@@ -145,3 +145,26 @@ Hilton/Deepika Reel: 1.9B views, rubric score 1/10.
 - **Gate 21 engagement QC:** named receiver, self-disclosure prompt,
   no bait wording in caption/comment/audio, reply owner + first-2h
   rota, stance sampling plan, share/comment/save split or "reach only".
+
+## Source-bank additions (2026-12-15 19:11, see ../../SOURCE-BANK.md)
+- **Share object, not film (Egypt a/c):** Banque Misr song -> ~2M UGC
+  videos/40M interactions reported; FB share rate ~0.005% of YT views
+  for bank films, EBank ~6x more share-efficient on far fewer views.
+  Brief must name reusable object: sound, template, phrase, game.
+- **Unique replies (Cheng a):** templated replies waste the lift;
+  unique reply raises volume+sentiment. Timely reply to controversy
+  raises volume, lowers sentiment — staff for stance, not speed only.
+- **Negativity spiral (Dhaoui a):** sharing carries negative comments
+  too; prompt reply helps positive threads, barely dents negative.
+  Pre-write de-escalation + proof replies before launch.
+- **Denominator discipline (Buffer/Socialinsider b/c):** engagement
+  by followers vs by reach vs sends/reach are different metrics;
+  reels=comments, carousels=saves. Label formula on every report.
+- **Participation premise (EDO/Duolingo b/c):** top engagement =
+  curiosity/offer/game audience can play (9.1x median), mascot-death
+  co-authorship. Design audience's move in brief.
+- **Gate 35 engagement QC:** share object named; sends+shares+
+  comments+saves per 1k reach split (or 'views only'); unique-reply
+  rota + controversy playbook; UGC rights/consent; counter labels
+  (paid+organic views, registered vs claimed players); no weight
+  folklore (no 'share = 5x like').
