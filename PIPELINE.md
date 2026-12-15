@@ -730,3 +730,18 @@ range, never 100%, Brier-validated against real outcomes.
 
 ## Retention-by-Action wiring (Loa Vert @artgrowthclub, 2026-12-16)
 Mandatory skill: `skills/retention-by-action/SKILL.md`. Stage 2 exit: side-by-side identical-hook proof artifact when replicating a proven hook. Stage 4/plan: declare action loop (start<=1s, unresolved past midpoint, resolves at payoff), idea loop, one keyword CTA, faceless fingerprint, niche promise per video. Stage 1: platform-change urgency check with official source + expiry. Stage 9/11: cadence floor 6/week class, bank/batch, missed-day rule. Gate 24 scores unresolved-task, keyword CTA, faceless fingerprint, niche match. Keyword-for-asset allowed; empty YES bait banned.
+
+## Hourly evolve wiring 2026-12-16 01:11 EET (AI video directing 61->81)
+- Stage 4/6: seamless-or-declared directing; brand inside emotional
+  peak beat; mascot reference-sheet + anatomy check per take; Egypt
+  cultural-mediator sign-off before generation.
+- Stage 7: Gate 42 AI-directing QC — unprompted tell test, vendor-exit
+  archive (Sora shutdown rule), consent file, licence chain
+  (code/weights/detector/indemnity), camera-control test (WorldScore).
+- Tools: FramePack endpoint-first, VACE composed edit, LivePortrait
+  (detector licence trap), EchoMimicV2, SkyReels-V2, Gemini Omni Flash.
+- Measure: research/hourly-2026-12-16-0111-20-ads.md (AI-directing
+  lens: Egypt/Arab 7.1 vs global 6.9 analyst-coded; Egypt heritage/
+  mascot seat works, global AI-as-headline fails; consent+sales proof
+  unpublished both sides).
+- Next in rotation: customer-psychology (61/100, thinnest).
