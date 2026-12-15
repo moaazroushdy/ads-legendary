@@ -113,3 +113,31 @@ Iteration: one element per generation; chain edits; never regenerate whole scene
   task/audience, one fixed line (Gemini Egypt / MG / Sainsbury's).
 - **Prompt eval gate:** prompts are versioned assets — test cases assert
   CTA present, no cure claim, length, price exact (Promptfoo, TOOLS.md).
+
+## Source-bank additions (2026-12-15 09:11, ad-prompting rotation, see ../../SOURCE-BANK.md)
+- **Prompt = program, not prose (a):** DSPy signatures/modules compiled
+  against a metric beat hand-tuned strings; Self-Consistency votes over
+  diverse variants; Tree of Thoughts branches/backtracks for concepts;
+  ReAct retrieves facts between steps so claims stop hallucinating.
+  Practical stack: golden examples -> metric -> optimize -> eval gate
+  (Promptfoo/DeepEval) -> versioned registry (Langfuse).
+- **Spatial/reference conditioning beats adjectives (a):** ControlNet
+  (edges/depth/pose) locks layout; IP-Adapter/PhotoMaker lock product/
+  identity from reference images; GlyphControl shows in-image text needs
+  a glyph/layout input — Arabic headline still composited in post.
+- **Reference-role tags (b):** assign every asset a job in-prompt
+  (@Image1 = pack, preserve label; @Video1 = camera move) and disable
+  prompt-extend/auto-rewrite when exact wording/claims matter (ComfyUI/Wan).
+- **Settings are part of the prompt (a/b):** CFG 5-15 on SDXL-class
+  (higher fries, lower drifts); aspect ratio prompted natively per
+  placement, never cropped later; 480p/low-credit preview before hero
+  render (CapCut); workflow JSON + seed + model + licence = the asset.
+- **Disclosure is a platform field, not a caption afterthought (a):**
+  TikTok Shop + Google Ads require AI labels/toggles; label in the ad
+  manager from v1, overlay where required, never substitute own watermark.
+- **20-ad lesson (09:11):** cutdown-first (Amazon 20s UK 99.7M reported
+  vs 214K full film), recurring mascot/asset (Aldi Kevin, Duolingo Duo),
+  local usage occasion (Pepsi Egypt Night, Enta El Hal), product proof
+  in first 5s (EBank/Housing Bank reach without engagement), AI continuity
+  failure = comment backlash even when System1 emotion scores top
+  (Coca-Cola trucks, Toys R Us). See QC Gate 28.
