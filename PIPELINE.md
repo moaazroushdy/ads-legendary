@@ -462,3 +462,21 @@ any gate below is an internal target vs your own format median.
   Egypt/Arab 4.6/10 vs global 7.5/10; owned 3/10 vs 9/10; credible
   metric 1/10 Egypt — views are not effectiveness).
 - Next in rotation: youtube-algorithm (20/100) / facebook-algorithm (20/100).
+
+
+## Hourly evolve wiring 2026-12-15 02:11 EET (YouTube algorithm)
+- Stage 4: packaging contract — title searchable by brand+topic (not
+  only singer name), <=3 hashtags, chapters as promises, thumbnail
+  idea before polish; inventory plan (teaser + Shorts cuts + extended
+  + playlist) approved before production, not after.
+- Stage 7/9: Gate 19 YouTube QC — CTR read within traffic source,
+  end-screen space + next-video path, paid cut clears engaged-view
+  threshold (5s Shorts / 10s in-stream), co-release so brand channel
+  captures search (Khatfoony 80.7M artist vs 6.76M brand lesson).
+- Stage 10: judge engaged views/completion/shares vs own median;
+  counters labelled paid+organic; Brand Lift only at qualifying
+  budget, Reach Planner as range.
+- Measure: research/hourly-2026-12-15-0211-20-ads.md (YouTube lens:
+  Egypt/Arab 5.2/10 vs global 7.2/10; credible metric 1/10 vs 4/10;
+  commerce path 0/10 Egypt).
+- Next in rotation: facebook-algorithm (20/100) / engagement-share-comment (23/100).
