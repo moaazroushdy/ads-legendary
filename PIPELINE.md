@@ -551,3 +551,13 @@ range, never 100%, Brier-validated against real outcomes.
 - Measure: research/hourly-2026-12-15-0611-20-ads.md (visual lens;
   Egypt/Arab 7.30 vs global 8.78, analyst-coded).
 - Next in rotation: pdca-quality (29/100, thinnest). Gate 26 offer honesty wired 2026-12-15 07:11.
+
+## Hourly evolve wiring 2026-12-15 11:11 EET (Customer psychology 37->61)
+- Stage 2/4: COM-B/Fogg bottleneck diagnosis before creative; provincial
+  norms + identity congruence; if-then close + present-bias reward.
+- Stage 7: Gate 30 psychology QC — defaults/sludge/dark-pattern audit,
+  action-is-the-product, vampire test, verifiable social proof.
+- Measure: research/hourly-2026-12-15-1111-20-ads.md (psychology lens:
+  Egypt identity/fluency strong, purchase bridge missing; global winners
+  make customer do the product inside the ad).
+- Next in rotation: ai-video-directing (37/100, thinnest).
