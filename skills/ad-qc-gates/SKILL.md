@@ -210,3 +210,19 @@ validate organic rules.
       reconciled to a primary source or removed from the deck
 - [ ] Account judged by median views + likes/video, not followers
       or single outlier (Scrub Daddy vs Ryanair pattern)
+
+## Gate 30 — Psychology diagnosis + defaults/sludge + vampire (2026-12-15 11:11)
+- [ ] Bottleneck named (COM-B / Fogg B=MAP); fix matches it — no
+      motivation ad for a friction/opportunity problem
+- [ ] Default = honest best option pre-selected; sludge audit passed on
+      every funnel step; no dark pattern (FTC 2022 / deceptive.design list:
+      fake scarcity, fake social proof, confirmshaming, hidden costs)
+- [ ] Social proof provincial + verifiable (local, situation-matched,
+      selection rule shown); generic counts alone = weak, flagged
+- [ ] Action-is-the-product: one 10-second action named (use/buy/check/
+      share/install) or ad labelled awareness-only; intent/purchase
+      measured separately from views
+- [ ] Vampire test: unbranded recognition beats nearest rival/star;
+      identity exclusion ("against me" segment) named and decided
+- [ ] Close = if-then step + immediate reward/commitment; peak + end
+      designed; folk constants banned (loss 2.25x, choice-overload law)
