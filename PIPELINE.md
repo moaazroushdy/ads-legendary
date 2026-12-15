@@ -480,3 +480,19 @@ any gate below is an internal target vs your own format median.
   Egypt/Arab 5.2/10 vs global 7.2/10; credible metric 1/10 vs 4/10;
   commerce path 0/10 Egypt).
 - Next in rotation: facebook-algorithm (20/100) / engagement-share-comment (23/100).
+
+
+## Hourly evolve wiring 2026-12-15 03:11 EET (Facebook algorithm)
+- Stage 4/6: distinct-concept count declared (GEM/Andromeda: creative
+  is targeting); caption relevant <=5 hashtags no bait; save-version +
+  Group/community path planned with hero asset, not after.
+- Stage 7/9: Gate 20 Facebook QC — exit-prevention first 2s, named
+  private-share receiver, brand early in joke/product/price, CAPI
+  dedupe (event_name+event_id) checked, ads created PAUSED + placement
+  preview QA, propose/apply for any agent write (official Ads MCP first).
+- Stage 10: judge shares+comments+saves/1k reach + completion vs own
+  median; publish Facebook split, not cross-platform counter; learning
+  discipline ~50 events/week or consolidate, batch edits only.
+- Measure: research/hourly-2026-12-15-0311-20-ads.md (Facebook lens:
+  Egypt/Arab 4.8/10 vs global 7.7/10; save 0/10, group 0/10 Egypt).
+- Next in rotation: engagement-share-comment (23/100) / competitor-analysis (23/100).
