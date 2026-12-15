@@ -661,3 +661,19 @@ range, never 100%, Brier-validated against real outcomes.
   lens: Egypt/Arab 5.4 vs global 7.6 analyst-coded; Egypt buys views,
   global designs participation; song/UGC beats film).
 - Next in rotation: offers-sales-closing (48/100, thinnest).
+
+## Hourly evolve wiring 2026-12-15 20:11 EET (Offers 48->77)
+- Stage 3/4: fixed number before %, stack layers each numbered,
+  final price readable 1s; pricing (tiers/value metric) split from
+  offers (stack/guarantee/payment plan); trial length tested,
+  post-trial price same screen.
+- Stage 7/9: Gate 36 offer QC — no up-to-% alone, prior-price
+  >=30d basis, all-in total, Triple-Zero terms beside number,
+  gamification conditions pre-play, guarantee dimension + Egypt
+  14d law, COD WhatsApp confirmation + RTO margin, BNPL total.
+- Stage 9 closing: <=5min first reply, same-day recap/next step,
+  group content for buying group, LAER + pilot close.
+- Measure: research/hourly-2026-12-15-2011-20-ads.md (offer lens:
+  Egypt/Arab 7.8 vs global 8.2 excl Temu 2/10; fixed number and
+  risk reversal win, up-to-90% loses).
+- Next in rotation: pdca-quality (51/100, thinnest).
