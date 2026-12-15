@@ -519,3 +519,20 @@ Gate 22: proof asset + legal check + separate defensibility score +
 commerce step. Library blanks outside EU never read as rival absence.
 
 Gate 23: Shorts stuck diagnosis — any Short stalling ~1K runs `skills/shorts-stuck-diagnosis` (shown-in-feed/VVSA/engaged/APV/curve) before rework or re-upload; one variable fixed per next upload.
+
+## Gate 24: Viral probability + persona (2026-12-15, user order)
+Before ANY upload or ad spend: (1) persona sheet per video
+(`skills/audience-persona-per-video`) written before the script — who,
+generation, dialect/words that work and to avoid, pain/desire/objections,
+named share recipient; (2) `skills/viral-probability-gate` rubric scored
+with evidence lines + `measure_video.py` on the rendered file (cuts, shot
+median/P90/CV, visual-change interval, longest static stretch, loudness,
+plan-vs-actual ±0.25s); (3) honest probability RANGE calibrated to the
+channel base rate (bounded multiplier, 35% pre-publish cap, never fake
+certainty); verdict ≥75 publish, 60–74 fix one variable, <60 or any
+evidence-(a) failure reject. No paid spend below 75. Prediction logged
+every upload; Brier-calibrated after 30–50; post-publish diagnosis via
+Gate 23 shorts-stuck-diagnosis. Precise timing spec: proposition ≤3s,
+first state change ≤1.0s story/≤0.8s ad, pattern interrupt every 2–4s,
+static stretch ≤3s, caption ≤17 CPS — state/meaning change beats cutting;
+"cut every 1.4s" is folklore, rejected.
