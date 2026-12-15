@@ -196,3 +196,17 @@ validate organic rules.
       without engagement risk (Egypt bank pattern)
 - [ ] AI disclosure set in-platform (TikTok toggle / Google label),
       not only caption; comment-backlash scan at 24-48h (Gate 27)
+
+## Gate 29 — TikTok early branding + claim expiry (2026-12-15 10:11)
+- [ ] Brand in-scene within 2s (sonic asset / fluent character /
+      product in use); logo overlay alone = fail (System1 a)
+- [ ] Frame-0 on-screen text carries the hook (text-first fixation b);
+      platform-native grammar, not polished TV cutdown
+- [ ] Search intent declared (inspiration..purchase, WARC a) and
+      proof/price presence matches it
+- [ ] Every algorithm threshold cited is dated and re-tested on own
+      account; folklore completion % never gates spend (SIGIR a)
+- [ ] Secondary metrics that conflict (Trident 2.4% vs 2,377%) are
+      reconciled to a primary source or removed from the deck
+- [ ] Account judged by median views + likes/video, not followers
+      or single outlier (Scrub Daddy vs Ryanair pattern)
