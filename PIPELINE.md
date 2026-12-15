@@ -594,3 +594,17 @@ range, never 100%, Brier-validated against real outcomes.
   attention, global owns asset).
 - Next in rotation: character-persona / youtube-algorithm /
   facebook-algorithm (40/100 each).
+
+## Hourly evolve wiring 2026-12-15 15:11 EET (Character/persona 40->70)
+- Stage 3: character bible adds ownership-after-contract, deletion
+  test, supporter-vs-controller role, persona evidence level
+  (proto/qualitative/statistical), buyer-vs-user casting.
+- Stage 5/6: character lock stack licence-checked (IP-Adapter
+  Plus-Face/Apache LoRA/paid Flow-Kling; InsightFace + FLUX dev banned
+  for paid ads without licence); voice ID locked in character sheet.
+- Stage 7: Gate 31 character ownership + attribution leak + number
+  audit (source/platform/date/type; never sum platforms).
+- Measure: research/hourly-2026-12-15-1511-20-ads.md (character lens;
+  Egypt/Arab 6.34 vs global 8.13 analyst-coded; Egypt wins views,
+  global owns character).
+- Next in rotation: youtube-algorithm / facebook-algorithm (40/100).
