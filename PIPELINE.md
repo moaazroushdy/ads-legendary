@@ -649,3 +649,15 @@ range, never 100%, Brier-validated against real outcomes.
   lens: Egypt/Arab 6.2 vs global 7.1 analyst-coded; Egypt wins SOV
   250-334M views, loses contrast/commerce).
 - Next in rotation: engagement-share-comment (43/100, thinnest).
+
+## Hourly evolve wiring 2026-12-15 19:11 EET (Engagement 43->69)
+- Stage 4: brief names share object (sound/template/phrase/game) +
+  audience's move; send-to-named-person line; format by signal
+  (reel=comment/send, carousel=save).
+- Stage 7/10: Gate 35 engagement QC — per-1k-reach split, unique-
+  reply rota, controversy playbook, UGC consent, counter labels,
+  no share-weight folklore.
+- Measure: research/hourly-2026-12-15-1911-20-ads.md (engagement
+  lens: Egypt/Arab 5.4 vs global 7.6 analyst-coded; Egypt buys views,
+  global designs participation; song/UGC beats film).
+- Next in rotation: offers-sales-closing (48/100, thinnest).
