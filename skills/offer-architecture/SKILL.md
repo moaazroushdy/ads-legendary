@@ -90,3 +90,43 @@ terms writable in one sentence or they do not ship.
   explicit price trade-off. Reach without offer (<5/10: Ramadan brand
   films, viral global) needs an attached offer layer before it counts
   as a selling ad.
+
+## Source-bank additions (2026-12-15 20:11, see ../../SOURCE-BANK.md)
+- **Fixed number > % (20-ad offer lens):** McDonald's $5, Domino's
+  $6.70, B.TECH coupon 1,300 EGP beat 'up to 80-90%' (noon/Breadfast
+  weakest anchor honesty). Egypt/Arab avg 7.8, global 8.2 excl Temu
+  2/10 ethics case (Korea fine reported). Stack layers each with own
+  number (Amazon.eg 9, Samsung 8) but final price must be readable
+  in 1s or stack becomes sludge.
+- **Anchor law, not taste (a):** EU Omnibus: prior price = lowest
+  >=30d; FTC junk-fees/dark-patterns: all-in total upfront, fake
+  countdown = enforcement. Egypt Law 181/2018 synthesis: full price
+  incl shipping pre-contract, 14d return — verify primary text.
+- **Charm pricing weak (a):** meta-analysis bias-corrected purchase
+  g=-0.01; $9 endings help new/limited-info, hurt with Sale cue.
+  Partitioned pricing lifts demand by hiding total — banned here.
+- **Guarantee by dimension (a):** leniency meta: money/effort drives
+  purchase, time/exchange cuts returns, scope raises returns.
+  MBG alone no demand effect in 2 RCTs (2025) — pair with reference
+  price/brand/certification matching the actual fear. Costco 10/10:
+  membership refund anytime = decision with zero downside.
+- **Checkout is offer (a):** Baymard 70.22% abandonment, extra costs
+  top reason; guest checkout first. Egypt COD 45-70% range,
+  first-attempt failure ~20-35% (b) — WhatsApp confirmation before
+  shipping is part of offer economics, RTO priced in.
+- **Trial design (a):** RevenueCat 115k apps: hard paywall 10.7% vs
+  freemium 2.1% Day-35; 17-32d trials convert best; 55.4% of 3-day
+  cancels Day 0. Post-trial price on same screen (Spotify 9/10),
+  reminder timeline (Duolingo day5/day7).
+- **Pricing vs offers split (coreyhaines MIT, in ad-prompting bank):**
+  pricing = packaging/value-metric/price-point (SaaS tiers 2-3x top);
+  offers = stack/bonus/guarantee/payment plan (services/high-ticket).
+  Van Westendorp = directional, never proof. Sponsored mentions in
+  that repo are not neutral recommendations.
+- **Gate 36 offer QC:** no 'up to X%' alone — final price or
+  before/after example same size; prior-price basis >=30d documented;
+  all-in total incl shipping/fees; Triple-Zero terms (late/early
+  fees) beside number; post-trial/renewal price same screen;
+  gamification win conditions before play (Temu fine); guarantee
+  dimension named + Egypt 14d law matched; COD confirmation + RTO
+  margin; BNPL total disclosed, bundle clears provider minimum.
