@@ -6,7 +6,7 @@ Seeded 2026-12-14 from repo research files first, then web search.
 **No padding: only URLs that appeared verbatim in repo files or search
 results. No invented, guessed, or dead links.**
 
-## Counts (2026-12-15, hourly evolve 10:11 EET: tiktok-algorithm +21)
+## Counts (2026-12-15, hourly evolve 11:11 EET: customer-psychology +24)
 
 | # | Topic | Count | Remaining to 100 | File | Related skill |
 |---|-------|------:|-----------------:|------|---------------|
@@ -15,7 +15,7 @@ results. No invented, guessed, or dead links.**
 | 3 | Visual science / framing | 40 | 60 | [research/source-bank/visual-science-framing.md](research/source-bank/visual-science-framing.md) | skills/visual-neuroscience-framing |
 | 4 | Character / persona | 40 | 60 | [research/source-bank/character-persona.md](research/source-bank/character-persona.md) | skills/character-and-format-fingerprint |
 | 5 | Offers / sales closing | 48 | 52 | [research/source-bank/offers-sales-closing.md](research/source-bank/offers-sales-closing.md) | skills/offer-architecture + skills/sales-closing-legends |
-| 6 | Customer psychology | 37 | 63 | [research/source-bank/customer-psychology.md](research/source-bank/customer-psychology.md) | skills/customer-psychology-desire |
+| 6 | Customer psychology | 61 | 39 | [research/source-bank/customer-psychology.md](research/source-bank/customer-psychology.md) | skills/customer-psychology-desire |
 | 7 | AI video directing | 37 | 63 | [research/source-bank/ai-video-directing.md](research/source-bank/ai-video-directing.md) | skills/ai-video-ad-directing |
 | 8 | YouTube algorithm | 40 | 60 | [research/source-bank/youtube-algorithm.md](research/source-bank/youtube-algorithm.md) | skills/youtube-algorithm-viral |
 | 9 | TikTok algorithm | 57 | 43 | [research/source-bank/tiktok-algorithm.md](research/source-bank/tiktok-algorithm.md) | skills/tiktok-algorithm-viral |
@@ -23,7 +23,7 @@ results. No invented, guessed, or dead links.**
 | 11 | Competitor analysis | 43 | 57 | [research/source-bank/competitor-analysis.md](research/source-bank/competitor-analysis.md) | skills/competitor-ad-analysis |
 | 12 | PDCA / quality | 51 | 49 | [research/source-bank/pdca-quality.md](research/source-bank/pdca-quality.md) | skills/quality-monitoring |
 | 13 | Marketing plan / strategy | 39 | 61 | [research/source-bank/marketing-plan-strategy.md](research/source-bank/marketing-plan-strategy.md) | skills/marketing-plan |
-| | **TOTAL** | **569** | **731** | | |
+| | **TOTAL** | **593** | **707** | | |
 
 Entry format (every row, no exceptions):
 `name | type (official doc/book/expert/video/paper/tool/repo) | essence 1–2 lines | grade a/b/c | URL`
