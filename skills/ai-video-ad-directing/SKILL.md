@@ -123,3 +123,49 @@ description: Direct AI video ads (UGC + cinematic) — prompting, camera languag
   temporal flicker, motion smoothness, dynamic degree, prompt consistency —
   scored separately per clip; credit budget per shot (Runway reported
   12 credits/s Gen-4.5; BYD Egypt 47 takes/50s practitioner-reported).
+
+## 11. Directing upgrades (2026-12-15 12:11, 20-ad measure + official docs)
+- **AI in exactly one seat:** previs-only (OpenAI SB: Sora previs, human
+  animation final), volume/versioning only (Almarai 25->1,200+), world/
+  impossible only (NBE/Jirian/B-Laban live comedy + AI effects), deliberate
+  chaos with no continuity to break (Kalshi), or declared refusal on old
+  identity (Aerie/Anthropic). Losers: remake of a beloved icon
+  (Coca-Cola 2025, Toys"R"Us), generated human face in an emotional beat
+  (McDonald's NL pulled in 3 days, Guess/Vogue), missing visible craft in
+  a craft-selling brand (Valentino bag vs Vans film).
+- **Beloved-icon gate:** AI remake of an emotionally loved asset is banned
+  by default; exception needs shot-by-shot continuity audit (Coca-Cola
+  truck same in only 2/11 shots, reported) + social-sentiment pre-test
+  beside emotional testing (System1 5.9 stars vs 89% negative comments —
+  the two tests can disagree; believe both, ship neither blind).
+- **Performance is directed, not prompted:** Act-Two (film actor waist-up,
+  face+hands visible frame 1, start pose = character still); Aleph 2.0
+  fix-pass on real footage; Luma Modify tiers. Generated face = last resort.
+- **Multi-shot native:** Kling 3.0 Elements + per-character voice,
+  Seedance cut list in one prompt, Pika Pikaframes keyframes, Hailuo
+  bracket camera vocabulary (<=3 combined), Higgsfield optics as settings.
+  Vendor claims: test identity drift on your own character before client use.
+- **Identity governance before generation (H&M standard):** written
+  consent, model owns twin, pay per use, withdrawal right, visible label.
+  Egypt rule: resurrecting deceased icons (Soad Hosny, Umm Kulthum) without
+  documented heir rights = legal/taste risk logged in Gate 31.
+- **Brand-lock != character-lock:** Svedka locked the robot, brand match
+  7% vs 63% norm (iSpot reported). 3-second "whose ad is this?" test on
+  every AI version before publish.
+- **Price-of-product rule for AI UGC:** reported benchmarks: AI wins/
+  ties clicks under ~$100, conversion trust drops above (8% >$100, 14%
+  >$500, one benchmark; Taboola 500M+ impressions: AI CTR 0.76% vs 0.65%
+  raw, tie after strict controls; winner = AI that does not look AI).
+  Expensive product -> real human face/voice in front, AI behind.
+- **Effort is not a QC metric:** 70K clips (Coca-Cola) and 7 weeks/
+  thousands of takes (McDonald's) still failed. Gate measures output
+  (continuity, brand match, sentiment), never inputs; every cost claim
+  names exclusions (Kalshi ~$2K excludes director fee + airtime).
+- **Keep-rate budgeting:** plan ~4% keep rate (Kalshi 300-400 -> 15,
+  reported); draft cheap/local (Wan2.2 Apache-2.0, LTX-2, ComfyUI,
+  Luma Draft Mode), spend API credits on hero shots only; upscale by
+  defect (Topaz Proteus/Iris/Gaia), lip-sync repair (MuseTalk/sync.)
+  instead of regenerating.
+- **Provenance deliverable:** C2PA Content Credentials through export;
+  TikTok Shop: label AI, never alter product size/color/features —
+  supplement pack on screen = real pack, natural size.
