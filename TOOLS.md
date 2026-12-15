@@ -497,3 +497,34 @@ Runway) -> performance/fix pass (Act-Two/Aleph) -> lip-sync repair
 Workflow: plan (brand:activation + CEPs) -> Satori/Remotion templated
 variants -> CausalPy/GeoLift incrementality -> MMM (Meridian/PyMC) ->
 clvkit LTV:CAC -> Penpot brand master.
+
+## Visual framing / design tools (2026-12-15 14:11 EET)
+- TranSalNet (MIT reported, verify licence file) — saliency heatmap
+  pretest, CC 0.608/NSS 1.25 in MediaAttention benchmark; DeepGaze scores
+  higher but NO licence = research only, never commercial. UNISAL
+  Apache-2.0 alternative. https://github.com/LJOVO/TranSalNet
+- smartcrop.js (MIT) — content-aware crop (edges/skin/saturation/thirds)
+  for 1:1/4:5/9:16 variants; add face box as boost.
+  https://github.com/jwagner/smartcrop.js
+- sharp/libvips (Apache-2.0/LGPL) — batch resize/crop, strategy
+  `attention` for faces, `entropy` for product detail; safe-zone overlays.
+  https://github.com/lovell/sharp
+- culori (MIT) OKLCH palette/DeltaE + Adobe Leonardo (Apache-2.0, but
+  apca-w3/colorparsley deps restrict closed/non-web embedding) —
+  contrast-target palettes WCAG+APCA. Gate: text >=4.5:1, large >=3:1.
+  https://discovergit.app/repo/danburzo/culori ·
+  https://deepwiki.com/adobe/leonardo/2-packages
+- NanoThumbnail (MIT code, needs paid Gemini API key) — feed preview +
+  safe-zones + Test & Compare export 1280x720 <2MB; fork variant, change
+  one variable. https://github.com/yoanbernabeu/NanoThumbnail
+- rembg (MIT code) WARNING default BRIA RMBG-2.0 = CC BY-NC non-commercial;
+  explicitly select `birefnet-general`/`u2net` for ads.
+  https://github.com/danielgatis/rembg · BiRefNet (MIT, avoid unlicensed
+  DIS5K checkpoint) https://github.com/ZhengPeng7/BiRefNet
+- Real-ESRGAN (BSD-3) 4x upscale rescue; Upscayl AGPL-3.0 internal only.
+  Never upscale garbled Arabic text into fake legibility — re-set type.
+  https://github.com/xinntao/Real-ESRGAN
+- Fontora (MIT code, fonts OFL/Apache per family, verify Arabic support)
+  variable-font specimens/pairings. https://github.com/KurutoDenzeru/fontora
+Workflow: rembg/BiRefNet cutout -> sharp attention crops -> Leonardo/culori
+contrast gate -> TranSalNet heatmap -> NanoThumbnail safe-zone/feed preview.
