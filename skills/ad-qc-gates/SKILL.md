@@ -291,3 +291,11 @@ validate organic rules.
   engagement rate banned as brand KPI; attention metric validated by lift.
 - FAIL: tactics-first plan, celebrity-owned asset with no transfer plan,
   performance-only budget with no future-buyer line.
+
+## Gate 41 — Retention-by-action + contrast-proof QC (Loa Vert @artgrowthclub teardown 2026-12-16)
+- [ ] Unresolved physical/visual task runs parallel to narration and resolves only at payoff (retention by action); task is story-true, not destruction bait
+- [ ] Frame 0 contrast/proof legible muted <1s; every counter ours/sourced/labelled, screenshots never causal proof
+- [ ] Platform-change claim verified official source + date; no unverified "secret/hack"
+- [ ] Idea traced to search/viewer question or proven-format log; fingerprint asset recognisable without channel name
+- [ ] Exactly one next step (one keyword OR one choice question) matched to bio/pinned comment
+- [ ] Portfolio rule: median + hit-rate tracked, winner gets sequel with one variable changed, loser premise killed/reworked
