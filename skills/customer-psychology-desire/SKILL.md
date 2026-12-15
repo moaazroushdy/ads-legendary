@@ -63,3 +63,36 @@ each with a truthful answer placed in ad, landing, or follow-up.
 - JTBD (Christensen, HBR): segment by circumstance/struggle, not demographics —
   the same person hires different products in different moments.
   https://hbr.org/2016/09/know-your-customers-jobs-to-be-done
+
+## Source-bank additions (2026-12-15 11:11, see ../../SOURCE-BANK.md)
+- **Diagnose before persuading (COM-B + Fogg B=MAP, a):** brief names the
+  bottleneck — Capability / Opportunity / Motivation, Ability vs Prompt —
+  and the fix must match it. A motivation ad cannot fix friction/opportunity.
+- **Defaults + sludge audit (Johnson & Goldstein 2003; Sunstein 2022, a):**
+  pre-select the honest best option; audit every funnel step for sludge.
+  Friction added against exit/cancellation = dark pattern (FTC 2022) — banned.
+- **Provincial norms + identity congruence (Goldstein et al. 2008;
+  Oyserman 2010, a):** local situation-matched proof ("mothers in Giza")
+  beats generic counts; frame difficulty as identity proof, not barrier.
+- **Close with if-then + pay present bias now (Gollwitzer meta 2025;
+  Laibson 1997, a):** concrete when/where/how step + immediate small reward
+  or commitment device; future-self intentions reverse at action moment.
+- **Honest effect sizes (a):** loss lambda ~1.31 not 2.25 constant;
+  choice overload mean ~0 (guide choice, don't blindly cut); decoy only
+  near indifference; mere-exposure inverted-U — rotate before wear-out;
+  peak-end r=.581 but ending won't rescue bad experience; fluency = liking.
+- **Action-is-the-product (20-ad measure 2026-12-15):** winners made the
+  customer DO the product inside the ad (Duolingo lesson, KitKat code check,
+  Visa "walla Visa?", Naqla install-as-identity, Gap dance, Wrapped share).
+  No 10-second action = awareness only, label it so. Egypt gap: huge song
+  views, no published purchase bridge (Banque Misr/NBE/Orange).
+- **Vampire/misattribution test:** show unbranded, ask "whose ad?" — Pepsi
+  polar bear: 44% said Coca-Cola (Pollfish n=400) vs 88-90% recognition
+  (System1/iSpot) — conflict itself is the lesson; rival/star/joke can steal
+  memory (B.Laban vs El Abd backlash). Rebind assets if rival wins.
+- **Verifiable social proof:** real reviews with selection rule shown
+  (Dove "first 50 Reddit reviews", incl. negative), documented queues/
+  sellouts, UGC — never uncheckable "people love us".
+- **Identity without uncalculated exclusion:** name who feels "this is me"
+  AND "this is against me" pre-launch (American Eagle: new customers +
+  foot-traffic decline); polarization is a measured decision, not surprise.
