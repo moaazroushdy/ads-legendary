@@ -126,3 +126,22 @@ Hilton/Deepika Reel: 1.9B views, rubric score 1/10.
   Design the arousal spike, then give it a STEPPS receiver. https://psycnet.apa.org/record/2012-07681-005
 - Jenny Hoyos: visual 1s hook + foreshadowed payoff + visible progress
   (timer/list/counter) + loop ending. Progress you can SEE holds retention.
+
+## Source-bank additions (2026-12-15 04:11, see ../../SOURCE-BANK.md)
+- **Two-relevance share (Cosme a):** self-relevant + other-relevant both
+  needed. Brief names broadcast identity line AND DM receiver line.
+- **Self-disclosure reward (Tamir a):** ask personal experience, not
+  opinion. "What did you do when...?" > "Agree? comment YES" (bait).
+- **Broadcast, not chain (Goel a):** cascades shallow; popularity =
+  largest broadcast. Forecast seed x share-rate, never viral chain.
+- **Comment stance > count (Donati b, valence meta a):** opposing
+  comments raise engagement, can lower persuasion/donation. Report
+  stance mix + representative quotes with every comment count.
+- **Reply engine is system:** pin best early (Berry a), owner reply
+  lifts ranking (Meta a), reply-rate correlates +9-42% (Buffer b,
+  correlation). Video-reply/duet/stitch = next content, rights checked.
+- **Sends/reach (Mosseri c synthesis):** track sends/reach for
+  non-followers; no official multiplier exists — ban "share=5x like".
+- **Gate 21 engagement QC:** named receiver, self-disclosure prompt,
+  no bait wording in caption/comment/audio, reply owner + first-2h
+  rota, stance sampling plan, share/comment/save split or "reach only".
