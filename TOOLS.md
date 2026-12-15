@@ -460,3 +460,40 @@ friction audit -> GrowthBook/PostHog disciplined A/B -> Formbricks VoC.
 Workflow: local draft (Wan/LTX/ComfyUI) -> hero API shots (Veo/Kling/
 Runway) -> performance/fix pass (Act-Two/Aleph) -> lip-sync repair
 (MuseTalk/sync.) -> upscale by defect (Topaz) -> C2PA export.
+
+## Marketing-plan / templated production tools (2026-12-15 13:11 EET)
+- Vercel Satori (MPL-2.0, ~14.2K stars reported) — HTML/CSS -> SVG -> PNG,
+  no browser; one coded ad template -> hundreds of size/price/hook variants,
+  deterministic + version-controlled. Test Arabic RTL shaping before relying.
+  https://grasppy.com/radar/repo/vercel/satori/
+- Remotion (source-available licence, NOT open source; ~70-79K stars
+  reported, conflicting) — video as React components, data-parameterised
+  batch renders. Free for individuals/companies <=3 people reported; larger
+  teams pay per seat/render (verify current pricing). Team size = licence gate.
+  https://www.stork.ai/en/remotion
+- CausalPy (Apache-2.0, PyMC Labs, 1.0.0rc1 reported) — synthetic control,
+  geo lift, DiD, ITS in Python; complements GeoLift/CausalImpact when
+  randomisation impossible. https://pypi.org/project/CausalPy/1.0.0rc1/
+- ChannelAttribution (GPL-3, CRAN) — Markov k-order multi-touch attribution
+  (removal effect). Attribution != incrementality: use for digital split,
+  MMM/geo for causal decisions. GPL: use as tool, no code copy into MIT repo.
+  http://cran.auckland.ac.nz/web/packages/ChannelAttribution/index.html
+- Penpot (MPL-2.0, 63,451 stars reported) — open-source self-hostable
+  Figma alternative; brand master/design tokens in open tool, export to code.
+  https://reporadar.spreix.com/repos/penpot/penpot
+- clvkit (BSD-3 reported) — BG/NBD + Gamma-Gamma CLV, validated vs published
+  Fader/Hardie estimates; explicit margin. NOTE: classic `lifetimes` lib
+  archived 2024-06-28 — tutorials using it are stale.
+  https://pypi.org/project/clvkit/0.1.1/
+- PyMC-Marketing update: PIE module (alpha reported) predicts incrementality
+  for untested campaigns from measured-campaign corpus (Bayesian BART).
+  https://github.com/pymc-labs/pymc-marketing
+- Essence-only (grade c, attribution): YonasValentin/personal-brand-ops
+  (MIT) personal-brand->clients frameworks; mayanthacreates/
+  marketing-frameworks-skill evidence-rated frameworks (licence unverified —
+  check before use); ArnavPuri/designskills (MIT, 28 stars) draft-cheap ->
+  contact-sheet -> winner-expensive pattern; 1749-io/simba-mmm proprietary
+  (All Rights Reserved) — no-code MMM UX lesson only, zero code.
+Workflow: plan (brand:activation + CEPs) -> Satori/Remotion templated
+variants -> CausalPy/GeoLift incrementality -> MMM (Meridian/PyMC) ->
+clvkit LTV:CAC -> Penpot brand master.
