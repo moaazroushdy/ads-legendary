@@ -52,3 +52,24 @@ Each retargeting ad answers ONE named objection from real calls (outreach-gtm lo
 - Pharma/doctor selling: evidence and patient value only — no inducements, no off-label claims, no bribes.
 - Guarantees honoured exactly as written; terms a buyer would feel tricked by are rewritten before use.
 - Diploma-site material studied and rewritten in own words with attribution (moaazeng/market_deploma, no licence found — see ../../SOURCES.md).
+
+## Source-bank additions (2026-12-15 20:11, see ../../SOURCE-BANK.md)
+- **Speed closes (a):** InsideSales 5.7M leads: 8x conversion in
+  first 5 min; Gong 103,600 deals: follow-up <24h +14% win, 5-10h
+  sweet spot, action items 100% = +20% win. SLA: first reply <=5min
+  WhatsApp, same-day recap with next step + date.
+- **Sell to group (a):** Gartner 632 buyers: consensus 2.5x
+  high-quality deal; group-relevant content +20% consensus,
+  individual -59%. Gong: CXO involvement doubled win (2022);
+  fastest closers discuss next steps 53% more. MEDDPICC scorecard +
+  Mutual Action Plan (owners/dates) for doctor/pharmacy deals.
+- **Anchor with BATNA, not ego (a):** Harvard PON: strong-BATNA
+  anchors first; Maaravi: extreme anchor wins deal, kills repeat.
+  First price only after value frame + walk-away known.
+- **LAER + 4 closes (shawnpang MIT repo, stale, adapted):** Listen-
+  Acknowledge-Explore-Respond; Summary (pain in numbers + 'what
+  stops us starting?'), Timeline (back from buyer date), Pilot
+  (small start, prove), Founder. Pilot = entry box for supplements.
+- **WhatsApp Egypt (b):** 31.8% bought via WhatsApp groups, 61.7%
+  Facebook pages (MCIT/CAPMAS via secondary). Catalog + quick
+  replies + opt-in; price shown, never 'price in DM' games.
