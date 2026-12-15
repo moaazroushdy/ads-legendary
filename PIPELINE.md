@@ -496,3 +496,17 @@ any gate below is an internal target vs your own format median.
 - Measure: research/hourly-2026-12-15-0311-20-ads.md (Facebook lens:
   Egypt/Arab 4.8/10 vs global 7.7/10; save 0/10, group 0/10 Egypt).
 - Next in rotation: engagement-share-comment (23/100) / competitor-analysis (23/100).
+
+## Hourly evolve wiring 2026-12-15 04:11 EET (Engagement/share/comment)
+- Stage 4: two-relevance brief (identity broadcast + named DM receiver),
+  self-disclosure comment prompt, reply-engine plan (pin/reply/video-
+  reply/duet) declared before production.
+- Stage 7: Gate 21 engagement QC — no bait caption/comment/audio,
+  brand load-bearing (remove brand -> collapse?), save utility or
+  ritual reuse named, UGC rights/disclosure, reply rota first 2h.
+- Stage 10: sends/reach + shares/comments/saves per 1k + comment
+  stance mix vs own median; impressions banned as headline; no split
+  = label "reach only". Broadcast seed x share-rate forecast (Goel).
+- Measure: research/hourly-2026-12-15-0411-20-ads.md (engagement lens:
+  Egypt/Arab 5.6/10 vs global 8.8/10; reply engine Egypt 1/10).
+- Next in rotation: competitor-analysis (23/100) / visual-science (23/100).
