@@ -636,3 +636,16 @@ range, never 100%, Brier-validated against real outcomes.
   NBE 710M+ FB reported, loses split/save/group/CTWA design).
 - Next in rotation: competitor-analysis / engagement-share-comment
   (43/100 each, thinnest).
+
+## Hourly evolve wiring 2026-12-15 18:11 EET (Competitor 43->69)
+- Stage 2/3: teardown adds logo-swap test (one unswappable asset/
+  policy/CEP), vendor-mortality export (MagicBrief closed reported),
+  plan-gating/Egypt-coverage check before buying spy tools.
+- Stage 7: Gate 34 competitor QC — proof file (like-for-like basis,
+  terms, consent/opt-out, dramatisation label) before any named-
+  rival/comparative claim; commerce step enemy->action->data with
+  redemption metric; spend/traffic estimates labelled modelled.
+- Measure: research/hourly-2026-12-15-1811-20-ads.md (competitor
+  lens: Egypt/Arab 6.2 vs global 7.1 analyst-coded; Egypt wins SOV
+  250-334M views, loses contrast/commerce).
+- Next in rotation: engagement-share-comment (43/100, thinnest).
