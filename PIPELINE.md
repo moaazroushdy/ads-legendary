@@ -517,3 +517,5 @@ CEP linkage audit (you vs rivals) + asset fame/uniqueness vs
 benchmarks (26%/54% avg). Comparative/enemy creative must pass
 Gate 22: proof asset + legal check + separate defensibility score +
 commerce step. Library blanks outside EU never read as rival absence.
+
+Gate 23: Shorts stuck diagnosis — any Short stalling ~1K runs `skills/shorts-stuck-diagnosis` (shown-in-feed/VVSA/engaged/APV/curve) before rework or re-upload; one variable fixed per next upload.
