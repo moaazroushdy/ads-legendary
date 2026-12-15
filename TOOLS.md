@@ -781,3 +781,33 @@ low-res single-variable retries -> editor composites CTA/price/Arabic.
   https://ai.tn/mcp/com-hasdata--tiktok-shop
 Workflow: listening log -> creator waves -> Spark winners ->
 search/messaging conversion -> LIVE objection mining -> next hook.
+
+## AI video directing tools (2026-12-16 01:11 EET)
+- lllyasviel/FramePack — endpoint-first anti-drifting I2V, minute-long
+  on ~6GB VRAM; code Apache-2.0, HunyuanVideo weights licence separate.
+  Workflow: lock final frame -> generate toward it -> drift QC/section.
+  https://github.com/lllyasviel/FramePack
+- ali-vilab/VACE (Wan2.1-VACE 1.3B/14B, Apache-2.0) — reference-to-video
+  + video-to-video + masked edit composed in one pass; swap prop/wardrobe
+  in real plate, expand aspect. Free/local, 8-24GB+ VRAM reported.
+  https://github.com/ali-vilab/VACE
+- KwaiVGI/LivePortrait — driving-video portrait animation, stitching +
+  eye/lip retargeting; MIT code, InsightFace detectors NON-COMMERCIAL —
+  swap detector before paid ads. https://github.com/KwaiVGI/LivePortrait
+- antgroup/echomimic_v2 — audio+hand-pose half-body presenter from one
+  still + locked VO (Apache-2.0 code; verify weights + Arabic lip-sync).
+  https://github.com/antgroup/echomimic_v2
+- SkyworkAI/SkyReels-V2 — diffusion-forcing long takes/extension;
+  Skywork Community Licence (not OSI), read commercial terms first.
+  https://github.com/SkyworkAI/SkyReels-V2
+- Google Gemini Omni Flash — conversational editing + multimodal
+  referencing, reported $0.10/s; edit-loop pricing, Flow/API surfaces.
+  https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni-flash-nano-banana-2-lite/
+- Meta Movie Gen / Vibes — text-edit existing video, personalised
+  identity, synced audio; consumer surfaces, verify Egypt availability.
+  https://ai.meta.com/research/movie-gen/
+- Adobe Firefly partner models — commercially-safe/indemnity covers
+  Firefly models ONLY; partner outputs = creator's legal call.
+  https://legacy.feisworld.com/blog/adobe-firefly-partner-models-commercial-use
+Workflow: sheet/ingredient lock -> endpoint frame -> model-per-shot ->
+seamless test -> brand-at-peak check -> licence/consent log -> archive.
