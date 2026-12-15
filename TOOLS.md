@@ -730,3 +730,19 @@ Workflow: spec targets -> machine QC score + axe + caption CPS +
 ffprobe/QCTools -> hero pretest (causal > norms, panel verified) ->
 uptime monitor links -> data checks before readout -> sequential+
 CUPED readout -> DV/IAS only programmatic scale -> PDCA log.
+
+## Ad-prompting tools/repos (2026-12-15 22:11 EET)
+- ComfyUI-Prompt-Enhancer (repo, licence per weights): local GGUF VLM
+  expands brief -> model-native prompt (Qwen PE / MiniMax H3 refs).
+  https://github.com/xiaowuapple-pixel/ComfyUI-Prompt-Enhancer
+- ComfyUI-ShotWorkspace (experimental 0.2.0): storyboard -> reviewed
+  shot plan + reference prep inside ComfyUI; authoring != generation.
+  https://github.com/ai2764/ComfyUI-ShotWorkspace
+- ComfyUI-MiniMaxH3-Prompt-Writer (MIT): brief+refs -> timed prompt,
+  history/queue; strip metadata before sharing, remote API = assets leave.
+  https://github.com/duckyshell/ComfyUI-MiniMaxH3-Prompt-Writer
+- 1-photo->3-video ComfyUI workflow: keyframe plates then 3-model fan-out
+  by shot role; API/credit cost per model unverified — test low-res.
+  https://dev.to/wyun100/turn-1-product-photo-into-3-vertical-tiktok-shop-reels-ad-videos-in-parallel-with-comfyui-13gd
+Workflow: brief+facts vault -> plate lock -> model-dialect prompt ->
+low-res single-variable retries -> editor composites CTA/price/Arabic.
