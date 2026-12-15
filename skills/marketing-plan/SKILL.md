@@ -162,3 +162,26 @@ no invented sales claims. Mirror its honesty labelling in every plan.
 - **Anti-herd seasonality + ambush/crisis playbook:** evaluate off-peak
   timing explicitly (Orange Egypt summer vs Ramadan); pre-approved
   24-72h cultural-moment protocol with legal/ethical limits (Lidl, KitKat).
+
+## Source-bank additions (2026-12-16, see ../../SOURCE-BANK.md)
+- **Two-speed targeting (Ritson x Ehrenberg-Bass reconciliation):** build
+  brand with whole category (penetration/light buyers), target segments
+  only for activation; STP order diagnosis->strategy->tactics, strategy =
+  choice + sacrifice, where-to-play names who you will NOT serve.
+- **95-5 / future-buyer budget line:** estimate in-market share from buying
+  cycle; the rest of reach is memory-building judged on CEP association +
+  distinctive-asset linkage over quarters, never 2-week sales.
+- **Which power are you buying? (Kantar):** Demand Power (volume =
+  meaningful salience) vs Pricing Power (margin = meaningful difference,
+  94% of pricing power). State it in plan; salience-only growth is rare
+  (1 in 4 growers), difference is breakthrough fuel.
+- **Creative quality is a planning input (System1):** emotion + branding
+  in first 2s explains 54.6% of Brand Memory Lift; engagement rate ~0.2%.
+  Pre-test/star-rate hero creative before media scale; ESOV without
+  quality wastes share of voice.
+- **Playing-to-Win pair test:** where-to-play + how-to-win sketched as
+  complete pairs, judged by what-would-have-to-be-true; capabilities +
+  management systems must exist or the pair is fiction.
+- **Attention-priced media:** compare placements on attentive reach/CPM
+  (Nielsen/Adelaide AU, Realeyes) beside reach/frequency; validate with
+  lift/incrementality before budget moves — vendor score alone = grade c.
