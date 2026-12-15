@@ -528,3 +528,48 @@ clvkit LTV:CAC -> Penpot brand master.
   variable-font specimens/pairings. https://github.com/KurutoDenzeru/fontora
 Workflow: rembg/BiRefNet cutout -> sharp attention crops -> Leonardo/culori
 contrast gate -> TranSalNet heatmap -> NanoThumbnail safe-zone/feed preview.
+
+## Character consistency / persona tools (2026-12-15 15:11 EET)
+Licence lesson: code licence != weights licence != output licence !=
+likeness/voice rights. Traps live in weights and free tiers.
+- Flow Ingredients / Kling Elements / Runway References+Act-Two —
+  saved character per shot; free tiers watermarked/non-commercial
+  (Kling Basic, Flow free); paid = commercial, verify plan terms.
+  Kling reported identity-strongest for series; Flow cheapest tests.
+  https://hyperframes.studio/blog/ai-video-generator-character-consistency
+- Midjourney Omni Reference (--oref/--ow; legacy --cref/--cw) — stills/
+  mascot exploration; >$1M-revenue companies need Pro/Mega to own
+  outputs; public by default, Stealth Pro/Mega only.
+- IP-Adapter Plus-Face (Apache 2.0 weights) — commercial-safe local
+  identity in ComfyUI, weight ~0.8, clean face crop. Do NOT confuse
+  with FaceID. https://iimagined.ai/blog/ip-adapter-face
+- TRAP: InstantID / PuLID / IP-Adapter-FaceID — InsightFace face models
+  + checkpoints research/non-commercial only. No paid ads without
+  written licences. https://iimagined.ai/blog/instantid
+- TRAP: FLUX [dev] family incl. Kontext [dev], [klein] 9B + derived
+  LoRAs = non-commercial without BFL licence/API. SAFE: FLUX.1
+  [schnell], FLUX.2 [klein] 4B = Apache 2.0.
+  https://help.bfl.ai/articles/9272590838-self-serve-dev-license-overview-pricing
+- Character LoRA: ai-toolkit (MIT, ~12.7K stars reported) / kohya
+  sd-scripts (mostly Apache) — LoRA inherits base terms; train on
+  SDXL OpenRAIL or Apache bases; 15-30 captioned images, unique
+  trigger, caption what varies. https://www.gstars.dev/repo/ostris/ai-toolkit
+- ElevenLabs voice persona — free = non-commercial forever (even after
+  upgrade); paid = commercial; clone only with documented consent;
+  stock avatars barred from health claims.
+  https://theaivideoreport.com/elevenlabs-commercial-license/
+- HeyGen avatar presenter — free personal/non-commercial; budget
+  credits/minute by avatar tier, not headline price.
+  https://adtoolbench.com/guides/heygen-pricing
+- Rive rigged mascot state machines — runtimes royalty-free, free
+  exports splash-screened; paid seat for clean ad output. SparkToro
+  audience-persona research (Persona Builder, Business plan).
+Repos studied (essence, licence): ComfyUI GPL-3.0 node-graph =
+reproducible character workflows; tencent-ailab/IP-Adapter Apache 2.0
+separate conditioning per identity element; ostris/ai-toolkit MIT
+character as versioned config+dataset; omnichar/ComfyUI-Omnichar
+GPL-3.0 (146 stars, young) .char file = portable licensable character
+sheet standard. https://github.com/omnichar/ComfyUI-Omnichar
+Workflow: SparkToro persona -> Midjourney/IP-Adapter stills -> LoRA or
+Ingredient/Element lock -> Flow/Kling/Runway shots -> ElevenLabs voice
+ID locked in character sheet -> Rive states for web/app reuse.
