@@ -283,3 +283,40 @@ Competitor Ads Analyst scoring), kostja94/marketing-skills (MIT,
 separate evidence collection from judgement). Scraping ad libraries
 violates platform ToS even when data is public — official libraries
 are the safe route; creative copyright stays with its owner.
+
+## Visual science tools/repos (2026-12-15 06:11 EET)
+Saliency second opinions (Stage 4/7, prediction != proof): TranSalNet
+https://github.com/LJOVO/TranSalNet (transformer heatmap; MIT reported
+via MediaAttention table — verify LICENSE before commercial use;
+weaker on text-heavy posters CC 0.496 reported, compare vs UNISAL);
+SUM https://github.com/Arhosseini77/SUM (WACV 2025, conditional incl.
+commercial imagery; licence unverified repo-wide — read LICENSE,
+GPU/NVCC likely); MSI-Net
+https://huggingface.co/alexanderkroner/MSI-Net/blob/main/README.md
+(MIT confirmed, SALICON free-viewing — natural images, not ads).
+Two models agreeing = higher confidence; disagreeing = squint test.
+Paid: Attention Insight (from EUR29/mo reported, vendor accuracy
+claims c-grade, not peer-reviewed; check terms before uploading
+unreleased creative) https://www.exploreai.directory/tools/attention-insight
+Contrast: WebAIM checker (free, hex pairs, AA 4.5/3)
+https://webaim.org/resources/contrastchecker/?fcolor=000&bcolor=fff ;
+Colour Contrast Analyser CCA (free desktop eyedropper on actual
+frame pixels + colour-blind sim, GPL-3.0)
+https://vispero.com/colour-contrast-analyser/ ; Adobe Leonardo
+(generate palette FROM target ratio 3/4.5/7, Apache-2.0, deps apca-w3/
+colorparsley licence caution) https://github.com/adobe/leonardo .
+Explore only: Coolors (free/Pro reported, verify price; final pairs
+re-checked in WebAIM/Leonardo) https://veravix.com/coolors-pro-pricing/ ;
+Fontjoy (free Latin pairing; NOT for Arabic font choice — verify
+Arabic support per font) https://www.webdesignawards.io/tools/fontjoy .
+Safe-zone overlay PNG 1080x1920 free
+https://www.thumbcrafted.com/safe-zone-overlay — organic measurements
+LIGHTER than paid Meta 14/35/6; for ads always take the stricter.
+Upscale/restore cautions: Upscayl https://github.com/upscayl/upscayl
+(AGPL-3.0, some bundled models non-commercial reported, invents
+detail — thumbnails/posters only, never product label/claim);
+GFPGAN https://github.com/TencentARC/GFPGAN (README Apache-2.0 but
+LICENSE excludes StyleGAN2 NVIDIA non-commercial + DFDNet CC BY-NC-SA
+reported — not commercially clean; CodeFormer NTU S-Lab =
+non-commercial only). Face restore: blend 60-75% + grain, identity QC,
+never on testimonial/claim imagery. Essence only, no code copied.
