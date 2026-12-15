@@ -226,3 +226,18 @@ validate organic rules.
       identity exclusion ("against me" segment) named and decided
 - [ ] Close = if-then step + immediate reward/commitment; peak + end
       designed; folk constants banned (loss 2.25x, choice-overload law)
+
+## Gate 31 — Character ownership + attribution (2026-12-15 15:11)
+- [ ] Who owns the character after the contract ends? Star/creator ad
+      plants >=1 owned asset (voice/move/phrase/sidekick/mascot)
+- [ ] Deletion test: remove character, story collapses = driver;
+      unchanged = sticker, rework
+- [ ] Attribution leak: same star not fronting 2 brands same
+      season/category without hard visual/sonic differentiation;
+      correct-attribution measured, not views alone
+- [ ] Rented attention reported separately from accumulating asset;
+      every figure tagged source/platform/date/type, platforms never summed
+- [ ] Synthetic persona: stylized not near-human (uncanny), supporter
+      not controller, FTC/TikTok AI + endorsement disclosure in-content;
+      weights/free-tier licence checked (InsightFace, FLUX dev traps)
+- Next in rotation: youtube-algorithm / facebook-algorithm (40/100).
