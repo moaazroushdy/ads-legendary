@@ -279,3 +279,15 @@ validate organic rules.
 - [ ] Figure labels: platform/agency/founder/tracker/Brand-Lift/
       sales; scale needs decision-grade metric, not views/award
 - Next in rotation: customer-psychology / ai-video-directing (61/100).
+
+## Gate 40 — Strategy-before-tactics + future-buyer QC (2026-12-16 00:11)
+- Diagnosis/STP written before channel/format choice; where-to-play names
+  excluded segments; where/how pair passes what-would-have-to-be-true.
+- Brand:activation split + in-market share estimate (95-5 logic) declared;
+  brand work judged on memory/CEP/asset metrics, activation on cash CPA.
+- Plan states Demand Power vs Pricing Power; difference claim evidenced,
+  not asserted; distinctive assets registered fame x uniqueness.
+- Hero creative emotion + early-branding pre-check passed before scale;
+  engagement rate banned as brand KPI; attention metric validated by lift.
+- FAIL: tactics-first plan, celebrity-owned asset with no transfer plan,
+  performance-only budget with no future-buyer line.
