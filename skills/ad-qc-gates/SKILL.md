@@ -136,3 +136,10 @@ validate organic rules.
       Safe Zone guardrail overlay checked in Ads Manager
 - [ ] Saliency heatmap (or squint/168px proxy) hotspot = message;
       CTA/product not in predicted fog
+
+## Gate 22 — Platform text safe zones (2026-12-15, Moaaz order)
+- [ ] Any burned text: layout locked to platform-text-safe-zones MASTER box
+      (x120-888, y288-1248; below y840 x<=780) or platform-specific box
+- [ ] Captions x140-760 y990-1240 end <=y1240; disclaimer pill y880-970
+      36-44px; hook y300-560; nothing in right rail/bottom UI
+- [ ] Overlay template checked on frame 0 + caption changes; qc_safe_zones.py pass
