@@ -129,3 +129,38 @@ justified by verbatim comment language, none copying rival creative.
   asset, (2) legal check on rival name/likeness/trademark per market,
   (3) defensibility score separate from contrast, (4) commerce step.
   Mocking a loved local incumbent identity = automatic fail.
+
+## Hourly evolve 2026-12-15 18:11 EET — SOV is not contrast
+- **Logo-swap test (20-ad measure, Egypt/Arab 6.2 vs global 7.1
+  analyst-coded):** Egypt Ramadan 2026 top films 250-334M YouTube
+  views each (platform counts via adigitalboom) yet telecom/bank
+  family-song films are logo-swappable; global winners convert to
+  trial/download/receipt/policy choice. Require ONE unswappable
+  element: owned asset (Orange Diab family, Budweiser Clydesdale),
+  policy (Claude ad-free vs ad-funded AI, downloads +300%/7d
+  reported), or CEP (Wadi Degla life-stage, score 8).
+- **Proof-file before comparative claim (a):** T-Mobile vs Verizon
+  preliminary injunction 2026 (promo-vs-standard, ancillary benefits
+  = apples-to-oranges) + Ring Search Party backlash (~50% negative
+  reported) vs Anthropic dramatisation risk. Pre-launch audit:
+  like-for-like basis, terms clear/conspicuous, consent/opt-out,
+  dramatisation label. FTC: naming rivals encouraged only truthful/
+  substantiated. Thompson & Hamilton: comparative wins analytical
+  mindset, imagery favours noncomparative. No proof file = no claim.
+- **Commerce-step as competitor weapon:** Domino's rival-receipt =
+  free pizza (5 chains), Slack/MrBeast product-under-load trial,
+  Liquid Death sell-out 14min reported, Vodafone Egypt gift-share
+  mechanic = local template. Require enemy -> action -> captured
+  data; publish redemption/conversion, not views only.
+- **Vendor mortality + plan-gating:** MagicBrief shut 31 Jul 2026
+  reported (Canva Grow successor) — export swipe files quarterly,
+  never sole-source intel. BigSpy/Foreplay/Atria: competitor
+  tracking/TikTok gated to higher tiers reported; verify plan,
+  Egypt coverage, data provenance before buying. All spend/traffic
+  tools (Semrush AdClarity, Similarweb, SpyFu, MediaRadar, Adbeat)
+  = modelled estimates, label.
+- **Egypt pressure context (a, reported):** IAB MENA Egypt digital
+  +23.1% fastest growth 2025; DataReportal 98.2m internet / 51.6m
+  social identities. Rising auction = dull creative tax rises
+  (System1 Cost of Dull, modelled); score rivals emotion+asset,
+  not claims alone. Gate 34 below.
