@@ -510,3 +510,10 @@ any gate below is an internal target vs your own format median.
 - Measure: research/hourly-2026-12-15-0411-20-ads.md (engagement lens:
   Egypt/Arab 5.6/10 vs global 8.8/10; reply engine Egypt 1/10).
 - Next in rotation: competitor-analysis (23/100) / visual-science (23/100).
+
+## Hourly evolve 2026-12-15 05:11 EET — competitor wiring
+Stage 1 census adds: share-of-search (same-window Trends set) +
+CEP linkage audit (you vs rivals) + asset fame/uniqueness vs
+benchmarks (26%/54% avg). Comparative/enemy creative must pass
+Gate 22: proof asset + legal check + separate defensibility score +
+commerce step. Library blanks outside EU never read as rival absence.
