@@ -320,3 +320,15 @@ LICENSE excludes StyleGAN2 NVIDIA non-commercial + DFDNet CC BY-NC-SA
 reported — not commercially clean; CodeFormer NTU S-Lab =
 non-commercial only). Face restore: blend 60-75% + grain, identity QC,
 never on testimonial/claim imagery. Essence only, no code copied.
+
+## Offer / pricing tools (2026-12-15 07:11)
+- pricesensitivitymeter (R, Van Westendorp WTP survey: optimal price
+  point/range; MIT licence per CRAN PDF; free) — run BEFORE setting
+  anchor/tiers https://debian.muug.ca/mirror/mirror/cran/web/packages/pricesensitivitymeter/pricesensitivitymeter.pdf
+- GrowthBook (A/B price/offer tests, flags; Starter free <=3 users,
+  Pro $40/seat/mo reported, open-source self-host free; re-verify)
+  https://www.growthbook.io/pricing
+- Evan Miller A/B sample-size calculator (free; prevents underpowered
+  price tests/peeking) https://www.evanmiller.org/announcing-evans-awesome-ab-tools.html
+Workflow: WTP survey -> tier/default design -> powered A/B -> margin
+check. No tool output overrides Gate 26 honesty checks.
