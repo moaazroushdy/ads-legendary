@@ -365,3 +365,19 @@ except ee/), Promptfoo (MIT), Real-ESRGAN (BSD-3). New:
   cleared BiRefNet variant + licence in the production log.
 Essence only, no code copied; star counts reported, re-verify licences
 before commercial use.
+
+### Prompt orchestration & eval
+- DSPy https://github.com/stanfordnlp/dspy — MIT ~39.5k★ reported; programmatic prompt optimization against metrics; cost = model tokens; step: pre-production copy/script tuning. Caution: overfit risk.
+- Langfuse https://github.com/langfuse/langfuse — MIT core ~38.6k★; prompt registry + traces + dataset eval; host free or cloud paid. Caution: ee/ folders separate terms.
+- DeepEval https://github.com/confident-ai/deepeval — Apache-2.0 ~20.2k★; pytest-style LLM QA gate for hooks/scripts/claims; cost tokens. Caution: calibrate judges.
+
+### Generation & control
+- ComfyUI https://github.com/Comfy-Org/ComfyUI — GPL-3.0 ~151k★; node-graph workflows, product/reference conditioning, ControlNet/IP-Adapter, upscales; free. Caution: models/custom nodes licence separate.
+- InvokeAI https://github.com/invoke-ai/InvokeAI — Apache-2.0 ~29.4k★; layered canvas, regional prompts, inpaint/export PSD; free. Caution: loaded models licence varies.
+- IP-Adapter https://github.com/tencent-ailab/IP-Adapter — Apache-2.0 ~6.7k★; image reference prompting for product/character consistency; weight controls fidelity vs edit. Caution: rights clear reference.
+- InstantID https://github.com/InstantID/InstantID — research/R&D; single-photo identity; non-commercial InsightFace dependency—licence check required.
+
+### Media ops
+- Real-ESRGAN https://github.com/xinntao/Real-ESRGAN — BSD-3 ~37k★; final still upscale/restoration; free. Caution: synthesizes texture, can blur text/logos.
+- WhisperX https://github.com/m-bain/whisperX — BSD-2 ~26.8k★; word-timed captions + diarization; free. Caution: Arabic word alignment verify.
+- rembg https://github.com/danielgatis/rembg — MIT ~26.2k★; product/person cutouts; select BiRefNet for commercial; default BRIA model needs paid licence.
