@@ -535,4 +535,10 @@ every upload; Brier-calibrated after 30–50; post-publish diagnosis via
 Gate 23 shorts-stuck-diagnosis. Precise timing spec: proposition ≤3s,
 first state change ≤1.0s story/≤0.8s ad, pattern interrupt every 2–4s,
 static stretch ≤3s, caption ≤17 CPS — state/meaning change beats cutting;
-"cut every 1.4s" is folklore, rejected.
+"cut every 1.4s" is folklore, rejected. v2 (2026-12-15): word power
+scored explicitly (hook sentence/specificity/emotion/right-size
+curiosity/identity/clarity/rhythm, 15pts) + complete variable map audit
+(words, story, persona, packaging, production, predicted platform
+signals, engagement quality, distribution/context, luck residual) before
+scoring; revised weights in skill §6; probability always a calibrated
+range, never 100%, Brier-validated against real outcomes.
