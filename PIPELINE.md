@@ -720,3 +720,10 @@ range, never 100%, Brier-validated against real outcomes.
   Egypt/Arab 7.0 vs global 8.6 analyst-coded; Egypt wins memory/culture,
   global wins funnel-closure + sales proof).
 - Next in rotation: ai-video-directing / customer-psychology (61/100).
+
+## Creator teardown wiring 2026-12-16 (Loa Vert @artgrowthclub, 49 videos inspected + 155-reel audit)
+- Stage 1: search-question mining (10-15 niche keywords -> viewer questions) + platform-change log verified official/date.
+- Stage 4: retention-by-action brief field (unresolved task + resolution beat) beside hook; contrast-proof Frame 0.
+- Stage 7: Gate 41 retention-by-action + contrast-proof QC (see ad-qc-gates). One keyword/choice only.
+- Stage 10: median/hit-rate portfolio review; sequel winners one-variable, reuse winning format not caption.
+- Research: research/artgrowthclub-loa-vert-teardown.md (honest coverage: 49 inspected of 1,170 total).
