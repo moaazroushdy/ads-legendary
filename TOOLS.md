@@ -396,3 +396,42 @@ yt-dlp (Unlicense). New:
   before quoting; commercial tool, pricing not verified this hour.
 Workflow: rsrc/Creative Center Top Ads scout -> median-benchmark vs
 competitors -> Spark only organic-proven -> Gate 29 check.
+
+## Customer-psychology / behavioural testing tools (2026-12-15 11:11 EET)
+Repos (essence only, licences as reported — re-verify before commercial use):
+- jsPsych https://github.com/jspsych/jsPsych — MIT; browser experiments
+  (first impression, message recall, hook/CTA reaction time, A/B creative).
+- lab.js https://github.com/felixhenninger/lab.js — library Apache-2.0,
+  builder AGPL-3.0 caution; visual study builder for non-coders.
+- oTree https://github.com/oTree-org — MIT-adapted + cite paper; pricing/
+  trust/social-proof interactive experiments, willingness-to-pay.
+- GrowthBook https://github.com/growthbook/growthbook — open-core, bulk
+  MIT, Enterprise folders separate; CUPED/sequential/Bayesian/SRM checks.
+- PostHog https://github.com/PostHog/posthog — MIT core, ee/ Enterprise;
+  A/B + session replay + surveys (why variant won, not only that it won).
+- Formbricks https://github.com/formbricks/formbricks — AGPLv3 core,
+  SDKs MIT; VoC surveys on landing page (message clarity, objections).
+- PsychoPy — GPL-3.0 caution, internal research only, do not embed in
+  closed product; precise-timing attention/recall tests (jsPsych lighter).
+- vasilyu1983/AI-Agents-public https://github.com/vasilyu1983/AI-Agents-public
+  — MIT reported; 16 behavioural primitives each with misuse boundary —
+  structure taken with attribution, content rewritten in repo voice.
+- deceptive.design https://deceptive.design/llms.txt — dark-pattern
+  catalogue (licence unknown: checklist only, never copy text); every
+  psychology lever gets a named red line in Gate 30.
+Tools:
+- Microsoft Clarity https://clarity.microsoft.com/pricing — free forever
+  reported; heatmap/replay/rage+dead clicks = post-launch friction audit.
+- Lyssna https://www.lyssna.com/pricing/ — free tier reported; five-second/
+  first-click/preference tests before production.
+- Prolific https://www.prolific.com/customer-success-hub — participant
+  panel, no subscription reported; Egypt/Arabic coverage unverified — check.
+- Conjointly https://conjointly.com/blog/gabor-granger-or-van-westendorp/
+  — Van Westendorp/Gabor-Granger/conjoint pricing; stated WTP overstates
+  paid ~21% (meta reported) — treat as ceiling; verify pricing page.
+- Wynter https://wynter.com/ai-info-page — B2B message testing, expensive
+  reported; ClosaSales-type use only, not Egypt B2C.
+- Fomo (social-proof notifications) — real purchase events ONLY; any
+  invented notification = fake social proof, banned by Gate 30.
+Workflow: Lyssna 5-second -> jsPsych/lab.js message test -> Clarity
+friction audit -> GrowthBook/PostHog disciplined A/B -> Formbricks VoC.
