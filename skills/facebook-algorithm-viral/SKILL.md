@@ -241,3 +241,35 @@ eligibility flag → audience-fit. Check Dashboard insights before theorising.
   apology format (returned year 2) — format > celebrity. Backlash
   lesson: attacking a loved incumbent flipped conversation negative,
   ad removed; sentiment gates conversation value.
+
+## Hourly evolve additions 2026-12-15 03:11 EET (GEM/Andromeda + exit predictions + 20-ad measure)
+- **Exit > likes (a/c):** Reels card ~10 predictions, only 1 like, 4 exit
+  (skip/hide/see-less/leave); UTIS surveyed true-interest-match beyond
+  watch time (old heuristics 48% precision, Meta-reported). Gate: first
+  2s prevent skip AND promise topic right niche recognises.
+- **Creative is targeting (a Meta-reported / c secondary):** GEM central
+  ads model + Andromeda retrieval + Advantage+ — distinct concepts/
+  personas per ad set beat interest stacks and near-duplicate variants
+  (look-alikes share learnings). QC counts distinct ideas, not ad count.
+  Meta-reported GEM gains (+3.5% FB clicks etc.) are vendor figures.
+- **Caption gate, link not gate (a/c):** unrelated/long captions,
+  hashtag spam, bait → followers-only/demonetised; clean link not
+  officially demoted. Caption relevant, <=5 hashtags, no bait CTA.
+- **Learning discipline (c):** ~50 optimisation events/week/ad set or
+  consolidate/move up-funnel; creative/targeting/event edits reset
+  learning — batch edits, never drip-edit live winners.
+- **Measurement honesty (c):** CAPI dedupe event_name+event_id 48h,
+  EMQ/coverage before trusting ROAS; scale on Conversion Lift/geo
+  holdout where feasible, not Ads Manager attribution alone.
+- **Measured 03:11 (20 ads, Facebook lens):** Egypt/Arab 4.8/10 vs
+  global 7.7/10; Egypt save 0/10, group/community 0/10, brand-early
+  2/10, CTA 2/10, credible metric 2/10; conversation/private-share
+  9/10 borrowed from singer/season. Banque Misr Facebook split
+  reported 71M views = 5.3K shares + 2.8K comments/2 days: counter
+  ≠ conversation. Fix: owned format (B.Laban) + variant system
+  (Almarai) + save-version + Group post + published FB split.
+- **Gate 20 Facebook QC:** frame0 muted legible; exit-prevention hook;
+  named private-share receiver; save reason or conscious absence;
+  group/community path; brand in joke/product/price early; distinct-
+  concept count declared; caption relevant no bait; CAPI dedupe
+  checked; judge shares+comments+saves/1k reach vs own median.
