@@ -691,3 +691,19 @@ range, never 100%, Brier-validated against real outcomes.
   lens: Egypt/Arab 4.1 vs global 4.4 analyst-coded; Egypt buys views,
   neither side publishes incrementality; guardrail beats liking).
 - Next in rotation: ad-prompting (54/100, thinnest).
+
+## Hourly evolve wiring 2026-12-15 23:11 EET (TikTok 57->78)
+- Stage 1/4: listening log before brief — officialise existing
+  behaviour/hack/phrase (KFC Om Bdr); search intent phrase + search
+  rank as KPI (Chipsy/Gap), not feed views only.
+- Stage 6/9: creator waves first, Spark/Smart+ budget follows
+  organic winners; Messaging Ads/DM/WhatsApp conversion with <3 min
+  reply rota in staffed hours; LIVE-as-proof where claim allows.
+- Stage 7/10: Gate 39 TikTok QC — Egypt availability verified
+  (Shop/GMV Max/Creative Challenge/Search Ads/Rewards) or evidenced
+  routes only; disclosure/AI labels; figure-grade labels, scale on
+  decision-grade metrics only.
+- Measure: research/hourly-2026-12-15-2311-20-ads.md (TikTok lens:
+  Egypt/Arab 7.3 vs global 8.4; behaviour-first vs system-first,
+  measurement gap is the real gap).
+- Next in rotation: customer-psychology / ai-video-directing (61/100).
