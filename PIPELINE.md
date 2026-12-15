@@ -580,3 +580,17 @@ range, never 100%, Brier-validated against real outcomes.
   in exactly one seat; Egypt gap = no published performance metrics,
   icon-resurrection rights undocumented).
 - Next in rotation: marketing-plan-strategy (39/100, thinnest).
+
+## Hourly evolve wiring 2026-12-15 14:11 EET (Visual science 40->67)
+- Stage 5: area budget (brand+words, not bigger hero image); original
+  gag + familiar asset; one-feature pop-out on homogeneous ground;
+  onset on hero away from copy; saturation/red matched to mechanism.
+- Stage 7: Gate 25 extended — de-branded still 1s >=~40% recognition,
+  asset frame 0, <=3 elements, owned colour largest mass, gaze vector,
+  onset <0.4s or deliberate stillness, hero-vs-sponsor test, Arabic
+  caption size/accuracy + TikTok RTL safe box.
+- Measure: research/hourly-2026-12-15-1411-20-ads.md (visual lens;
+  Egypt/Arab ~6.7 vs global ~8.6 analyst-coded; Egypt rents celebrity
+  attention, global owns asset).
+- Next in rotation: character-persona / youtube-algorithm /
+  facebook-algorithm (40/100 each).
