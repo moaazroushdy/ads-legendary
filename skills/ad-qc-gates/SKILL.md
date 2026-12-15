@@ -171,3 +171,14 @@ validate organic rules.
       '0 down / X per month'; default tier pre-selected with easy opt-out
 - [ ] Offer score >=7/10 (10-criteria rubric in hourly research) or
       reach film labelled brand-only, not a selling ad
+
+## Gate 27 — Metric integrity + anti-tampering (2026-12-15 08:11)
+- [ ] Every success figure labelled: platform, paid vs organic,
+      brand-reported vs independent, sentiment; no cross-platform sums
+- [ ] Named-recipient share trigger stated ("send this to…") or utility
+      pain solved (household cost/time) — shareability alone fails
+- [ ] 24–48h comment/backlash scan planned (AI-made? exploiting a moment?)
+- [ ] No budget/creative change on common-cause noise (Deming funnel);
+      changes only on special-cause signal or pre-registered PDSA
+- [ ] Test validity: hypothesis+OEC+power/MDE+SRM check; incrementality
+      claims only from no-ad holdout, never attribution
