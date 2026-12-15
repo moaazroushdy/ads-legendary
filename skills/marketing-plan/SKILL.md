@@ -130,3 +130,35 @@ no invented sales claims. Mirror its honesty labelling in every plan.
 - Positioning lives in the customer's mind against what's already there —
   own one word, and let it veto off-position ideas.
   https://en.wikipedia.org/wiki/Positioning_(marketing)
+
+## Source-bank additions (2026-12-15 13:11, see ../../SOURCE-BANK.md)
+- **Brand:activation split written before spend** (~60:40 starting point,
+  Binet & Field/IPA; WARC Multiplier: brand >=30%, often 40-60%). Two
+  horizons, two KPI sets; never judge brand work by activation metrics or
+  swap success criteria after results.
+- **Category Entry Points + availability audit:** list buying situations
+  the brand must be remembered in; audit physical availability
+  (distribution/stock/ease of buying) BEFORE ad spend (Ehrenberg-Bass).
+- **Distinctive-asset / fluent-device registry:** owned colour/character/
+  sound/scenario measured fame x uniqueness, used consistently for years
+  (System1/Orlando Wood). Audit who owns the asset after campaign —
+  brand or celebrity; if celebrity, plan asset transfer before contract ends.
+- **Measurement stack:** attribution + incrementality (geo/holdout) +
+  MMM/brand-lift + ESOV vs share of market. Cash CAC alone misleads
+  (sales that would happen anyway). Measurement ladder declared upfront:
+  views (paid/organic separate) -> sentiment/search -> behaviour ->
+  sales/share/penetration; never present lower rung as proof of higher.
+- **Penetration + light buyers + re-recruitment** over loyalty deepening
+  (Bain/Sharp); trust proof weighted like price/quality (Edelman 2025).
+- **Funnel-closure test (20-ad measure 2026-12-15):** idea itself must make
+  audience do a commercial act (Duolingo lesson, Uber Eats order, KitKat
+  code-check, Vodafone recharge gift). "Watch and love us" = incomplete plan.
+- **Conflicting figures rule:** two numbers, different scopes = record both
+  with source/date; never sum or pick larger. Earned-media value without
+  methodology = labelled agency estimate.
+- **Mental availability at the machine:** track LLM/search presence where
+  buying starts with AI/search question (Dove r/eal Reviews lesson);
+  share of search as cheap proxy.
+- **Anti-herd seasonality + ambush/crisis playbook:** evaluate off-peak
+  timing explicitly (Orange Egypt summer vs Ramadan); pre-approved
+  24-72h cultural-moment protocol with legal/ethical limits (Lidl, KitKat).
