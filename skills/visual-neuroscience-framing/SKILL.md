@@ -181,3 +181,39 @@ education and authority talking heads.
   predicted-attention heatmap (TOOLS.md MediaAttention) — predicted
   hotspot must sit on face/product/hook; fog over CTA = redesign.
   Prediction is a screen, not evidence of performance.
+
+## Source-bank additions (2026-12-15 06:11, see ../../SOURCE-BANK.md)
+- **Motion onset, not motion (a):** a still element STARTING to move
+  captures attention; continuous animation can reduce attention/memory
+  (Smith & Abrams 2018; Lee & Ahn 2012). Hold frame 0 still, trigger
+  ONE onset on the hero element; never animate everything from t=0,
+  and pair onset with an existing object, not a new one.
+- **Saturation = potency claim, with reversal (a):** higher saturation
+  raises inferred efficacy on pack and background, but lowers it for
+  gentle/soothing/safety offers (Labrecque et al.). Match saturation
+  to promised intensity; supplements/wellness default moderate.
+- **Shape beats colour as brand carrier (a/b):** shape/logo/pack
+  silhouette assets far outperform colour alone (fame/uniqueness
+  benchmarks in competitor bank); Kantar BrandImprint adds association
+  SPEED. Pair brand colour with repeatable shape in every frame;
+  test unbranded, timed.
+- **Centre first, brand fixations pay (a):** central fixation bias
+  (Tatler 2007) — hook subject centre at onset, lead eye outward.
+  Brand fixations predict recall better than text/picture fixations
+  (Higgins 2014): make the brand element the fixation target, not a
+  corner logo. Enlarging hero only works if rivals shrink (size review).
+- **50ms verdict (a):** low complexity + high prototypicality wins at
+  50ms (Tuch 2012); fluency components (simplicity/symmetry/contrast)
+  are computable (Mayer & Landwehr 2018) — score before pretest.
+- **Picture superiority (a):** show product/result as image + label;
+  text-only claim is the weakest memory format (Paivio & Csapo 1973).
+- **Legibility floors (a/b):** caption size by x-height/viewing
+  distance (Legge & Bigelow); no light weights (Apple HIG); APCA Lc75
+  important / Lc60 content, check light-on-dark separately.
+- **20-ad visual measure 2026-12-15:** Egypt/Arab 7.30 vs global 8.78
+  (analyst-coded, research/hourly-2026-12-15-0611-20-ads.md). Egypt
+  gap = brand asset arrives as sponsor, not moving hero; complexity
+  budget open (2:29-3:26 star ensembles); no silent frame-0 thumbnail;
+  captions as afterthought vs caption-as-performance (Caption with
+  Intention). Best Egypt: Orange Khatafoony 8.2 (owned colour),
+  B.Laban apology 8.0 (one speaker, one idea, 1:05).
