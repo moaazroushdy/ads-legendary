@@ -242,3 +242,19 @@ Shorts A/B exists — judge Shorts by viewed-vs-swiped + completion.
 Essence only, no code copied. Prefer official Meta Ads MCP over unofficial
 write agents; borrow propose/apply + PAUSED + placement-QA patterns.
 Egyptian-Arabic caption accuracy unevidenced for all — real-VO test gate.
+
+## Engagement / comment / share ops (Stage 1/7/9/10, checked 2026-12-15 04:11)
+| Tool | What | Cost | Evidence | Step + settings | Alternatives | License/terms |
+|---|---|---|---|---|---|---|
+| Meta Business Suite Inbox — https://paperflower.io/guides/meta-business-suite-inbox | FB+IG comments/messages unified, assign/labels/saved replies | Free official | Official (a) | Launch first 2h + sweeps; blocked words AR; saved replies dose-safe | ManyChat, native apps | Official; identical auto-replies = spam/bait risk; never hide legit complaints |
+| TikTok Studio + Duet/Stitch/Video-Reply — https://support.tiktok.com/de/account-and-privacy/account-privacy-settings/manage-comments | Comment filters, video-reply, duet/stitch, reuse controls | Free official | Official (a) | Top objection -> video reply <24h; allow reuse ON | IG Remix, YT remix | Permission != ad rights; Spark/UGC needs consent+disclosure; CML music |
+| YouTube Studio Community — https://support.google.com/youtube/answer/9482367?hl=en-KH&ref_topic=9257890 | Filters questions/unresponded, pin/heart, AI summary/topics | Free official | Official (a) | Weekly mining; quote audience phrases verbatim | Data API commentThreads (official quota) | AI summary misses dialect/sarcasm; sample raw |
+| TikTok Creative Center Top Ads — https://ugcdrop.com/blog/tiktok-creative-center | Top Ads CTR/likes, second-by-second peaks, trends/keywords | Free login fuller | Official sample (a/b) | Pre-script mine 10 category ads; 2s/6s/CTR sorts | Meta Ad Library | Structure only, never copy creative/music |
+| Meta Experiments A/B — https://powerads.group/hub/meta-ab-testing-experiments-guide/ | Controlled creative test no overlap, confidence | Ad spend only | Official method (a) | Hook A/B 1 variable >=7d, cost/result primary | Organic 3-hook then promote | Underpowered = false winner; engagement winner may not convert |
+| ManyChat comment-to-DM — https://suevu.com/manychat-review/ | Keyword comment -> DM link/price | Free 25 contacts; paid reported $14+/mo | Partner claimed (c) | Transactional CTA only; measure comment->DM->order | Suite automations free | Bait/spam + 24h window rules; viral bill spike |
+| Brand24 listening — https://www.aeolists.com/blog/best-brand-intelligence-software-for-startups/ | Mentions, sentiment, share of voice, alerts | Reported $199+/mo | Established, sentiment directional (c) | AR variants/misspellings; report denominator+quotes | Manual, BERTopic | Expensive Egypt SMB; PII handling yours |
+| ScrapeCreators comment-mining — https://github.com/ScrapeCreators/social-media-research-skills | Agent skill VOC/objections/exact language | Skill MIT free; API paid unverified | Stars reported (c) | Research sprint public data, sample size stated | Official API+BERTopic | HIGH scraping ToS flag; internal low-volume only |
+| BERTopic — https://maartengr.github.io/BERTopic/index.html | Comment theme clustering multilingual | Free OSS MIT ~8k stars reported | Paper+adoption (b) | 500-5k legit-exported comments; label by reading | LLM clustering sampled | VADER English-only, not Arabic sentiment; validate dialect |
+| Postiz — https://github.com/gitroomhq/postiz-app | OSS scheduler, first comment, plugs, analytics | Self-host free AGPL; cloud reported $29+ | 42k stars reported (c) | Schedule hero+reply+community; first comment real question | Buffer/Hootsuite | AGPL network clause; cannot read/reply comments |
+Essence only. No tool legitimately reveals who saved/shared — aggregate
+rates only; vendor promising identities = scraping/ToS violation, reject.
