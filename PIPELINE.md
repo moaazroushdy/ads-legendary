@@ -707,3 +707,16 @@ range, never 100%, Brier-validated against real outcomes.
   Egypt/Arab 7.3 vs global 8.4; behaviour-first vs system-first,
   measurement gap is the real gap).
 - Next in rotation: customer-psychology / ai-video-directing (61/100).
+
+## Hourly evolve wiring 2026-12-16 00:11 EET (marketing-plan 63->83)
+- Stage 0/1: diagnosis->STP->tactics order; two-speed targeting (broad
+  brand, segmented activation); where-to-play exclusions written.
+- Stage 2/10: future-buyer (95-5) budget line + Demand vs Pricing Power
+  declared; creative-quality (emotion+early branding) pre-check before
+  media scale; attention-priced placements validated by lift.
+- Stage 7: Gate 40 strategy QC — no tactics-first, no performance-only
+  plan, no engagement-as-brand-KPI.
+- Measure: research/hourly-2026-12-16-0011-20-ads.md (strategy lens:
+  Egypt/Arab 7.0 vs global 8.6 analyst-coded; Egypt wins memory/culture,
+  global wins funnel-closure + sales proof).
+- Next in rotation: ai-video-directing / customer-psychology (61/100).
