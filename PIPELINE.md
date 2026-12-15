@@ -677,3 +677,17 @@ range, never 100%, Brier-validated against real outcomes.
   Egypt/Arab 7.8 vs global 8.2 excl Temu 2/10; fixed number and
   risk reversal win, up-to-90% loses).
 - Next in rotation: pdca-quality (51/100, thinnest).
+
+## Hourly evolve wiring 2026-12-15 21:11 EET (PDCA/quality 51->79)
+- Stage 7/10: Gate 37 PDCA/quality QC — OEC + ≥3 guardrails pre-
+  registered (trust/complaints, legal claims, safety/privacy);
+  paid/organic/dedup ledger (never sum platforms); claim+provenance
+  ledger (superlative/craft/AI/health/finance, evidence+approver+
+  expiry); adversarial worst-interpretation pretest; automated-
+  variant human gate + version log + kill-switch; correction SLA +
+  refund remedy; readout vs prediction, control limits not targets,
+  one Act decision, blameless postmortem on escapes.
+- Measure: research/hourly-2026-12-15-2111-20-ads.md (quality-system
+  lens: Egypt/Arab 4.1 vs global 4.4 analyst-coded; Egypt buys views,
+  neither side publishes incrementality; guardrail beats liking).
+- Next in rotation: ad-prompting (54/100, thinnest).
