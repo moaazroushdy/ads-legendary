@@ -550,4 +550,4 @@ range, never 100%, Brier-validated against real outcomes.
   per-shot 1 focal/1 motion/<=3 words, visual score >=8.0, APCA floors).
 - Measure: research/hourly-2026-12-15-0611-20-ads.md (visual lens;
   Egypt/Arab 7.30 vs global 8.78, analyst-coded).
-- Next in rotation: offers-sales-closing (28/100, thinnest).
+- Next in rotation: pdca-quality (29/100, thinnest). Gate 26 offer honesty wired 2026-12-15 07:11.
