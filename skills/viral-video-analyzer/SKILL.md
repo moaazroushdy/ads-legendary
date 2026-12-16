@@ -32,3 +32,6 @@ save checklist · loop ending · CTA. Descriptive, not causal proof.
 ## Legal
 Public videos only, analysis/learning, respect platform ToS and copyright.
 Never redistribute downloaded videos.
+
+## Symptom→Cause→Fix teardown contract (2026-12-16)
+Every successful/failed video analysis also runs `symptom-cause-fix-diagnostics`: code Promise, Tension, Know, Teach, Feel Seen, Yourself, Past Results 0/1/2; state platform/age/paid-organic/denominator/vs comparable median; diagnose earliest broken funnel stage; list rival causes; end with one-variable fix and SEQUEL/REWORK/KILL/INCONCLUSIVE-SAMPLE. Raw views alone never prove success or cause.
