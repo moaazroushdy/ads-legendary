@@ -783,3 +783,17 @@ Mandatory skill: `skills/retention-by-action/SKILL.md`. Stage 2 exit: side-by-si
   Egypt 6.3 vs global 7.5; Egypt OOH cleaner than films,
   global owned shape/negative space wins; technique != effectiveness).
 - Next in rotation: facebook-algorithm (68/100, thinnest).
+
+## Hourly evolve wiring 2026-12-16 05:11 EET (facebook-algorithm 68->88)
+- Stage 5: public searchable Q&A version planned (Groups Search/AI
+  Mode corpus); comment-quality seed + reply staffing roster.
+- Stage 7: Gate 46 Facebook system QC v2 — FB split, negative-
+  feedback match, distribution-state diagnosis, AI-label check.
+- Stage 9/10: distinct-concept count + Creative diversity + fatigue
+  status (limited/fatigue) before scale; refresh by new concept.
+- Tools: Ad Library MCP (MIT, public scrape, ToS caution) / Apify
+  actor skill (MIT, paid/result); official ads_archive = political/
+  EU-UK only, Egypt commercial via public UI.
+- Measure: research/hourly-2026-12-16-0511-20-ads.md (FB lens:
+  Egypt 6.2 vs global 6.6; B.Laban owned format Egypt proof).
+- Next in rotation: engagement-share-comment (69/100).
