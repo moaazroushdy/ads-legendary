@@ -759,3 +759,15 @@ Mandatory skill: `skills/retention-by-action/SKILL.md`. Stage 2 exit: side-by-si
   Egypt 7.3 vs global 7.8 analyst-coded; Egypt song/identity wins
   views, global participation/fluency wins action; bridge unpublished).
 - Next in rotation: youtube-algorithm (64/100, thinnest).
+
+## Hourly evolve wiring 2026-12-16 03:11 EET (youtube-algorithm 64->84)
+- Stage 4/7: originality delta declared vs source (2026-10-01 demotion);
+  host-channel decision (brand/artist/creator) in brief.
+- Stage 7: Gate 44 YouTube originality/launch QC — first-frame counter
+  honesty, Hype/Shopping eligibility verified in Studio, A/B metric declared.
+- Tools: vidIQ research vs TubeBuddy library/CTR A/B vs Studio free
+  watch-time test; faborsky CLI + local analytics snapshots (licence check).
+- Measure: research/hourly-2026-12-16-0311-20-ads.md (YouTube-system
+  lens: Egypt 6.4 vs global 7.6 analyst-coded; Egypt counters
+  rented, global sequel/craft system wins; engaged disclosure missing).
+- Next in rotation: visual-science-framing (67/100, thinnest).
