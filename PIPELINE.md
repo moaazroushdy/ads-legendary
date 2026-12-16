@@ -745,3 +745,17 @@ Mandatory skill: `skills/retention-by-action/SKILL.md`. Stage 2 exit: side-by-si
   mascot seat works, global AI-as-headline fails; consent+sales proof
   unpublished both sides).
 - Next in rotation: customer-psychology (61/100, thinnest).
+
+## Hourly evolve wiring 2026-12-16 02:11 EET (customer-psychology 61->81)
+- Stage 1/2: declare ELM route (central proof vs peripheral cues),
+  category entry point (Sharp), sharer benefit + frequent trigger
+  (Berger STEPPS) before creative.
+- Stage 7: Gate 43 customer-psychology QC — proof-size honesty
+  (social proof d~0.14, e-com +2.3% RPV), blended narrative->analytical
+  order, purchase bridge present or awareness labelled.
+- Tools: System1 Test Your Ad, Kantar LINK, commons-os pattern
+  (CC-BY-SA), Skillopedia evidence table.
+- Measure: research/hourly-2026-12-16-0211-20-ads.md (psych lens:
+  Egypt 7.3 vs global 7.8 analyst-coded; Egypt song/identity wins
+  views, global participation/fluency wins action; bridge unpublished).
+- Next in rotation: youtube-algorithm (64/100, thinnest).
