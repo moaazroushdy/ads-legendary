@@ -171,3 +171,31 @@ Hilton/Deepika Reel: 1.9B views, rubric score 1/10.
 
 ## Loa Vert lesson (2026-12-16)
 One keyword lead magnet matched to bio; multiple keywords (Grow/Guide/Viral/Hooks) split the funnel. One-word comments inflate count, not depth — report stance/quality beside volume.
+
+## Hourly evolve 2026-12-16 07:11 EET — sends-first + artefact + stance
+- **Sends > comments, measured:** Mosseri Oct 2026 sends-first for
+  unconnected reach (reported c); Emplifi 77k profiles reels shares
+  9.7% vs comments 3.8% of interactions, top-reach 12.4% shares;
+  CreatorFlow shares/1k corr 0.57-0.87 with plays, comments 0.07.
+  Reach post KPI = sends/reach (or shares/1k); comments = stance/
+  research/loyalty, never reach proof. No weight folklore.
+- **Artefact > film (Wrapped 2026, b):** 635M shares/24h Spotify-
+  reported (method undisclosed), trading cards 130M = 1/5. Design
+  ONE personal, visual, postable artefact (card/phrase/sound/
+  template) inside a repeatable ritual (BrandGym fresh consistency,
+  12th edition). Egypt proof: Banque Misr phrase into everyday UGC.
+- **Stance can invert score (inBeat, b):** Coke AI 5.7/5.9 System1,
+  50% sampled TikTok comments anti-AI taking 94% of comment likes;
+  Prada 3.4 stars, 38% praise hand-made; Levi's BTS 17x film likes.
+  Pre-launch comment-stance audit + process/BTS share object.
+  Walmart 13.1M views / 22.4% negative = hypocrisy check vs brand record.
+- **Egypt send/save motive:** budget-kitchen utility trends beside
+  comedy (Maggi Double, Dec 2026 c); creator-native skincare ad
+  9.8M inside organic top list. Utility for household economy is a
+  first-class save/send reason, not only humour/emotion.
+- **UGC pays at commerce (Emplifi b):** UGC pages 6.73x conversions
+  Q1 2026 vendor panel. Place best UGC on product/landing page with
+  rights, not only repost in feed.
+- **Gate 48 (new, see ad-qc-gates):** artefact named, sends/reach
+  target + denominator, stance sample plan, hypocrisy/process check,
+  UGC rights + commerce placement, comment-mining n labelled.
