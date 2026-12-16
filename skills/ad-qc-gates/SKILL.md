@@ -317,3 +317,12 @@ validate organic rules.
   material, colours) against official reference.
 - Egypt cultural-mediator sign-off: landmarks, food, dress, dialect,
   seasonal/religious cues reviewed by named human.
+
+## Gate 44 — YouTube originality/launch QC (2026-12-16 03:11)
+- [ ] Originality delta visible vs any source; aggregator/re-upload reach risk cleared (2026-10-01 rule)
+- [ ] Public views labelled first-frame definition; decisions on engaged views/completion/shares
+- [ ] Hype + Shopping affiliate eligibility verified in Studio for the actual Egypt channel (not assumed)
+- [ ] Host channel chosen deliberately (brand/artist/creator) with brand+topic search capture plan
+- [ ] Repeatable format + one remembered line; sequel/next-video inventory exists
+- [ ] A/B test winner metric (watch-time Studio vs CTR TubeBuddy) declared pre-test
+- FAIL: near-copy upload, counter growth claimed across definition change, paid hype presented as organic
