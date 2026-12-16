@@ -828,3 +828,22 @@ seamless test -> brand-at-peak check -> licence/consent log -> archive.
   https://www.skillopedia.ai/skills/marketing-psychology
 Workflow: ELM route + CEP brief -> STEPPS sharer check -> pre-test
 (System1/Kantar or 5-second) -> Clarity friction audit -> bridge metric.
+
+## YouTube-system tools/repos (2026-12-16 03:11 EET)
+- TubeBuddy — library optimisation, bulk edits, CTR/engagement A/B
+  (Legend reported $32.99/mo); ownership/pricing changed 2026, re-read.
+  Workflow: post-publish packaging tests + catalog fixes.
+  https://thumbo.ai/blog/tubebuddy-vs-vidiq
+- vidIQ Egypt trends — hourly views/hour chart for format scouting;
+  free page. Workflow: Stage 1 Egypt velocity census, refresh first.
+  https://vidiq.com/youtube-trends/eg/
+- faborsky/youtube-cli-app — Data+Analytics API CLI, views vs
+  engagedViews; licence unverified, check before reuse.
+  https://github.com/faborsky/youtube-cli-app
+- YouTube Advanced Suite — unofficial local SQLite Studio capture +
+  read-only MCP (MIT reported); automated-access risk, prefer
+  official Reporting API. https://www.ai-primer.com/creative/stories/youtube-advanced-suite-local-analytics
+- digitalsamba youtube-stats — dated snapshot/delta workflow,
+  AVP>100% looping rule. https://skillsafe.ai/skill/@digitalsamba/youtube-stats/
+Workflow: outlier census (vidIQ) -> packaging test (Studio/TubeBuddy,
+metric declared) -> snapshot delta (CLI/stats) -> engaged-view verdict.
