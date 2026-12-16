@@ -898,3 +898,17 @@ diversity/fatigue check -> new-concept brief (Gate 46).
   https://admazad.com/bulletin/admetrics-november-2026-pulse/
 Workflow: domain-first census (Meta+Google+TikTok+OOH) -> signal
 stack -> style patterns -> AI-SOV repeat panel -> counter-brief.
+
+## Engagement / comment-mining tools (2026-12-16 07:11 EET)
+- ScrapeCreators comment-mining (MIT skill, paid data layer):
+  questions/objections/intent/language; label sample n + confidence.
+  https://alyn.dev/skills/comment-mining
+- xhoantran/scrapeio-agent comment-insights (MIT SKILL.md):
+  theme counts + likes + exact quotes; 1 credit/page reported.
+  https://www.typingmind.com/skills/xhoantran-comment-insights
+- JensBender/youtube-channel-analytics (MIT): YouTube API ->
+  RoBERTa sentiment -> Power BI, comments/1k views. Free; English
+  model — Arabic dialect validity must be checked before use.
+  https://github.com/JensBender/youtube-channel-analytics
+Workflow: artefact brief -> sends/reach + saves + stance split ->
+comment mine (n labelled) -> unique replies -> UGC to commerce page.
