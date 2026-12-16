@@ -344,3 +344,14 @@ validate organic rules.
 - [ ] Distribution state diagnosed: removed vs reduced vs not-recommended; Support home clean
 - [ ] Paid: distinct concepts counted (first frames), Creative diversity checked, fatigue status read
 - FAIL: counter-only reporting, outrage/angry bait, unlabelled realistic AI, duplicate-creative pile
+
+## Gate 48 — Engagement artefact + stance QC (2026-12-16 07:11)
+Fail = fix that item only. (1) One postable artefact named (card/
+phrase/sound/template/game) + named receiver + sender-identity line.
+(2) KPI split declared: sends/reach or shares/1k for reach, saves
+for utility, comments for stance — denominators labelled, no
+'share = Nx like'. (3) Comment-stance sample plan (n, platform,
+exact quotes, self-selected caveat) + hypocrisy check vs brand
+record + process/BTS object if craft/AI is the story. (4) UGC
+rights/consent + commerce-page placement. (5) No bait wording.
+Verdict: `Film | G48.1..5 | LAUNCH / FIX Gn`.
