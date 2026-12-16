@@ -866,3 +866,19 @@ metric declared) -> snapshot delta (CLI/stats) -> engaged-view verdict.
   https://www.brainsight.app/post/improve-dooh-advertising
 Workflow: upfront-gist sketch -> saliency flag -> contrast check ->
 de-branded 1s test + message playback -> ship/fix one variable.
+
+## Facebook research tools/repos (2026-12-16 05:11 EET)
+- RamsesAguirre777/facebook-ads-library-mcp — free self-hosted MCP,
+  MIT, scrapes public Ad Library no token; fragile to layout change,
+  ToS caution, no spend/impressions. Workflow: competitor concept
+  census by Page/keyword/country -> distinct-concept count.
+  https://www.skillget.dev/listings/ramsesaguirre777-facebook-ads-library-mcp?lang=en
+- harshmaur apify-facebook-ads-library-scraper skill — MIT skill over
+  paid Apify Actor (~$0.50/1k ads free plan reported), creative/
+  dates/disclosed reach-spend. Alternative: manual Ad Library UI.
+  https://skillmd.ai/skills/apify-facebook-ads-library-scraper/SKILL.md
+- Official ads_archive API — political/issue worldwide, all ads
+  EU/UK only: not an Egypt commercial source. Never estimate
+  undisclosed spend/reach from either route.
+Workflow: Ad Library census -> first-frame concept clustering ->
+diversity/fatigue check -> new-concept brief (Gate 46).
