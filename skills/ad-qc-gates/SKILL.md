@@ -335,3 +335,12 @@ validate organic rules.
 - [ ] WCAG contrast floors on final frame: text 4.5:1, large/graphics 3:1, unrounded
 - [ ] De-branded recognition AND one-line message playback both pass (fluency != emotion)
 - FAIL: cluttered hero field, brand <~5% attention unaddressed, universal colour-meaning claim
+
+## Gate 46 — Facebook system QC v2 (2026-12-16 05:11)
+- [ ] FB split published; shares+comments+saves/1k views vs own median, paid labelled
+- [ ] Public Q&A/searchable version exists (Groups Search + AI Mode corpus; private != retrievable)
+- [ ] Comment-quality seed: substantive first comments, pin best, staffed replies (no fake engagement)
+- [ ] Negative-feedback match: promise fits audience shown (Show less/hide trains exclusion)
+- [ ] Distribution state diagnosed: removed vs reduced vs not-recommended; Support home clean
+- [ ] Paid: distinct concepts counted (first frames), Creative diversity checked, fatigue status read
+- FAIL: counter-only reporting, outrage/angry bait, unlabelled realistic AI, duplicate-creative pile
