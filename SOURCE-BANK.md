@@ -6,13 +6,13 @@ Seeded 2026-12-14 from repo research files first, then web search.
 **No padding: only URLs that appeared verbatim in repo files or search
 results. No invented, guessed, or dead links.**
 
-## Counts (2026-12-16, hourly evolve 03:11 EET: youtube-algorithm 64->84)
+## Counts (2026-12-16, hourly evolve 04:11 EET: visual-science 67->87)
 
 | # | Topic | Count | Remaining to 100 | File | Related skill |
 |---|-------|------:|-----------------:|------|---------------|
 | 1 | Ad prompting | 86 | 14 | [research/source-bank/ad-prompting.md](research/source-bank/ad-prompting.md) | skills/ad-prompt-engineering |
 | 2 | Engagement / share / comment | 69 | 31 | [research/source-bank/engagement-share-comment.md](research/source-bank/engagement-share-comment.md) | skills/engagement-share-comment-secrets |
-| 3 | Visual science / framing | 67 | 33 | [research/source-bank/visual-science-framing.md](research/source-bank/visual-science-framing.md) | skills/visual-neuroscience-framing |
+| 3 | Visual science / framing | 87 | 13 | [research/source-bank/visual-science-framing.md](research/source-bank/visual-science-framing.md) | skills/visual-neuroscience-framing |
 | 4 | Character / persona | 70 | 30 | [research/source-bank/character-persona.md](research/source-bank/character-persona.md) | skills/character-and-format-fingerprint |
 | 5 | Offers / sales closing | 77 | 23 | [research/source-bank/offers-sales-closing.md](research/source-bank/offers-sales-closing.md) | skills/offer-architecture + skills/sales-closing-legends |
 | 6 | Customer psychology | 81 | 19 | [research/source-bank/customer-psychology.md](research/source-bank/customer-psychology.md) | skills/customer-psychology-desire |
@@ -23,7 +23,7 @@ results. No invented, guessed, or dead links.**
 | 11 | Competitor analysis | 69 | 31 | [research/source-bank/competitor-analysis.md](research/source-bank/competitor-analysis.md) | skills/competitor-ad-analysis |
 | 12 | PDCA / quality | 79 | 21 | [research/source-bank/pdca-quality.md](research/source-bank/pdca-quality.md) | skills/quality-monitoring |
 | 13 | Marketing plan / strategy | 83 | 17 | [research/source-bank/marketing-plan-strategy.md](research/source-bank/marketing-plan-strategy.md) | skills/marketing-plan |
-| | **TOTAL** | **992** | **308** | | |
+| | **TOTAL** | **1012** | **288** | | |
 
 Entry format (every row, no exceptions):
 `name | type (official doc/book/expert/video/paper/tool/repo) | essence 1–2 lines | grade a/b/c | URL`
