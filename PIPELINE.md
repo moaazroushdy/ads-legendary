@@ -803,3 +803,7 @@ Mandatory skill: `skills/retention-by-action/SKILL.md`. Stage 2 exit: side-by-si
 - Stage 7: Gate 48 engagement artefact/stance QC (2026-12-16 07:11) —
   artefact + receiver named, sends/reach KPI split, comment-stance
   sample, hypocrisy/process check, UGC rights + commerce placement.
+
+## Symptom→Cause→Fix wiring (2026-12-16)
+Mandatory skill: `skills/symptom-cause-fix-diagnostics/SKILL.md` (user board: No Views/Bad Hook/Promise; No Comments/No Tension/Bold Claim; No Likes/Not Relevant/Know; No Saves/No Value/Teach; No Shares/Not Relatable/Feel Seen; No Followers/Not Unique/Yourself; No Buyers/No Trust/Past Results).
+Stage 4/plan: declare primary response + score seven rows 0/1/2. Stage 7: Gate 49. Stage 10/measure: denominator + comparable median + earliest broken stage + rival causes + one-variable SEQUEL/REWORK/KILL/INCONCLUSIVE-SAMPLE. Successful/failed analysis compares matched winners/losers, median/hit-rate, never raw views alone.
