@@ -326,3 +326,12 @@ validate organic rules.
 - [ ] Repeatable format + one remembered line; sequel/next-video inventory exists
 - [ ] A/B test winner metric (watch-time Studio vs CTR TubeBuddy) declared pre-test
 - FAIL: near-copy upload, counter growth claimed across definition change, paid hype presented as organic
+
+## Gate 45 — Visual glance/fluency QC (2026-12-16 04:11)
+- [ ] Upfront gist at 100ms-1s (product+brand+message); no mystery/false-front in feed/OOH/Frame 0
+- [ ] Feature complexity low at hero, design complexity structured (Pieters/Wedel/Batra)
+- [ ] First fixation = goal element; brand AOI not in fog (predicted heatmap = flag, not proof)
+- [ ] Face gaze/hand/motion onset-or-stop vector to product/price/CTA
+- [ ] WCAG contrast floors on final frame: text 4.5:1, large/graphics 3:1, unrounded
+- [ ] De-branded recognition AND one-line message playback both pass (fluency != emotion)
+- FAIL: cluttered hero field, brand <~5% attention unaddressed, universal colour-meaning claim
