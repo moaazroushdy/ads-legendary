@@ -164,3 +164,30 @@ justified by verbatim comment language, none copying rival creative.
   social identities. Rising auction = dull creative tax rises
   (System1 Cost of Dull, modelled); score rivals emotion+asset,
   not claims alone. Gate 34 below.
+
+## Hourly evolve 2026-12-16 06:11 EET — SOV x3 + AI shortlist
+- **Three SOVs, never blended:** paid impression share, organic/search
+  share, AI-answer mention share (Shadow/Arcalea, c). ESOV rule holds
+  (~10pts -> ~0.5pt share/yr, IPA/Nielsen convergent reported) but
+  each surface needs own denominator + competitor panel frozen.
+- **AI shortlist is winner-take-most (Footprint, b vendor):** 94
+  brands, 28% <1% ChatGPT mentions, top3 42-70%. Correlates: AI
+  Overviews 0.84, YouTube 0.76, Reddit 0.73 — correlation, snapshot.
+  Rival audit adds: 100+ buying prompts, repeat runs (next check
+  kept only 46% brands, GEO Pilot), mention/position/citation split
+  (MarkGrid: panel choice alone 9.9% vs 25.2% median). One answer
+  is never a ranking. Gate 47 below.
+- **Library signal stack:** live + >=2 of {60-90d runtime, duplication,
+  impression bucket/order} (ProgressBar/Kreator/SparkUGC, c; buckets
+  reported 2026 — verify live per market). Tag by style across
+  10-15 rivals weekly; 20-40 winners pattern pass. Google
+  Transparency: domain-first, last-shown only, PMax unlabelled.
+- **Egypt census widened:** OOH EGP 853.6M Nov 2026, real estate 61%,
+  Noon e-commerce impression leader, 308 new brands (AdMazad, b);
+  Enta El Hal doctor-at-till 3.3-31.7M/film = transaction-moment
+  intervention beats anthem for behaviour. CAIRO 111 live/48 new
+  4wks = testing-cadence signal (vendor ranking labelled).
+- **Gate 47 (new):** no competitor claim ships without (1) surface +
+  panel + window stated, (2) runtime/duplication/bucket or measured
+  data labelled inference vs fact, (3) AI-SOV repeated runs if cited,
+  (4) logo-swap + commerce-step check. Views alone never rank rivals.
