@@ -355,3 +355,11 @@ exact quotes, self-selected caveat) + hypocrisy check vs brand
 record + process/BTS object if craft/AI is the story. (4) UGC
 rights/consent + commerce-page placement. (5) No bait wording.
 Verdict: `Film | G48.1..5 | LAUNCH / FIX Gn`.
+
+## Gate 49 — Symptom→Cause→Fix diagnostics (2026-12-16)
+Mandatory skill: `skills/symptom-cause-fix-diagnostics/SKILL.md`.
+- [ ] Primary intended response declared; seven rows scored 0/1/2 before spend/upload; primary row = 2; every 0 justified or fixed; total >=9/14 unless narrower format contract declared
+- [ ] Promise/tension/relevance/teach/feel-seen/identity/proof evidence visible in the film, not only in the brief
+- [ ] Prediction recorded pre-publish: primary metric, denominator, baseline median, decision window
+- [ ] Post-publish: earliest broken funnel stage first; rival causes listed; one-variable sequel/rework/kill/inconclusive decision
+- FAIL: diagnosis from raw views, no denominator, paid/organic summed, fake proof/testimonials, changing every variable at once
