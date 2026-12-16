@@ -797,3 +797,7 @@ Mandatory skill: `skills/retention-by-action/SKILL.md`. Stage 2 exit: side-by-si
 - Measure: research/hourly-2026-12-16-0511-20-ads.md (FB lens:
   Egypt 6.2 vs global 6.6; B.Laban owned format Egypt proof).
 - Next in rotation: engagement-share-comment (69/100).
+
+- Stage 7: Gate 48 engagement artefact/stance QC (2026-12-16 07:11) —
+  artefact + receiver named, sends/reach KPI split, comment-stance
+  sample, hypocrisy/process check, UGC rights + commerce placement.
