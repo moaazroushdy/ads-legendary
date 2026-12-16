@@ -96,3 +96,29 @@ each with a truthful answer placed in ad, landing, or follow-up.
 - **Identity without uncalculated exclusion:** name who feels "this is me"
   AND "this is against me" pre-launch (American Eagle: new customers +
   foot-traffic decline); polarization is a measured decision, not surprise.
+
+## Source-bank additions (2026-12-16 02:11, customer-psychology 61->81)
+- **Honest social-proof size (a/b):** norms messaging d=0.14 and ~0 after
+  publication-bias control (Papakonstantinou 2025); e-commerce pooled
+  scarcity +2.9%, social proof +2.3%, urgency +1.5% RPV (6,700 tests).
+  Proof confirms, rarely persuades alone — pair with identity + action.
+- **ELM route match (b):** high involvement = central route, argument
+  quality + proof depth win and last; low involvement = peripheral cues
+  (face/music/fluency) win but fade — never spend proof budget on a
+  scroll-by audience, never send cues alone to a comparing buyer.
+- **Blended persuasion (Orazi 2025, a):** narrative opens, analytical
+  closes; managers intuit half the antecedents wrong — test blend order.
+- **Mental availability over love (Sharp, b):** growth = penetration of
+  light buyers via category entry points + distinctive assets +
+  physical availability. Loyalty/advocacy is stage 7, not the engine.
+- **STEPPS sharer-first (Berger, a/b):** social currency + frequent
+  trigger cue + high-arousal emotion; low-arousal sadness suppresses
+  sharing. Design what sharing says about the sharer.
+- **Ramadan psych gate (Think with Google, a):** 71% say too many ads,
+  >9/10 welcome relevant+entertaining — in Egypt song/family/nostalgia
+  identity stacks win views (Banque Misr 84.9M) but purchase bridge
+  stays unpublished; label awareness honestly.
+- **Gate 43 Customer-psychology QC:** route declared (central/peripheral),
+  CEP named, sharer benefit named, proof size honest (no d=0.14 sold as
+  magic), trigger cue frequent in real life, purchase bridge present
+  or awareness labelled.
