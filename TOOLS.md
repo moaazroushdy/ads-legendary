@@ -811,3 +811,20 @@ search/messaging conversion -> LIVE objection mining -> next hook.
   https://legacy.feisworld.com/blog/adobe-firefly-partner-models-commercial-use
 Workflow: sheet/ingredient lock -> endpoint frame -> model-per-shot ->
 seamless test -> brand-at-peak check -> licence/consent log -> archive.
+
+## Customer-psychology tools/repos (2026-12-16 02:11 EET)
+- System1 Test Your Ad / Competitive Edge — emotional response, Star
+  Rating (long-term) + Spike (short-term) + fluency/recall vs category;
+  paid, verify Egypt panel. Workflow: pre-test 2 cuts, kill low-fluency.
+  https://www.advanced-television.com/2026/01/06/system1-top-10-global-ads-from-2025/
+- Kantar LINK / Creative Effectiveness — consumer-judged creative
+  pre-test database; paid. Workflow: benchmark vs category winners
+  before media spend. https://www.kantar.com/campaigns/creative-effective?utm_source=newsletter.nathouse.mn&utm_medium=referral&utm_campaign=7
+- commons-os/patterns Behavioral Economics — CC-BY-SA-4.0 pattern
+  (attribution + share-alike); choice-architecture checklist, free.
+  https://commons-os.github.io/patterns/behavioral-economics/
+- Skillopedia marketing-psychology — evidence-graded effect table with
+  replication record; free reference, verify primary before citing.
+  https://www.skillopedia.ai/skills/marketing-psychology
+Workflow: ELM route + CEP brief -> STEPPS sharer check -> pre-test
+(System1/Kantar or 5-second) -> Clarity friction audit -> bridge metric.
