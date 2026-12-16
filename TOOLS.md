@@ -882,3 +882,19 @@ de-branded 1s test + message playback -> ship/fix one variable.
   undisclosed spend/reach from either route.
 Workflow: Ad Library census -> first-frame concept clustering ->
 diversity/fatigue check -> new-concept brief (Gate 46).
+
+## Competitor-intel tools/repos (2026-12-16 06:11 EET)
+- gooseworks-ai/goose-skills competitor-ad-intelligence — MIT skill,
+  Meta/TikTok/Google/LinkedIn teardown; needs ScrapeCreators credits
+  (100 free reported). Workflow: rival name+domain -> weakness map.
+  https://www.shapemeetsform.com/guides/reverse-engineer-competitor-ads
+- AdsSpy (Brdx47) — MIT, official Meta Ad Library API only, zero-dep
+  Python; EU/UK+political only, identity check. Free. Egypt blind.
+  https://pypi.org/project/adsspy/
+- ScrapeCreators/social-media-research-skills — MIT skills
+  (ad-library-teardown, competitor-social-research); paid data layer.
+  https://github.com/ScrapeCreators/social-media-research-skills
+- AdMazad OOH Pulse — Egypt OOH spend/share census (Nov EGP 853.6M).
+  https://admazad.com/bulletin/admetrics-november-2026-pulse/
+Workflow: domain-first census (Meta+Google+TikTok+OOH) -> signal
+stack -> style patterns -> AI-SOV repeat panel -> counter-brief.
