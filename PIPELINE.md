@@ -771,3 +771,15 @@ Mandatory skill: `skills/retention-by-action/SKILL.md`. Stage 2 exit: side-by-si
   lens: Egypt 6.4 vs global 7.6 analyst-coded; Egypt counters
   rented, global sequel/craft system wins; engaged disclosure missing).
 - Next in rotation: visual-science-framing (67/100, thinnest).
+
+## Hourly evolve wiring 2026-12-16 04:11 EET (visual-science 67->87)
+- Stage 4: upfront gist declared for glance placements; feature vs
+  design complexity budget; gaze/motion vector to product.
+- Stage 7: Gate 45 visual glance/fluency QC — contrast floors,
+  de-branded recognition + message playback, heatmap as flag only.
+- Tools: MediaAttention/UNISAL (Apache-2.0) pretest, LiteRT on-device
+  saliency; DeepGaze accurate but no licence — do not redistribute.
+- Measure: research/hourly-2026-12-16-0411-20-ads.md (visual lens:
+  Egypt 6.3 vs global 7.5; Egypt OOH cleaner than films,
+  global owned shape/negative space wins; technique != effectiveness).
+- Next in rotation: facebook-algorithm (68/100, thinnest).
