@@ -1,0 +1,159 @@
+---
+name: search-demand
+description: Pull what people in Egypt actually type into YouTube and Google for a product, offer or problem, then use it twice: to choose the angle and the subject at the brief and research stages, and to choose the phrase the title and the landing headline lead with at SEO. Free, no key, dated. It owns the demand evidence. It does not own the offer, the hook, the ad structure or the media plan.
+---
+
+# Search demand — الطلب الحقيقي قبل الكرييتف
+
+**Run it from the repo root:**
+
+```
+python3 skills/search-demand/pull_search_demand.py pull  --seed "..." --out research/search-demand/<campaign>-2026-12-16.json
+python3 skills/search-demand/pull_search_demand.py rank  --pull research/search-demand/<campaign>-2026-12-16.json
+python3 skills/search-demand/pull_search_demand.py check --pull research/search-demand/<campaign>-2026-12-16.json --title "..."
+```
+
+**Where it sits in PIPELINE.** Stage 0 (Brief) for the commercial goal's subject, Stage 1 (Research) beside `social-listening` and `lead-research` as the demand half of the phrase bank, and Stage 8 (SEO & landing) for the phrase the H1 and the ad promise lead with. `social-listening` gives the words people say to each other; this skill gives the words people type into a search box. They are different evidence and both belong in the phrase bank.
+
+**Overlap, resolved.** `ads-seo` already says "keyword = customer language" and names the tools. That stays. Where the two overlap: **this skill owns the pull, the dated file and the two decisions; `ads-seo` owns intent clustering, ad groups, the landing structure and the message match.** A pull file is an input to `ads-seo`, not a replacement for it.
+
+**Artifact.** `research/search-demand/<campaign>-<YYYY-MM-DD>.json`, plus a `## Search demand` block in the campaign brief:
+
+```
+phrase: <the pulled phrase the campaign is about>
+pull: research/search-demand/<campaign>-2026-12-16.json
+pulled_at: <copied from the file, never typed from memory>
+evidence: hits <n>, best position <n>, in EG trends today: <yes/no>
+can this offer deliver it: <one line>
+headline phrase: <the phrase the title and the H1 lead with>
+check: <PASS and the pulled phrase it matched>
+```
+
+**The labelling rule this repo already runs.** Every number is **measured**, **assumption** or **target**. A keyword pull produces measured rows only: a phrase was returned by a named endpoint at a named time. It produces **no search volume**, and it must never be dressed up as one. If a brief needs volume, it comes from Google Keyword Planner behind an Ads account, with the date it was read, or it does not appear.
+
+**Seeds for this lane.** The buyer's problem in the buyer's words, in Egyptian Arabic, plus the product category and the price question: `سعر`, `ازاي اختار`, `مين افضل`. One or two words per seed: a long seed returns a long tail and hides the head terms.
+
+## 1. What this skill owns
+
+Two decisions, and only these two.
+
+- **Which episode to make.** Chosen from what people in Egypt are typing into YouTube and Google now, not from what we find interesting.
+- **Which words the title leads with.** The phrase a viewer would type, taken from the same pull.
+
+It sits upstream of the script. A topic nobody searches for cannot be rescued by a title, a hook, or a better first frame.
+
+Evidence marks used throughout, as `studio-standard` defines them: **[مصدر]** measured or read from a named source with a date, **[ممارسة]** practitioner consensus, **[فرضية]** hypothesis, registered as unproven, never a gate threshold.
+
+## 2. The limit, in the same place as the promise
+
+**Keywords do not make a film get watched.** [مصدر - Closa Studio retention card for bWMD6wibkIM, read 16 Dec 2026]
+
+On the channel's own numbers: the one film the feed served held **69.3%** of the people shown it. Every other film held between **2.9% and 29.2%**. Once someone was in, the films held an audience about equally: 0:13 average view duration on the film with 2.8K unique viewers and 0:13 on the one with 92 views. The gap between 6.8K and 92 was whether the opening second held, not the words in the title.
+
+So what this skill buys: a better chance the subject is one somebody wants, and a name for it in words they already use. What it does not buy: a single extra second of watch time. The opening second is a separate, harder job, owned by `story-and-hook` and the shot and edit stages.
+
+A brief that reads "this topic has demand, therefore it will travel" has learned the wrong lesson from this file. Write both sentences into the brief.
+
+## 3. Sources, and which of them are measured
+
+Nothing here gives Arabic search volume for free. Google's own volume lives in Keyword Planner behind an Ads account, and keywordtool.io and its peers sell the number. **This skill never prints a volume it did not read from a source, and never estimates one.** What it reports is what it did measure: that a phrase is completed by autocomplete, how many different seeds produced it, where it sat in the list, and whether it appeared in today's Trends for Egypt.
+
+Tested on 16 December 2026, from this machine, with no account and no key:
+
+| Source | What it gives | Key or account | Status 16 Dec 2026 | Scriptable |
+|---|---|---|---|---|
+| YouTube autocomplete, `suggestqueries.google.com` with `hl=ar&gl=EG` | the phrases people type into YouTube, in YouTube's own order | none | **works**, returned Arabic suggestions for every seed tried | **yes**, in `pull` |
+| Google autocomplete, same endpoint with `client=firefox` | what people type into Google | none | **works** | **yes**, in `pull` |
+| Google Trends daily RSS, `trends.google.com/trending/rss?geo=EG` | today's top searches in Egypt with approximate traffic bands | none | **works**, 10 items for EG on the day | **yes**, in `pull` |
+| shawwayt.com/en/tools/keyword-finder | YouTube autocomplete per Arab country, two-country comparison | none | page loads and describes exactly that; no public endpoint (`/api/kw` returns 404), browser only | no, run it by hand |
+| kalimatmiftahia.com | Google / YouTube / Bing Arabic suggestions, Excel export | none claimed | page loads, claims live data and no signup | no documented endpoint |
+| ajebhom.com | Google / YouTube / Noon / Amazon suggestions, plus Google search volume | none claimed | page loads | no documented endpoint |
+| keywordautocomplete.com | autocomplete across Google / YouTube / Bing / Amazon, intent and clustering computed locally | none | page loads, states no paid keyword API needed | no documented endpoint |
+| keywordtool.io/youtube | YouTube suggestions free; search volume and competition paid | paid for the numbers | page loads | no |
+
+Read the "no documented endpoint" rows honestly: the page loads and the claim is there. Running a search on each of them is a job for a browser and a person, and it has not been done here. None of them is allowed to become a dependency of the pipeline. The three scriptable sources above are the core, and they need nothing but a network.
+
+**Autocomplete is the right core.** It is not a sample or an estimate: it is the list the platform itself puts in front of a viewer as they type, in their own dialect, ordered by what people type most. It gives no volume, and it gives no demand for a phrase nobody types. That is the honest shape of the signal.
+
+## 4. The method
+
+1. **Write the seeds in the viewer's words.** Not the lesson's words, not ours. For a sales film: `اقناع العميل`, `ازاي ابيع`, `التعامل مع العميل`. For a values film: `الصبر`, `ازاي اصبر على الضغط`. Eight to fifteen seeds. A seed in our own vocabulary returns our own vocabulary back.
+2. **Pull once, dated.** One file per decision, never a list passed around in chat.
+3. **Rank for the topic.** Which phrase should this episode be about. Judgement, with evidence under it.
+4. **Rank for the title.** Which phrase leads the title. A different question, from the same file.
+5. **Record both in the artifact the next stage reads.** The phrase, the pull file, the date, and the reason.
+
+## 5. The pull
+
+```
+python3 pull_search_demand.py pull \
+  --seed "اقناع العميل" --seed "ازاي ابيع" --seed "التعامل مع العميل" \
+  --geo EG --hl ar --out <where this repo keeps it>/2026-12-16-eg.json
+```
+
+- `--expand letters` adds a sweep of all 28 Arabic letters after each seed, 28 extra queries per seed. Use it when a seed is broad and the first pull comes back thin. Keep `--sleep` at 0.3 s or more; this is somebody else's endpoint.
+- The file records `pulled_at`, every query, every source outcome, the trends rows, and a `failures` list.
+- **A failed read is not absence.** Only `no-results` means the source answered and had nothing. `rate-limited`, `unreachable`, `timeout` and `layout-changed` establish nothing, and a pull that is mostly failures must be reported as a failed pull, not as "low demand".
+
+## 6. Question one: which episode
+
+```
+python3 pull_search_demand.py rank --pull <file> --top 25
+```
+
+The table gives hits, best position, whether the phrase is in today's Egyptian trends, and a score. Five things decide the topic, and only two of them are in the table:
+
+| Decides | Where it comes from |
+|---|---|
+| Is the phrase typed at all, and in how many contexts | `hits` and `best_position` |
+| Is it live today in Egypt | the trends column |
+| **Can this film deliver it** | judgement, written down |
+| **Is it in the lane** | `studio-standard` and the brief |
+| Does the promise survive the film's length | judgement, written down |
+
+**The rule that outranks the score: a phrase the film cannot pay off is the wrong choice however high it ranks.** A title promises; the first frame has to start paying within a second. Picking `ازاي ابيع على امازون` for a 30-second film about closing on a time is a promise the film will break in its first second, and a broken promise costs more than a quiet topic.
+
+So the brief names its phrase and writes one line on why the film can deliver it. If that line is hard to write, the topic is wrong, not the phrasing.
+
+## 7. Question two: which phrase leads the title
+
+Same file, different question. Question one chooses the subject; question two chooses the words.
+
+The house title rule [ممارسة - from the studio's own read of a 16-subscriber channel that put the buyer's phrase first and took 212 views in two days against this channel's median of 4.7; one case, not a law]:
+
+1. **The phrase someone types comes first**, in their words, not ours.
+2. **The story comes second**, after a separator, as the curiosity half.
+3. **Three Arabic hashtags at the end**, specific, not generic.
+4. **The first line of the description repeats the phrase in the same words.** Same words, because the match is what the platform reads.
+
+The subject phrase and the title phrase need not be the same. A film about a seller losing a deal can lead with `اقناع العميل`, and often should: the phrase that gets typed is rarely the phrase that describes the lesson.
+
+## 8. The check, before anything is built on the phrase
+
+```
+python3 pull_search_demand.py check --pull <file> --title "اقناع العميل؟ الرد اللي بيقفل البيعة"
+```
+
+It prints the leading phrase, the pulled phrase it matched, the evidence behind that phrase, and PASS or FAIL. A title whose leading words are not in the pull is a guess, and the stage says so in its artifact rather than shipping it quietly. Arabic matching folds alef, yeh, teh marbuta, diacritics and Arabic-Indic digits, so a typographic difference does not fail a real match.
+
+`check` proves the phrase was measured. It cannot prove the film delivers the phrase. That stays a written judgement in the brief.
+
+## 9. What it must never do
+
+- Print a search volume, or a number that looks like one, unless it was read from a named source on a named date.
+- Hand over a keyword list with no pull date. An undated list is a guess by the time it is used. `rank` warns past 7 days.
+- Treat a failed read as evidence of no demand.
+- Put a phrase in the title the film does not deliver.
+- Choose a topic from trends alone when the film cannot pay it off.
+- Reuse a pull across films without saying which film it was taken for.
+- Let a third-party site become a dependency. They are research tools for a person, not pipeline inputs.
+
+## 10. Where the output goes
+
+One pull file per decision, in the repo, dated in the name, committed with the artifact that used it. The brief stage reads the ranking for the topic; the package stage reads the same file for the title phrase. Neither stage writes the other's decision into the file.
+
+## 11. What is not proven here
+
+The claim this whole skill rests on, **that choosing a topic from search demand raises views on this channel**, is **[فرضية]**. It is registered as unproven in the repo's own register, and it is not a gate. It becomes [ممارسة] when a film chosen this way is measured against the channel's median, and not before.
+
+The channel's stay-rate numbers in section 2 are [مصدر] for one film and one read. One film is one case.

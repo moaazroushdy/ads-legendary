@@ -5,7 +5,7 @@ Search ads, YouTube/TikTok/Reels discovery, landing pages, ad copy that must be 
 
 ## Principles
 1. Intent first: informational (how/what) → comparison (best/vs) → transactional (price/buy/near me). Match ad+landing to intent stage.
-2. Keyword = customer language: mine reviews, comments, AnswerThePublic, AlsoAsked, Keyword Planner, search suggestions. Egyptian dialect variants included.
+2. Keyword = customer language: mine reviews, comments, AnswerThePublic, AlsoAsked, Keyword Planner, search suggestions. Egyptian dialect variants included. The pull itself is owned by `search-demand`: use its dated file, never a keyword list retyped from memory.
 3. Ad copy SEO: keyword in headline 1, benefit headline 2, proof/offer headline 3; description answers objection; extensions = proof/price/location.
 4. Landing SEO: title/H1 = ad headline (message match), answer in first 100 words, FAQ schema, fast mobile, E-E-A-T proof (real author, reviews, contact).
 5. Video SEO: spoken keyword first 10s, title = search phrase + curiosity, captions/subtitles, description with chapters/links, hashtags 3-5 specific not generic.
