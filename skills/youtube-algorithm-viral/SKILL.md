@@ -337,3 +337,48 @@ avg 6.43/10 vs 10 global 7.86/10 analyst-coded, YouTube lens).
 - [ ] Advanced-features eligibility verified for promised tactics
 - [ ] Edited captions uploaded; auto-dub reviewed or held manual
 - [ ] AI disclosure filed; likeness consent documented for real faces
+
+## Source-bank additions (2026-12-16 03:11 EET, see ../../SOURCE-BANK.md)
+Evidence: `research/hourly-2026-12-16-0311-20-ads.md` (Egypt/Arab
+6.4/10 vs global 7.6/10 analyst-coded, YouTube-system lens).
+
+1. **Originality is now a distribution input (a).** From 2026-10-01
+   re-uploads without significant own addition lose Shorts feed reach;
+   aggregator channels hit hardest. Proven-story imitation must add
+   own format/perspective visibly (new staging, commentary, structure)
+   — near-copy uploads are a reach risk, not just a rights risk.
+2. **First-frame views everywhere (c, reported 2026-08-24).** Public
+   counter = playback start, all formats; engaged views govern YPP/
+   earnings and AVD/APV. Any pre/post Aug-2026 comparison must restate
+   the definition or it invents growth.
+3. **Hype is a launch surface with borders (a).** 500-500K subs,
+   long-form, 7-day window, smaller = bigger bonus, country
+   leaderboard; Jewels hype is paid disclosed endorsement. Egypt
+   availability unverified — never promise Hype in an Egypt plan
+   until Studio shows it.
+4. **Shopping affiliate may now include Egypt (a/c).** Official page
+   gates on YPP + threshold + eligible country; secondary read
+   2026-12-14 lists Egypt in affiliate/Amazon-tagging lists. Verify
+   in Studio > Earn per channel; commission settles after
+   cancellations/refunds (60-120d reported), book net only.
+5. **Creator-format beats brand upload (c, Gospel Stats week).**
+   Weekly branded chart topped by creator-integrated videos
+   (126M/117M) vs brand-channel Christmas films (1.3-29.2M).
+   Egypt mirror: artist channel captures anthem search. Plan the
+   host channel as a media decision, not an upload default.
+6. **Few formats, one line (c, AdSee censuses).** Liberty Mutual
+   26 ads/2.7B, Mint one price in half of top ads, Adobe Acrobat
+   outsells Photoshop: repeatable format + remembered line compounds
+   in recommendations; variant sprawl resets learning.
+7. **Tool split (c).** vidIQ = what to make (outliers/keywords),
+   TubeBuddy = optimise library (bulk, CTR A/B), Studio Test &
+   Compare free but watch-time winner only. One licence/one channel;
+   prices/ownership changed 2026 — re-read pricing before quoting.
+
+### Gate 44 — YouTube originality/launch QC (added 2026-12-16 03:11)
+- [ ] Originality delta vs source visible (format/perspective), no re-upload
+- [ ] Counters restated for first-frame definition; engaged views judged
+- [ ] Hype/Shopping eligibility verified in Studio for Egypt channel
+- [ ] Host-channel decision written (brand vs artist/creator) + search capture
+- [ ] Format/line repeatable across series; sequel character planned
+- [ ] A/B winner metric declared (watch-time vs CTR) before test
