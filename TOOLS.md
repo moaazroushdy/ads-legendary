@@ -847,3 +847,22 @@ Workflow: ELM route + CEP brief -> STEPPS sharer check -> pre-test
   AVP>100% looping rule. https://skillsafe.ai/skill/@digitalsamba/youtube-stats/
 Workflow: outlier census (vidIQ) -> packaging test (Studio/TubeBuddy,
 metric declared) -> snapshot delta (CLI/stats) -> engaged-view verdict.
+
+## Visual-attention tools/repos (2026-12-16 04:11 EET)
+- MediaAttention (pranikz) — open predicted attention: heatmap/fog,
+  AOI lift, focus/complexity; UNISAL Apache-2.0 default, Ads v1
+  fine-tune CC 0.752 held-out posters (vendor-reported). Free.
+  Workflow: Frame-0/OOH pretest flag -> redesign fog elements.
+  https://pranikz.github.io/MediaAttention/
+- UniSal LiteRT — on-device saliency 6.5MB, ~3.7ms GPU measured,
+  Apache-2.0. Workflow: in-browser/mobile QC at frame rate.
+  https://huggingface.co/litert-community/UniSal-Saliency-LiteRT
+- DeepGaze II/IIE — most accurate saliency, NO licence file in repo:
+  research use only, never redistribute/commercialise without rights.
+  https://ar5iv.labs.arxiv.org/html/1610.01563
+- Brainsight DOOH — commercial predictive eye-tracking for outdoor
+  glance (price unpublished in source). Alternative: MediaAttention
+  free pretest + real 5s viewer test.
+  https://www.brainsight.app/post/improve-dooh-advertising
+Workflow: upfront-gist sketch -> saliency flag -> contrast check ->
+de-branded 1s test + message playback -> ship/fix one variable.
