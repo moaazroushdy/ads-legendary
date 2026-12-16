@@ -303,3 +303,56 @@ eligibility flag → audience-fit. Check Dashboard insights before theorising.
   originality standing checked; caption relevant <=5 hashtags no
   bait; CTWA reply SLA <=24h staffed; sentiment checked before
   scaling conversation.
+
+## Source-bank additions (2026-12-16 05:11 EET, see ../../SOURCE-BANK.md)
+Evidence: `research/hourly-2026-12-16-0511-20-ads.md` (Egypt/Arab
+6.2/10 vs global 6.6/10 analyst-coded, Facebook lens).
+
+1. **Negative feedback is the documented penalty (c/a).** Show less/
+   hide/Not interested temporarily lowers similar-content score for
+   that user; no public angry-reaction formula. Wrong-audience reach
+   trains exclusion — narrow promise beats broad bait. Monitor
+   hide/see-less rate where available, not just comments.
+2. **Public corpus = search inventory (a/b).** Groups Search hybrid
+   lexical+semantic (MTML clicks/shares/comments) + AI Mode answers
+   from public Groups/Reels/posts. Write posts as searchable Q&A:
+   exact member words + concept, public Group/Page version exists.
+   Private-only content cannot be retrieved/cited.
+3. **Comment quality diffuses (a).** Social-feedback comment ranking
+   raised viewed quality 0.2->0.45 and response quality (Berry
+   experiment); intimate/positive comments drive satisfaction beyond
+   count (ICWSM 2017). Seed first comments with story/utility, pin
+   best, reply with substance in first hour — staffed, never fake.
+4. **Dwell is relative, click-return is disappointment (a).** Time
+   vs other stories signals relevance; predicted post-click time +
+   bounce-back penalises headline/landing mismatch. Pause density
+   in post, payoff honesty on link.
+5. **Live = simultaneity (a).** Live ranked up while live, >3x time
+   vs replay (Meta 2016); graphics-only voting polls reduced. Real
+   host interaction + comments-per-minute staffing; replay re-hooked
+   as Reel, not raw dump.
+6. **Fatigue is creative-level, cost-defined (c, Meta-quoted).**
+   Creative limited >past cost/result, fatigue >=2x; all Page
+   exposures count, new campaign resets nothing; Meta target
+   2-3/person/7d reported. Refresh = materially different concept
+   via creative test + keep winner running, or widen audience.
+7. **Diversification counted in concepts (c).** Andromeda groups
+   look-alikes, learnings shared; >=20 diversified ads Advantage+
+   sales (Meta guide reported), Creative diversity column check.
+   314-card audit: distinct texts = concept ceiling. Audit first
+   frames, not card count.
+8. **Three distribution states (a).** Removed (Standards) vs reduced
+   (Distribution Guidelines: borderline/sensational-health/
+   unoriginal) vs not-recommended (allowed, not for strangers).
+   Diagnose reach drops in that order: Account Status/Support home
+   first, then format, then competition.
+
+### Gate 46 — Facebook system QC v2 (added 2026-12-16 05:11)
+- [ ] FB split + shares/comments/saves per 1k views, paid labelled
+- [ ] Public searchable version: exact audience words + Q&A shape
+- [ ] First-comment quality seed + pinned best + staffed replies
+- [ ] Negative-feedback risk checked (promise/audience match)
+- [ ] Originality + AI-label standing checked (Support home)
+- [ ] Paid: distinct-concept count + Creative diversity + fatigue status
+- [ ] CTWA/commerce path staffed <=24h reply where selling
+- FAIL: cross-platform counter only, bait comments, unlabelled realistic AI, look-alike ad pile
