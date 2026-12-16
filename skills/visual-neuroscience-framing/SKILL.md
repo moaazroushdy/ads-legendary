@@ -271,3 +271,47 @@ education and authority talking heads.
   product/asset, motion onset <0.4s or deliberate stillness, hero-vs-
   sponsor test (remove brand: if story unchanged, you are sponsor),
   celebrity only becomes asset via repeated brand-owned action/prop.
+
+## Source-bank additions (2026-12-16 04:11 EET, see ../../SOURCE-BANK.md)
+Evidence: `research/hourly-2026-12-16-0411-20-ads.md` (Egypt/Arab
+6.3/10 vs global 7.5/10 analyst-coded, visual lens).
+
+1. **Feature vs design complexity (a/b).** Dense colour/luminance/
+   edge clutter hurts brand attention+liking; structured design
+   complexity helps attention/comprehension/liking (Pieters/Wedel/
+   Batra 249 ads). Rich organised world, clean hero field.
+2. **Upfront beats mystery at a glance (b).** 100ms: upfront product
+   gist liked now and later; mystery catches up only with dwell;
+   false-front decays. Feed/OOH/Frame-0 = upfront; mystery reserved
+   for long-form with guaranteed dwell.
+3. **Glance budget (c).** Dwell 1-2s, drivers <0.75s, brand <2s.
+   Sequence noticed (saliency) -> anchored (brand/asset) ->
+   processed (one message). First fixation must be goal element.
+4. **Predicted attention is a forecast (c).** Saliency heatmaps good
+   for still involuntary looking, weak video/task/brand memory;
+   brand <~5% AOI attention or CTA lift<1 = redesign flag, never
+   proof. Validate winners with real viewers/de-branded test.
+5. **Face = pointer or magnet (a/c).** Gaze at product raises product
+   fixations+intent; gaze at camera/animated face keeps attention.
+   Selling frame: eyes/hands vector to product/price; identity
+   frame: direct gaze deliberate.
+6. **Start AND stop capture (a).** Motion commencement/cessation and
+   abrupt onsets capture; reward-predictive onset spreads benefit.
+   Freeze-vs-move contrast is a reset; pair onset with payoff cue.
+7. **Colour = contrast system, not chart (c).** No universal meaning
+   table; hierarchy via light/dark, saturation, scale, 60-30-10
+   heuristic; WCAG 4.5:1 text / 3:1 large+graphics floor, unrounded.
+   Dark-mode chrome: avoid mid-grey fields merging into UI.
+8. **Fluency + message separately (c).** System1 Fluency (recognition
+   speed) distinct from emotion/message recall (John Lewis 5.6
+   stars, 12% message). Gate both: de-branded recognition AND
+   one-line message playback.
+
+### Gate 45 — Visual glance/fluency QC (added 2026-12-16 04:11)
+- [ ] 100ms/1s upfront gist: product+brand+message without decoding
+- [ ] Feature clutter low around hero; design complexity structured
+- [ ] First-fixation element = goal element (heatmap/AOI flag only)
+- [ ] Gaze/hand/motion vector points to product/price/CTA
+- [ ] Contrast floors met on final frame (4.5:1 / 3:1, unrounded)
+- [ ] De-branded recognition + message playback both pass
+- FAIL: mystery/false-front in glance media, brand in fog, colour-chart justification
