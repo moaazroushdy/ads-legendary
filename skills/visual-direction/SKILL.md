@@ -54,3 +54,7 @@ reads. 168 px test: contest/promise legible or re-layout, not re-colour.
 - No baked AI text; condensed bold type in editor, hook overlay ≤4 words.
 - Style system picked once per campaign (UGC raw / premium minimal /
   bold graphic / cinematic) — mixing systems dilutes memory.
+
+## Adoption phase C merges (2026-12-17)
+- Paper-collage look = `../paper-collage-ad-lane/SKILL.md` (one metaphor, real pack, style-locked keyframes, Arabic type ours).
+- Product hero/poster = `../product-hero-fidelity/SKILL.md` (original-pixel paste-back + measured label fidelity; model never invents the pack or Arabic type).

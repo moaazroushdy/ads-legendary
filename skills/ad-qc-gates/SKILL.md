@@ -371,3 +371,7 @@ Mandatory skill: `skills/symptom-cause-fix-diagnostics/SKILL.md`.
 - [ ] Pace contrast: setup moves, explanation clean, brand lands slow; no shouting/pitch-shift
 - [ ] Transcribe-back zero meaning-changing errors; phone-speaker listen first/peak/final
 - FAIL: forced bass, fusha bulletin drift, flat pace, swallowed endings, rising slogan tail
+
+## Adoption phase C merges (2026-12-17)
+- Review notes are frame pins per `../frame-pinned-review-desk/SKILL.md` (builder != judge, veto pins block publish, honest score).
+- Pre-render compliance/cost per `../ad-compliance-cost-gates/SKILL.md` (fact-source validator, supplement-claims validator, cost-before-render, priced tiers).

@@ -1,0 +1,62 @@
+---
+name: paper-collage-ad-lane
+description: Paper-cut collage style lane for ads — one visual metaphor, real brand/product assets, style-locked keyframes, motion previs before final, layered final render, with Egyptian voice and Arabic typography owned by our gates. Use when a tactile collage look is chosen for a supplement or brand ad.
+---
+
+# Paper-Collage Ad Lane — إعلان كولاج ورقي
+
+Original skill written for Moaaz's ads system (2026-12-17, Adoption phase C).
+Attribution of ideas: `Jane-xiaoer/paper-collage-ad-codex` (one visual metaphor,
+real brand assets, style-locked keyframes, motion previs, layered final), studied via
+`awesome-video-skills-study/promo-avatar.md`. No code or text copied. Its local
+voice-cloning component is deliberately NOT adopted: voice is the approved Egyptian
+voice under `egyptian-golden-announcer-voice` / `arabic-ai-voice-pronunciation`.
+
+## When this lane wins
+Tactile, handmade trust; explaining a mechanism with cut-out layers; standing out in a
+feed of glossy AI renders. It loses when exact product realism is the proof — then use
+`product-hero-fidelity` instead. Pick the lane in the brief, not mid-render.
+
+## Rules
+1. **One visual metaphor per ad.** The whole film is one paper world (e.g. a paper
+   staircase the character climbs = daily routine). A second metaphor = a second ad.
+2. **Real assets only.** Real pack photo (natural real-life size, never family-size),
+   real logo, real brand colours. Paper texture may frame the pack; it may never
+   redraw, recolour, or "improve" the label.
+3. **Style-lock before motion.** Lock 3–5 keyframes (hook, mechanism, proof, offer,
+   end frame) as stills and get them approved. Palette, paper grain, edge style
+   (torn vs scissor-cut), shadow depth, and type style are frozen in a one-page
+   style sheet; every later frame is judged against it.
+4. **Previs is not final.** A generated motion previs (any image/video model) is for
+   timing and camera only — assume its text is wrong and its label is invented.
+   Final is built from layered assets (transparent PNG layers / code composition)
+   so every pixel of product and Arabic type is ours.
+5. **Arabic type is ours.** No baked AI Arabic. Captions/headlines are set in the
+   editor with full-glyph Arabic fonts, RTL shaping, safe zones
+   (`arabic-video-typography`, `platform-text-safe-zones`). Garbled Arabic vetoes.
+6. **Privacy/provenance check.** Every collage element is ours, licensed, or CC0 with
+   the licence logged (see `cc0-sfx-frame-exact` ledger habit for audio; same ledger
+   for images). No scraped faces, no unlicensed magazine cut-outs in commercial work.
+
+## Pipeline
+`Metaphor (1 line) → style sheet → keyframes locked → previs (timing only) →
+layered build → Egyptian voice → Arabic type in editor → SFX frame-exact →
+ad-qc-gates 7/7 → formats 9:16 + 4:5 + 1:1`
+- Beat map first: hook ≤1.5s, one new paper layer/reveal per beat, payoff held,
+  end frame = pack + promise + CTA held 1s.
+- Motion grammar: layers slide/peel/pop with paper physics (slight overshoot, soft
+  shadow shift); one camera move per shot; nothing floats without a paper reason.
+- Carry check: something visible survives each beat boundary (colour, shape, layer)
+  so cuts feel like turning a page, not changing the subject.
+
+## QC checklist
+- [ ] One metaphor, repeatable in 5 words by a stranger
+- [ ] Pack is the real photo at natural size; label pixels untouched
+- [ ] Keyframes approved before motion; final matches style sheet
+- [ ] No baked AI text; Arabic shaped, in safe zones, readable at 168px muted
+- [ ] Voice passes Egyptian gate; captions verbatim
+- [ ] Asset licence ledger complete; no unlicensed cut-outs/faces
+- [ ] `ad-qc-gates` 7/7 on the final MP4 (not the previs)
+
+## Verdict template
+`Collage ad: [name] | Metaphor: [ ] | Keyframes locked: ☐ | Pack real/natural: ☐ | Arabic: PASS/FAIL | Licences logged: ☐ | Verdict: SHIP / FIX [item]`

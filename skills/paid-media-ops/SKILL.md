@@ -54,3 +54,6 @@ Adapted in own words; reference: AgriciDaniel/claude-ads (MIT, 11,763★ at audi
 - Platform ad policies obeyed (health/finance claims, before/after, personal attributes); no cloaking or ban evasion.
 - No fake engagement, bought followers, or misleading landing redirects.
 - claude-ads + marketingskills are MIT: ideas adapted in own words with attribution. Full audit: ../../SOURCES.md.
+
+## Adoption phase C merges (2026-12-17)
+- No paid render/generation without the quote + retry cap + ceiling in `../ad-compliance-cost-gates/SKILL.md`; actual vs quoted cost logged, >20% variance pauses the lane.

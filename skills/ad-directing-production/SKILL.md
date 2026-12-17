@@ -49,3 +49,8 @@ with sound off or it is re-cut, not boosted.
   direction/temperature named or the shot is not approved.
 - Formats 9:16 + 4:5 + 1:1 with safe zones checked per placement (a).
 - Typography added in editor, never baked AI text; prompt+result logged.
+
+## Adoption phase C merges (2026-12-17)
+- AI presenter/avatar work runs under `../ai-presenter-governance/SKILL.md` (consent, cost quote + pilot, Egyptian-Arabic lip-sync test) — never ad-hoc avatar generation.
+- Storyboards cite shot cards from `../shot-cards-library/SKILL.md` (card IDs, carry check, variety/history audit).
+- Sound cues follow `../cc0-sfx-frame-exact/SKILL.md` (per-file CC0 ledger, peak-on-frame placement, measured loudness).
