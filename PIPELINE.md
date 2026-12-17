@@ -31,7 +31,7 @@
 | 3 | Psychology & offer | customer-psychology-desire + offer-architecture + sales-closing-legends | 0.5–1 d |
 | 4 | Angle & hook | hook-and-copywriting | 2–4 h |
 | 5 | Prompt | ad-prompt-engineering | 1–3 h |
-| 6 | Production | ad-directing-production + visual-direction + film-style-library-99 (pick 1 of 99 code film styles before prompts) + **Arabic Quality System: arabic-ai-voice-pronunciation (heard) + arabic-video-typography (read) + **platform-text-safe-zones (any burned text: coordinates locked at plan, overlay QC before publish)**, all gates mandatory** + shortform-clipping | 0.5–3 d |
+| 6 | Production | ad-directing-production + visual-direction + film-style-library-99 (pick 1 of 99 code film styles before prompts) + **Arabic Quality System: arabic-ai-voice-pronunciation (heard) + egyptian-golden-announcer-voice (announcer performance, Gate 50) + arabic-video-typography (read) + **platform-text-safe-zones (any burned text: coordinates locked at plan, overlay QC before publish)**, all gates mandatory** + shortform-clipping | 0.5–3 d |
 | 7 | QC | ad-qc-gates | 1–2 h |
 | 8 | SEO & landing | ads-seo + cro-ab-testing + search-demand | 0.5–1 d |
 | 9 | Publish | publishing-distribution + paid-media-ops + platform algorithm skill (below) | 2–4 h |
@@ -807,3 +807,5 @@ Mandatory skill: `skills/retention-by-action/SKILL.md`. Stage 2 exit: side-by-si
 ## Symptom→Cause→Fix wiring (2026-12-16)
 Mandatory skill: `skills/symptom-cause-fix-diagnostics/SKILL.md` (user board: No Views/Bad Hook/Promise; No Comments/No Tension/Bold Claim; No Likes/Not Relevant/Know; No Saves/No Value/Teach; No Shares/Not Relatable/Feel Seen; No Followers/Not Unique/Yourself; No Buyers/No Trust/Past Results).
 Stage 4/plan: declare primary response + score seven rows 0/1/2. Stage 7: Gate 49. Stage 10/measure: denominator + comparable median + earliest broken stage + rival causes + one-variable SEQUEL/REWORK/KILL/INCONCLUSIVE-SAMPLE. Successful/failed analysis compares matched winners/losers, median/hit-rate, never raw views alone.
+
+- Stage 7: Gate 50 Egyptian golden announcer QC (2026-12-17) — controlled authority not forced bass; Cairo dialect as spoken, selective tashkeel, separated numbers, one emphasis word/sentence, pause before verdict/brand, pitch falls at close, hardest-line audition + transcribe-back gate.
