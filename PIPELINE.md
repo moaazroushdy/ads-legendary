@@ -7,6 +7,9 @@
 > **Golden rule:** no creative before offer + positioning; no spend before
 > QC 8/8 + pre-written kill/scale thresholds; no claim without proof on file.
 
+## 0. Trend Idea Mining — قبل البريف والسكربت
+Skill: `skills/trend-idea-mining`. Trend Brief بمصدرين وسكور ≥6/8 قبل أي سكربت إعلان.
+
 ## How to use this pipeline
 
 - Work top to bottom. A stage is done only when its **exit gate** passes —
@@ -26,14 +29,14 @@
 | Stage | Name | Primary skill(s) | Time box |
 |---|---|---|---|
 | 0 | Brief | marketing-plan | 1–2 h |
-| 1 | Research | social-listening + lead-research + search-demand | 0.5–2 d |
+| 1 | Research | social-listening + lead-research | 0.5–2 d |
 | 2 | Competitor analysis | competitor-ad-analysis | 0.5–1 d |
 | 3 | Psychology & offer | customer-psychology-desire + offer-architecture + sales-closing-legends | 0.5–1 d |
 | 4 | Angle & hook | hook-and-copywriting | 2–4 h |
 | 5 | Prompt | ad-prompt-engineering | 1–3 h |
-| 6 | Production | ad-directing-production + visual-direction + film-style-library-99 (pick 1 of 99 code film styles before prompts) + **Arabic Quality System: arabic-ai-voice-pronunciation (heard) + egyptian-golden-announcer-voice (announcer performance, Gate 50) + arabic-video-typography (read) + **platform-text-safe-zones (any burned text: coordinates locked at plan, overlay QC before publish)**, all gates mandatory** + shortform-clipping | 0.5–3 d |
+| 6 | Production | ad-directing-production + visual-direction + film-style-library-99 (pick 1 of 99 code film styles before prompts) + **Arabic Quality System: arabic-ai-voice-pronunciation (heard) + arabic-video-typography (read) + **platform-text-safe-zones (any burned text: coordinates locked at plan, overlay QC before publish)**, all gates mandatory** + shortform-clipping | 0.5–3 d |
 | 7 | QC | ad-qc-gates | 1–2 h |
-| 8 | SEO & landing | ads-seo + cro-ab-testing + search-demand | 0.5–1 d |
+| 8 | SEO & landing | ads-seo + cro-ab-testing | 0.5–1 d |
 | 9 | Publish | publishing-distribution + paid-media-ops + platform algorithm skill (below) | 2–4 h |
 | 10 | Measure | paid-media-ops + campaign-analysis | daily, 30 min |
 | 11 | Iterate | cro-ab-testing + outreach-gtm | weekly, 0.5 d |
@@ -61,8 +64,7 @@
   comments, reviews, search queries, sales calls, WhatsApp threads with
   consent).
 - **Skill routing:** `social-listening` (voice of customer) +
-  `lead-research` (who/where the buyers are, reachable channels) +
-  `search-demand` (what they type into a search box, pulled and dated).
+  `lead-research` (who/where the buyers are, reachable channels).
 - **Output:** phrase bank (verbatim lines, dialect preserved), trigger list
   (moments that make people buy), ICP card (segment, circumstance, JTBD
   sentence, awareness level), source links for every claim about the market.
@@ -165,7 +167,6 @@
 - **Input:** offer + angles; keyword demand data; landing page or
   WhatsApp/lead destination.
 - **Skill routing:** `ads-seo` (intent clusters, ad groups) +
-  `search-demand` (the dated pull the headline phrase comes from) +
   `cro-ab-testing` (landing structure, message match, test design).
 - **Output:** keyword clusters by intent (problem / category / product+price /
   brand), ad-group map, landing page whose H1 matches the ad promise word
@@ -803,9 +804,3 @@ Mandatory skill: `skills/retention-by-action/SKILL.md`. Stage 2 exit: side-by-si
 - Stage 7: Gate 48 engagement artefact/stance QC (2026-12-16 07:11) —
   artefact + receiver named, sends/reach KPI split, comment-stance
   sample, hypocrisy/process check, UGC rights + commerce placement.
-
-## Symptom→Cause→Fix wiring (2026-12-16)
-Mandatory skill: `skills/symptom-cause-fix-diagnostics/SKILL.md` (user board: No Views/Bad Hook/Promise; No Comments/No Tension/Bold Claim; No Likes/Not Relevant/Know; No Saves/No Value/Teach; No Shares/Not Relatable/Feel Seen; No Followers/Not Unique/Yourself; No Buyers/No Trust/Past Results).
-Stage 4/plan: declare primary response + score seven rows 0/1/2. Stage 7: Gate 49. Stage 10/measure: denominator + comparable median + earliest broken stage + rival causes + one-variable SEQUEL/REWORK/KILL/INCONCLUSIVE-SAMPLE. Successful/failed analysis compares matched winners/losers, median/hit-rate, never raw views alone.
-
-- Stage 7: Gate 50 Egyptian golden announcer QC (2026-12-17) — controlled authority not forced bass; Cairo dialect as spoken, selective tashkeel, separated numbers, one emphasis word/sentence, pause before verdict/brand, pitch falls at close, hardest-line audition + transcribe-back gate.
