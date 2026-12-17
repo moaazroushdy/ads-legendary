@@ -363,3 +363,11 @@ Mandatory skill: `skills/symptom-cause-fix-diagnostics/SKILL.md`.
 - [ ] Prediction recorded pre-publish: primary metric, denominator, baseline median, decision window
 - [ ] Post-publish: earliest broken funnel stage first; rival causes listed; one-variable sequel/rework/kill/inconclusive decision
 - FAIL: diagnosis from raw views, no denominator, paid/organic summed, fake proof/testimonials, changing every variable at once
+
+## Gate 50 — Egyptian golden announcer QC (2026-12-17)
+- [ ] Voice auditioned on hardest line (name/numbers/brand/slogan), clarity beats raw depth
+- [ ] Cairo dialect as spoken; selective tashkeel only; numbers separated as spoken words
+- [ ] One emphasis word per sentence; pause before verdict/brand; final pitch falls
+- [ ] Pace contrast: setup moves, explanation clean, brand lands slow; no shouting/pitch-shift
+- [ ] Transcribe-back zero meaning-changing errors; phone-speaker listen first/peak/final
+- FAIL: forced bass, fusha bulletin drift, flat pace, swallowed endings, rising slogan tail
