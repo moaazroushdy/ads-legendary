@@ -804,3 +804,7 @@ Mandatory skill: `skills/retention-by-action/SKILL.md`. Stage 2 exit: side-by-si
 - Stage 7: Gate 48 engagement artefact/stance QC (2026-12-16 07:11) —
   artefact + receiver named, sends/reach KPI split, comment-stance
   sample, hypocrisy/process check, UGC rights + commerce placement.
+
+
+## Presentation Opening Gate (owner 2026-12-18)
+Mandatory `presentation-opening-video` skill before script/render: first 2 seconds, muted, stranger knows topic + stakes + open question (دخلة جامدة from legendary-presentations). No title/logo/agenda/definition first. Declaration + Gates G-OPEN-1..6; fail = rework opening.
