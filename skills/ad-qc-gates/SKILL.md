@@ -375,3 +375,18 @@ Mandatory skill: `skills/symptom-cause-fix-diagnostics/SKILL.md`.
 ## Adoption phase C merges (2026-12-17)
 - Review notes are frame pins per `../frame-pinned-review-desk/SKILL.md` (builder != judge, veto pins block publish, honest score).
 - Pre-render compliance/cost per `../ad-compliance-cost-gates/SKILL.md` (fact-source validator, supplement-claims validator, cost-before-render, priced tiers).
+
+<!-- bounded-hill-climbing:v1 -->
+## Bounded Hill-Climb Contract
+
+Core mechanics: [skills/bounded-hill-climbing/SKILL.md](../bounded-hill-climbing/SKILL.md). Apply them to **Ad QC Gates — 8/8 before spend** — Ad QC Gates — 8/8 before spend Fail any gate → fix that gate only, re-check. Never launch on beauty alone. How to run: one reviewer who didn't make the ad, phone in hand, muted first. Mark each gate PASS/FAIL with the ev
+- **Candidates:** generate diverse production/QC candidates differing by workflow, check order, evidence capture, threshold, and repair lever; screen cheaply before expensive production/judging.
+- **Objective (frozen before scoring):** defect detection 35, false-alarm control 20, speed/cost 15, evidence quality 15, learning value 15.
+- **Hard gates:** hard gates cannot be averaged away; no fake scores; calibrated probability only; final artifact verified in real environment.
+- **Evidence:** frame/evidence strip, gate ledger, before/after metrics, calibration log; proposer and judge stay separate where feasible, with blind randomised pairwise finalists for subjective choices.
+- **Budget:** micro = 3 candidates, beam 2, 1 refinement + 1 final round; standard = 5–8 screened to beam 3, max 2 refinement rounds here + max 3 final-whole rounds; deep only by explicit owner order with a written cap.
+- **Refinement:** keep a diverse beam/Pareto set, change one lever at a time (declare coupled surfaces), accept only improvement above evaluator noise with no hard-gate/guardrail regression, and revert losers.
+- **Stop:** target reached, 2 no-keep rounds, marginal gain inside noise/below threshold, evaluator disagreement dominates, or time/cost/render cap reached; one bounded bold jump only if budget remains.
+- **Final whole:** verify the shipped/published whole and feed measured outcomes into the next climb; then run the repo final-whole climb before ship/publish.
+- **Ledger:** record candidate, lever, evidence, score, gates, cost, keep/revert/beam decision, and next hypothesis in the repo hill-climb ledger.
+- **Viral Front Gate:** before production, this skill inherits Stage 0 seed/persona, demand, one promise, packaging/opening, retention, share/save, emotion, and score/gate; no script/render before pass or logged owner override.
